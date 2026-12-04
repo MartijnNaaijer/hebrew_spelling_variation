@@ -37,7 +37,8 @@ From the repository root, in this order:
   Single books: two-sided p, Benjamini–Hochberg across the books of a feature. A book enters the
   stratified correction only if its order can vary within lexeme × suffix (`strat_informative`: the
   number of changes is not constant over the permutations). Four-form alternations: Benjamini–Hochberg
-  on the two-sided p, as for the changes.
+  on the two-sided p, as for the changes, over the books in which the number of four-form alternations is
+  not constant (`alt4_informative`).
 - Fullness: linear regression of the stratified z on the share of full forms (informative books).
 - Robustness: within lexeme only; without the most frequent lexeme (ישב, אמר); at least 1,000
   orderings and three forms of each; within lexeme, suffix and prefix; without Chronicles and Ezekiel;
@@ -89,3 +90,10 @@ circle as the code applies it: exchanging the spellings within lexeme and suffix
 number of changes. In Lamentations, Malachi, Esther, Kings and Numbers some lexemes have both spellings
 in the same suffix status (`exchangeable` > 0), but no exchange alters the number of changes. Figures
 redrawn with `redraw_books_figures.R`; no results changed.
+
+## Four-form alternations: own criterion (2026-12-04)
+
+The correction and the figures of the four-form alternations (Figures 12.5 and 12.7) used the criterion of the
+changes (`strat_informative`); they now use `alt4_informative`. Participle: Joel and Ezra out, Malachi and
+Lamentations in (29 books); infinitive: Psalms out, Esther in (9 books). All corrected p-values are 1, as before.
+In `results/`, only `units.tsv` changes (and the run date in `settings.txt`).
