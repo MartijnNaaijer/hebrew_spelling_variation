@@ -171,6 +171,7 @@ def hiphil_triliteral(tables):
         add_help_columns,
         add_rec_cor_stem_columns,
         vs.select_relevant_hiphil_forms,
+        vs.align_rec_cor_signs_with_hiphil_stem,
         vs.add_vowel_letter_hiphil,
         remove_invalid_data,
         partial(remove_nodes, nodes=AD_HOC_REMOVALS),
