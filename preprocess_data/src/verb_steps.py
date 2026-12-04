@@ -253,6 +253,20 @@ def select_relevant_hiphil_forms(data):
                 (data.vt == 'wayq')]
 
 
+def align_rec_cor_signs_with_hiphil_stem(data):
+    """The stem of a hiphil lacks the preformative or the H of the hiphil (JBDL has stem BDL), but rec_signs and
+    cor_signs have a sign for every letter of the word. This takes the signs of the stem from the place where the stem
+    starts in the word, instead of from the start of the word (add_rec_cor_stem_columns).
+    Only for the triliteral hiphil: the stem of the pe-yod verbs starts with the vowel letter, and the analysed letters
+    are there the first letters of the word."""
+    data = data.copy()
+    starts = [g_cons.find(stem) for g_cons, stem in zip(data.g_cons, data.stem)]
+    for column in ['rec_signs', 'cor_signs']:
+        data[f'{column}_stem'] = [signs[max(start, 0):max(start, 0) + len(stem)]
+                                  for signs, stem, start in zip(data[column], data.stem, starts)]
+    return data
+
+
 def add_vowel_letter_hiphil(data):
     has_j = data.stem.str[-2] == 'J'
     return _add_vowel_letter_columns(data, 'last', np.where(has_j, 'J', ''), np.where(has_j, 1, 0))

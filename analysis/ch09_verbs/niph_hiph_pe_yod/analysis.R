@@ -68,6 +68,9 @@
 #     of law_phase3 (non-QSP split by group of books), as the models and the
 #     figures of chapter 8. The filters and captions for Non-QSP LBH are gone.
 #
+# CHANGES 2026-11-15 (author): labels "Wayyiqtol" -> "Wayyiqṭol", as in the text and
+#   the triliteral hiphil. No model changed.
+#
 # CHANGES 2026-11-12 (author: sparse lexeme figures as tables):
 #   - The three lexemes per MT book (JCB[, JSP[, JBC[) are now count tables
 #     table_pey_jcb_books.csv, table_pey_jsp_books.csv, table_pey_jbc_books.csv
@@ -107,7 +110,7 @@ options(analysis_verbs.allow_fit = ALLOW_FIT)
 # (e.g. HYJG), so there is no vowel in the first syllable to spell.
 II_TSADE_VERBS <- c('JY<[', 'JYG[', 'JYQ[', 'JYR[', 'JYT[')
 
-VT_LABELS <- c(perf = 'Perfect', impf = 'Imperfect', wayq = 'Wayyiqtol',
+VT_LABELS <- c(perf = 'Perfect', impf = 'Imperfect', wayq = 'Wayyiqṭol',
                impv = 'Imperative', infc = 'Infinitive construct',
                infa = 'Infinitive absolute', participle = 'Participle')
 VS_LABELS <- c(hif = 'Hiphil', nif = 'Niphal', hof = 'Hophal')
@@ -216,8 +219,8 @@ save_book_figure(p, 'fig_pey_tenses', height = 13)
 # ---- 2b. Wayyiqtol: JSP[ (wayyosef) and the other verbs ----
 
 wayq_jsp <- bind_rows(
-  shares_by(filter(dat, vt == 'wayq' & lex == 'JSP[')) |> mutate(row = 'Wayyiqtol of JSP['),
-  shares_by(filter(dat, vt == 'wayq' & lex != 'JSP[')) |> mutate(row = 'Wayyiqtol of other verbs'),
+  shares_by(filter(dat, vt == 'wayq' & lex == 'JSP[')) |> mutate(row = 'Wayyiqṭol of JSP['),
+  shares_by(filter(dat, vt == 'wayq' & lex != 'JSP[')) |> mutate(row = 'Wayyiqṭol of other verbs'),
   shares_by(filter(dat, vt != 'wayq' & lex == 'JSP[')) |> mutate(row = 'JSP[, other tenses'),
   shares_by(filter(dat, vt != 'wayq' & lex != 'JSP[')) |> mutate(row = 'Other verbs, other tenses')
 ) |>
@@ -308,8 +311,8 @@ write_csv(select(shares_by(dat, lex, yod_verb), -any_of('row')),
 # The MT Former Prophets are less full because of their many wayyiqtol forms.
 
 groups_wayq <- dat |>
-  mutate(tense = factor(if_else(vt == 'wayq', 'Wayyiqtol', 'Other tenses'),
-                        levels = c('Other tenses', 'Wayyiqtol'))) |>
+  mutate(tense = factor(if_else(vt == 'wayq', 'Wayyiqṭol', 'Other tenses'),
+                        levels = c('Other tenses', 'Wayyiqṭol'))) |>
   shares_by(fig_group, tense) |>
   mutate(row = fct_rev(fig_group))
 groups_wayq
@@ -566,7 +569,7 @@ write_csv(rownames_to_column(fixed_table, 'parameter'),
 
 effect_labels <- c(
   b_vtimpf                       = 'Imperfect vs perfect',
-  b_vtwayq                       = 'Wayyiqtol vs perfect',
+  b_vtwayq                       = 'Wayyiqṭol vs perfect',
   b_vtimpv                       = 'Imperative vs perfect',
   b_vtinfc                       = 'Infinitive construct vs perfect',
   b_vtinfa                       = 'Infinitive absolute vs perfect',

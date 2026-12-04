@@ -10,7 +10,7 @@ from steps import get_vowel_indices_first_and_last_syllables, get_syllable_patte
     remove_reconstructed_syllables, split_off_other_vowel_endings, remove_final_yod, add_neighboring_vowel_letter, \
     remove_syllables_without_variation, add_matres_patterns, correct_syllables
 from verb_steps import make_ptc_patterns, correct_infc_lamed_he, move_construct_yod_of_dss_participles, \
-    remove_root_letter_endings_of_active_participles, add_nme_type
+    remove_root_letter_endings_of_active_participles, add_nme_type, align_rec_cor_signs_with_hiphil_stem
 from words import parse_nme_dss, to_hebrew, get_prs, DSSWordProcessor
 from parallels import lcs_alignment, match_words, compare_lexemes
 from special_data import dss_feature
@@ -130,6 +130,16 @@ def test_add_syllable_rows():
     result = add_syllable_rows(data)
     assert list(zip(result.tf_id, result.type, result.vowel_letter, result.has_vowel_letter)) == [
         (1, 'last', 'W', 1), (1, 'first', '', 0), (2, 'single', 'W', 1)]
+
+
+def test_align_rec_cor_signs_with_hiphil_stem():
+    # TMC[LWN]J (1Q8 Isa 46:5): the L after the vowel position is reconstructed.
+    # [M]BDJL: only the preformative is reconstructed. KRT: nothing is removed from the start.
+    data = pd.DataFrame({'g_cons': ['TMCLWNJ', 'MBDJL', 'KRT'], 'stem': ['MCL', 'BDJL', 'KRT'],
+                         'rec_signs': ['nnnrrrn', 'rnnnn', 'rnn'], 'cor_signs': ['nnnnnnn', 'ncnnn', 'nnn']})
+    result = align_rec_cor_signs_with_hiphil_stem(data)
+    assert list(result.rec_signs_stem) == ['nnr', 'nnnn', 'rnn']
+    assert list(result.cor_signs_stem) == ['nnn', 'cnnn', 'nnn']
 
 
 def test_remove_reconstructed_syllables():

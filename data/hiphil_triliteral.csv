@@ -3346,7 +3346,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1890850	1Q3	Leviticus	22	3	QDC[	JQDJCW	QDJC			hif	impf	pl	m	p3	verb					nnnnnr	nnnnnn	יקדישו		hiph_triliteral	5	f5_6	0	0	0	0	nnnn	nnnn	last	J	1
 1893020	1Q5	Deuteronomy	29	20	BDL[	HBDJLW	BDJL			hif	perf	sg	m	p3	verb	W			W	nnnnnn	nnnnnn	הבדילו		hiph_triliteral	9	f12_13i	1	1	0	0	nnnn	nnnn	last	J	1
 1893145	1Q5	Deuteronomy	31	3	CMD[	JCMJD	CMJD			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	ישמיד		hiph_triliteral	6	f13ii	0	0	0	0	nnnn	nnnn	last	J	1
-1893499	1Q5	Deuteronomy	32	26	CBT[	>CBJT	CBJT			hif	impf	sg		p1	verb					rnnnn	nnnnn	אשבית		hiph_triliteral	8	f16_19	0	0	0	0	rnnn	nnnn	last	J	1
+1893499	1Q5	Deuteronomy	32	26	CBT[	>CBJT	CBJT			hif	impf	sg		p1	verb					rnnnn	nnnnn	אשבית		hiph_triliteral	8	f16_19	0	0	0	0	nnnn	nnnn	last	J	1
 1894247	1Q6	Judges	9	42	NGD[	JGD	GD			hif	wayq	sg	m	p3	verb				W	nnn	nnn	יגד		hiph_triliteral	3	f7_8	0	1	0	0	nn	nn	last		0
 1894883	1Qisaa	Isaiah	1	2	>ZN[	H>ZJNJ	>ZJN			hif	impv	sg	f	NA	verb				W	nnnnnn	nnnnnn	האזיני		hiph_triliteral	2	1	0	1	0	0	nnnn	nnnn	last	J	1
 1894922	1Qisaa	Isaiah	1	4	CXT[	MCXJTJM	CXJT			hif	ptca	pl	m	NA	verb		JM			nnnnnnn	nnnnnnn	משחיתים		hiph_triliteral	5	1	0	0	0	1	nnnn	nnnn	last	J	1
@@ -3366,7 +3366,6 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1896641	1Qisaa	Isaiah	5	23	YDQ[	MYDJQJ	YDJQ			hif	ptca	pl	m	NA	verb		J			nnnnnn	nnnnnn	מצדיקי		hiph_triliteral	9	5	0	0	0	1	nnnn	nnnn	last	J	1
 1896792	1Qisaa	Isaiah	5	29	PLV[	JPLJV	PLJV			hif	impf	sg	m	p3	verb				W	nnnnn	nnnnn	יפליט		hiph_triliteral	19	5	0	1	0	0	nnnn	nnnn	last	J	1
 1896795	1Qisaa	Isaiah	5	29	NYL[	MYJL	YJL			hif	ptca	sg	m	NA	verb					nnnn	nnnn	מציל		hiph_triliteral	19	5	0	0	0	0	nnn	nnn	last	J	1
-1896943	1Qisaa	Isaiah	6	7	NG<[	JG<	G<			hif	wayq	sg	m	p3	verb				W	nnr	nnn	יגע		hiph_triliteral	29	5	0	1	0	0	nn	nn	last		0
 1897006	1Qisaa	Isaiah	6	10	KBD[	HKBD	KBD			hif	impv	sg	m	NA	verb					nnnn	nnnn	הכבד		hiph_triliteral	4	6	0	0	0	0	nnn	nnn	last		0
 1897180	1Qisaa	Isaiah	7	4	CQV[	HCQV	CQV			hif	impv	sg	m	NA	verb				W	nnnn	nnnn	השקט		hiph_triliteral	17	6	0	1	0	0	nnn	nnn	last		0
 1897227	1Qisaa	Isaiah	7	6	BQ<[	NBQ<NH	BQ<			hif	impf	pl		p1	verb	NH			W	nnnnnn	nnnnnn	נבקענה		hiph_triliteral	20	6	1	1	0	0	nnn	nnn	last		0
@@ -3634,12 +3633,13 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1918795	1Qisaa	Isaiah	66	19	NGD[	HGJDW	GJD			hif	perf	pl		p3	verb				W	nnnnn	nnnnn	הגידו		hiph_triliteral	9	54	0	1	0	0	nnn	nnn	last	J	1
 1919207	1Q8	Isaiah	12	4	ZKR[	HZKJRW	ZKJR			hif	impv	pl	m	NA	verb					nnnnnn	nnnnnn	הזכירו		hiph_triliteral	2	5b	0	0	0	0	nnnn	nnnn	last	J	1
 1919504	1Q8	Isaiah	15	8	NQP[	HQJPH	QJP			hif	perf	sg	f	p3	verb					nnnnn	nnnnn	הקיפה		hiph_triliteral	6	6c_d	0	0	0	0	nnn	nnn	last	J	1
-1919748	1Q8	Isaiah	19	8	CLK[	MCLJKJ	CLJK			hif	ptca	pl	m	NA	verb		J			rnnnnn	nnnnnn	משליכי		hiph_triliteral	2	7c	0	0	0	1	rnnn	nnnn	last	J	1
+1919748	1Q8	Isaiah	19	8	CLK[	MCLJKJ	CLJK			hif	ptca	pl	m	NA	verb		J			rnnnnn	nnnnnn	משליכי		hiph_triliteral	2	7c	0	0	0	1	nnnn	nnnn	last	J	1
 1919803	1Q8	Isaiah	19	12	NGD[	JGJDW	GJD			hif	impf	pl	m	p3	verb				W	nnnnn	nnnnn	יגידו		hiph_triliteral	5	7c	0	1	0	0	nnn	nnn	last	J	1
 1919937	1Q8	Isaiah	19	20	NYL[	HYJLM	YJL			hif	perf	sg	m	p3	verb	M			W	nnnnn	nnnnn	הצילם		hiph_triliteral	2	8a_b	1	1	0	0	nnn	nnn	last	J	1
-1921163	1Q8	Isaiah	30	21	FM>L[	TFM>JLW	FM>JL			hif	impf	pl	m	p2	verb					rnnnnnn	nnnnnnn	תשמאילו		hiph_triliteral	2	12c_d	0	0	0	0	rnnnn	nnnnn	last	J	1
+1921163	1Q8	Isaiah	30	21	FM>L[	TFM>JLW	FM>JL			hif	impf	pl	m	p2	verb					rnnnnnn	nnnnnnn	תשמאילו		hiph_triliteral	2	12c_d	0	0	0	0	nnnnn	nnnnn	last	J	1
 1921495	1Q8	Isaiah	37	11	XRM[	HXRJMM	XRJM			hif	infc	NA		NA	verb	M			L	nnnnnn	nnnnnn	החרימם		hiph_triliteral	6	15	1	1	0	0	nnnn	nnnn	last	J	1
 1921566	1Q8	Isaiah	38	12	CLM[	TCLJMNJ	CLJM			hif	impf	sg	m	p2	verb	NJ				nnnnnnn	nnnnnnn	תשלימני		hiph_triliteral	2	16	1	0	0	0	nnnn	nnnn	last	J	1
+1921610	1Q8	Isaiah	38	16	XLM=[	TXLJMNJ	XLJM			hif	impf	sg	m	p2	verb	NJ			W	nrnnnnn	nnnnnnn	תחלימני		hiph_triliteral	5	16	1	1	0	0	rnnn	nnnn	last	J	1
 1922040	1Q8	Isaiah	41	7	XLQ=[	MXLJQ	XLJQ			hif	ptca	sg	m	NA	verb					nnnnn	nnnnn	מחליק		hiph_triliteral	4	17	0	0	0	0	nnnn	nnnn	last	J	1
 1922501	1Q8	Isaiah	43	9	NGD[	JGJDW	GJD			hif	impf	pl	m	p3	verb					nnnnn	nnnnn	יגידו		hiph_triliteral	10	18	0	0	0	0	nnn	nnn	last	J	1
 1922527	1Q8	Isaiah	43	10	>MN[	T>MJNW	>MJN			hif	impf	pl	m	p2	verb				W	nnnnnn	nnnnnn	תאמינו		hiph_triliteral	11	18	0	1	0	0	nnnn	nnnn	last	J	1
@@ -3647,7 +3647,6 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1922678	1Q8	Isaiah	43	26	ZKR[	HZKJRNJ	ZKJR			hif	impv	sg	m	NA	verb	NJ				nnnnnnn	nnnnnnn	הזכירני		hiph_triliteral	27	18	1	0	0	0	nnnn	nnnn	last	J	1
 1922803	1Q8	Isaiah	44	26	CLM[	JCLJM	CLJM			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	ישלים		hiph_triliteral	8	19	0	0	0	0	nnnn	nnnn	last	J	1
 1922835	1Q8	Isaiah	44	28	CLM[	JCLJM	CLJM			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	ישלים		hiph_triliteral	10	19	0	0	0	0	nnnn	nnnn	last	J	1
-1923125	1Q8	Isaiah	46	5	MCL=[	TMCLWNJ	MCL			hif	impf	pl	m	p2	verb	NJ			W	nnnrrrn	nnnnnnn	תמשלוני		hiph_triliteral	3	20	1	1	0	0	nnn	nnn	last		0
 1923198	1Q8	Isaiah	46	10	NGD[	MGJD	GJD			hif	ptca	sg	m	NA	verb					nnnn	nnnn	מגיד		hiph_triliteral	8	20	0	0	0	0	nnn	nnn	last	J	1
 1923545	1Q8	Isaiah	48	17	DRK[	MDRKJK	DRKJ			hif	ptca	sg	m	NA	verb	K				nnnnnn	nnnnnn	מדרכיך		hiph_triliteral	2	21	1	0	0	0	nnnn	nnnn	last		0
 1923596	1Q8	Isaiah	48	20	NGD[	HGJDW	GJD			hif	impv	pl	m	NA	verb					nnnnn	nnnnn	הגידו		hiph_triliteral	5	21	0	0	0	0	nnn	nnn	last	J	1
@@ -3687,17 +3686,16 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1926430	1Q8	Isaiah	62	11	CM<[	HCMJ<	CMJ<			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	השמיע		hiph_triliteral	9	27	0	0	0	0	nnnn	nnnn	last	J	1
 1926541	1Q8	Isaiah	63	5	NBV[	>BJVH	BJV			hif	impf	sg		p1	verb				W	nnnnn	nnnnn	אביטה		hiph_triliteral	14	27	0	1	0	0	nnn	nnn	last	J	1
 1926565	1Q8	Isaiah	63	6	CKR[	>CKJRM	CKJR			hif	impf	sg		p1	verb	M			W	nnnnnn	nnnnnn	אשכירם		hiph_triliteral	15	27	1	1	0	0	nnnn	nnnn	last	J	1
-1926721	1Q8	Isaiah	63	15	NBV[	HBV	BV			hif	impv	sg	m	NA	verb					nnr	nnn	הבט		hiph_triliteral	22	27	0	0	0	0	nn	nn	last		0
 1926937	1Q8	Isaiah	64	8	NBV[	HBV	BV			hif	impv	sg	m	NA	verb					nnn	nnn	הבט		hiph_triliteral	34	27	0	0	0	0	nn	nn	last		0
 1927152	1Q8	Isaiah	65	25	CXT[	JCXJTW	CXJT			hif	impf	pl	m	p3	verb					nnnnnn	nnnnnn	ישחיתו		hiph_triliteral	8	28	0	0	0	0	nnnn	nnnn	last	J	1
 1927198	1Q8	Isaiah	66	2	NBV[	>BJV	BJV			hif	impf	sg		p1	verb					nnnn	nnnn	אביט		hiph_triliteral	11	28	0	0	0	0	nnn	nnn	last	J	1
-1927223	1Q8	Isaiah	66	3	ZKR[	MZKJR	ZKJR			hif	ptca	sg	m	NA	verb					nnnnr	nnnnn	מזכיר		hiph_triliteral	12	28	0	0	0	0	nnnn	nnnn	last	J	1
-1927317	1Q8	Isaiah	66	7	MLV[	HMLJVH	MLJV			hif	perf	sg	f	p3	verb				W	nnnnrr	nnnnnn	המליטה		hiph_triliteral	17	28	0	1	0	0	nnnn	nnnn	last	J	1
 1927576	1Q8	Isaiah	66	19	NGD[	HGJDW	GJD			hif	perf	pl		p3	verb				W	nnnnn	nnnnn	הגידו		hiph_triliteral	30	28	0	1	0	0	nnn	nnn	last	J	1
 1927981	1Q10	Psalms	119	43	NYL[	TYL	YL			hif	impf	sg	m	p2	verb					nnn	nnn	תצל		hiph_triliteral	2	f8_10	0	0	0	0	nn	nn	last		0
+1928357	1Q12	Psalms	44	25	STR[	TSTJR	STJR			hif	impf	sg	m	p2	verb					rrnnn	nnnnn	תסתיר		hiph_triliteral	3	f5_7	0	0	0	0	rnnn	nnnn	last	J	1
 1929511	1Q71	Daniel	2	2	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	1	f1ii	0	1	0	0	nnn	nnn	last	J	1
 1930021	2Q2	Exodus	1	13	<BD[	J<BDW	<BD			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	יעבדו		hiph_triliteral	3	f1	0	1	0	0	nnn	nnn	last		0
 1931095	2Q3	Exodus	19	9	NGD[	JGD	GD			hif	wayq	sg	m	p3	verb				W	nnn	nnn	יגד		hiph_triliteral	1	f8	0	1	0	0	nn	nn	last		0
+1931316	2Q5	Leviticus	11	26	PRS[	MPRJST	PRJS			hif	ptca	sg	f	NA	verb		T			rrnnnn	nnnnnn	מפריסת		hiph_triliteral	5	f1	0	0	0	1	rnnn	nnnn	last	J	1
 1932473	2Q13	Jeremiah	46	27	XRD[	MXRJD	XRJD			hif	ptca	sg	m	NA	verb					nnnnn	nnnnn	מחריד		hiph_triliteral	2	f7_8	0	0	0	0	nnnn	nnnn	last	J	1
 1932684	2Q13	Jeremiah	48	26	CKR[	HCKJRWH	CKJR			hif	impv	pl	m	NA	verb	H				nnnnnrr	nnnnnnn	השכירוה		hiph_triliteral	1	f9ii_12	1	0	0	0	nnnn	nnnn	last	J	1
 1932688	2Q13	Jeremiah	48	26	GDL[	HGDJLH	GDJL			hif	perf	sg	f	p3	verb					nnnnnn	nnnnnn	הגדילה		hiph_triliteral	2	f9ii_12	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3709,7 +3707,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1937236	4Q1	Exodus	7	9	CLK[	HCLK	CLK			hif	impv	sg	m	NA	verb				W	nnnn	nnnn	השלך		hiph_triliteral	5	f33	0	1	0	0	nnn	nnn	last		0
 1937296	4Q1	Exodus	7	12	CLK[	JCLJKW	CLJK			hif	wayq	pl	m	p3	verb				W	nnnnnn	nnnnnn	ישליכו		hiph_triliteral	9	f33	0	1	0	0	nnnn	nnnn	last	J	1
 1937787	4Q2	Genesis	1	4	BDL[	JBDL	BDL			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יבדל		hiph_triliteral	4	f1i	0	1	0	0	nnn	nnn	last		0
-1937841	4Q2	Genesis	1	7	BDL[	JBDL	BDL			hif	wayq	sg	m	p3	verb				W	rnnr	nnnn	יבדל		hiph_triliteral	7	f1i	0	1	0	0	rnn	nnn	last		0
+1937828	4Q2	Genesis	1	6	BDL[	MBDJL	BDJL			hif	ptca	sg	m	NA	verb					rrnnn	nnnnn	מבדיל		hiph_triliteral	6	f1i	0	0	0	0	rnnn	nnnn	last	J	1
 1937921	4Q2	Genesis	1	11	DC>[	TDC>	DC>			hif	impf	sg	f	p3	verb					nnnn	nnnn	תדשא		hiph_triliteral	12	f1i	0	0	0	0	nnn	nnn	last		0
 1937926	4Q2	Genesis	1	11	ZR<[	MZRJ<	ZRJ<			hif	ptca	sg	m	NA	verb					nnnnn	nnnnn	מזריע		hiph_triliteral	12	f1i	0	0	0	0	nnnn	nnnn	last	J	1
 1937988	4Q2	Genesis	1	14	BDL[	HBDJL	BDJL			hif	infc	NA		NA	verb				L	nnnnn	nnnnn	הבדיל		hiph_triliteral	16	f1i	0	1	0	0	nnnn	nnnn	last	J	1
@@ -3720,19 +3718,19 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1940384	4Q7	Genesis	1	7	BDL[	JBDL	BDL			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יבדל		hiph_triliteral	7	f1	0	1	0	0	nnn	nnn	last		0
 1941039	4Q9	Genesis	41	34	PQD[	JPQD	PQD			hif	impf	sg	m	p3	verb				W	nnnn	nnnn	יפקד		hiph_triliteral	8	f3_4	0	1	0	0	nnn	nnn	last		0
 1941789	4Q10	Genesis	1	14	BDL[	HBDJL	BDJL			hif	infc	NA		NA	verb				L	nnnnn	nnnnn	הבדיל		hiph_triliteral	2	f2	0	1	0	0	nnnn	nnnn	last	J	1
-1943767	4Q11	Exodus	16	24	B>C[	HB>JC	B>JC			hif	perf	sg	m	p3	verb					nnnnr	nnnnn	הבאיש		hiph_triliteral	4	f15	0	0	0	0	nnnn	nnnn	last	J	1
+1943672	4Q11	Exodus	16	18	<DP[	H<DJP	<DJP			hif	perf	sg	m	p3	verb					rrnnn	nnnnn	העדיף		hiph_triliteral	2	f14	0	0	0	0	rnnn	nnnn	last	J	1
 1944529	4Q11	Exodus	23	7	YDQ[	>YDJQ	YDJQ			hif	impf	sg		p1	verb					nnnnn	nnnnn	אצדיק		hiph_triliteral	6	f23	0	0	0	0	nnnn	nnnn	last	J	1
-1944633	4Q11	Exodus	23	13	ZKR[	TZKJRW	ZKJR			hif	impf	pl	m	p2	verb					rnnnnn	nnnnnn	תזכירו		hiph_triliteral	15	f23	0	0	0	0	rnnn	nnnn	last	J	1
+1944633	4Q11	Exodus	23	13	ZKR[	TZKJRW	ZKJR			hif	impf	pl	m	p2	verb					rnnnnn	nnnnnn	תזכירו		hiph_triliteral	15	f23	0	0	0	0	nnnn	nnnn	last	J	1
 1945967	4Q13	Exodus	2	3	YPN[	HYPJNW	YPJN			hif	infc	NA		NA	verb	W				nnnnnn	nnnnnn	הצפינו		hiph_triliteral	1	f3i_4	1	0	0	0	nnnn	nnnn	last	J	1
 1946114	4Q13	Exodus	2	9	HLK[	HLK	HLK			hif	impv	sg	f	NA	verb					nnn	nnn	הלך		hiph_triliteral	8	f3i_4	0	0	0	0	nnn	nnn	last		0
+1946661	4Q13	Exodus	4	3	CLK[	HCLJKHW	CLJK			hif	impv	sg	m	NA	verb	HW				rrnnnnn	nnnnnnn	השליכהו		hiph_triliteral	18	f3ii+5_6i	1	0	0	0	rnnn	nnnn	last	J	1
 1946665	4Q13	Exodus	4	3	CLK[	JCLJKHW	CLJK			hif	wayq	sg	m	p3	verb	HW			W	nnnnnnn	nnnnnnn	ישליכהו		hiph_triliteral	18	f3ii+5_6i	1	1	0	0	nnnn	nnnn	last	J	1
 1946685	4Q13	Exodus	4	4	XZQ[	HXZQ	XZQ			hif	impv	sg	m	NA	verb				W	nnnn	nnnn	החזק		hiph_triliteral	19	f3ii+5_6i	0	1	0	0	nnn	nnn	last		0
 1946796	4Q13	Exodus	5	4	PRD[	TPRJDW	PRJD			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תפרידו		hiph_triliteral	2	f6ii	0	0	0	0	nnnn	nnnn	last	J	1
-1947508	4Q14	Exodus	8	5	KRT[	HKRJT	KRJT			hif	infc	NA		NA	verb				L	nnnnr	nnnnn	הכרית		hiph_triliteral	29	1	0	1	0	0	nnnn	nnnn	last	J	1
 1948151	4Q14	Exodus	9	23	MVR[	JMVR	MVR			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	ימטר		hiph_triliteral	32	2	0	1	0	0	nnn	nnn	last		0
-1950525	4Q14	Exodus	18	4	NYL[	JYLNJ	YL			hif	wayq	sg	m	p3	verb	NJ			W	nnrrr	nnnnn	יצלני		hiph_triliteral	28	8	1	1	0	0	nn	nn	last		0
 1950655	4Q14	Exodus	18	10	NYL[	HYJL	YJL			hif	perf	sg	m	p3	verb					nnnn	nnnn	הציל		hiph_triliteral	36	8	0	0	0	0	nnn	nnn	last	J	1
 1951556	4Q17	Exodus	40	12	QRB[	TQRJB	QRJB			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תקריב		hiph_triliteral	6	f2ii	0	0	0	0	nnnn	nnnn	last	J	1
+1952175	4Q19	Exodus	6	5	<BD[	M<BJDJM	<BJD			hif	ptca	pl	m	NA	verb		JM			rrnnnnn	nnnnnnn	מעבידים		hiph_triliteral	3	f1	0	0	0	1	rnnn	nnnn	last	J	1
 1952600	4Q22	Exodus	7	9	CLK[	HCLK	CLK			hif	impv	sg	m	NA	verb				W	nnnn	nnnn	השלך		hiph_triliteral	21	1	0	1	0	0	nnn	nnn	last		0
 1954295	4Q22	Exodus	10	26	C>R[	NC>R	C>R			hif	impf	pl		p1	verb					nnnn	nnnn	נשאר		hiph_triliteral	2	8	0	0	0	0	nnn	nnn	last		0
 1955258	4Q22	Exodus	15	25	CLK[	JCLK	CLK			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	ישלך		hiph_triliteral	10	15	0	1	0	0	nnn	nnn	last		0
@@ -3743,7 +3741,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1957090	4Q22	Exodus	21	6	NGC[	HGJCW	GJC			hif	perf	sg	m	p3	verb	W			W	nnnnn	nnnnn	הגישו		hiph_triliteral	32	22	1	1	0	0	nnn	nnn	last	J	1
 1957096	4Q22	Exodus	21	6	NGC[	HGJCW	GJC			hif	perf	sg	m	p3	verb	W			W	nnnnn	nnnnn	הגישו		hiph_triliteral	32	22	1	1	0	0	nnn	nnn	last	J	1
 1957226	4Q22	Exodus	21	27	NPL[	JPJL	PJL			hif	impf	sg	m	p3	verb					nnnn	nnnn	יפיל		hiph_triliteral	25	23	0	0	0	0	nnn	nnn	last	J	1
-1960392	4Q22	Exodus	32	6	CKM[	JCKJMW	CKJM			hif	wayq	pl	m	p3	verb				W	rnnnnn	nnnnnn	ישכימו		hiph_triliteral	24	37	0	1	0	0	rnnn	nnnn	last	J	1
+1960392	4Q22	Exodus	32	6	CKM[	JCKJMW	CKJM			hif	wayq	pl	m	p3	verb				W	rnnnnn	nnnnnn	ישכימו		hiph_triliteral	24	37	0	1	0	0	nnnn	nnnn	last	J	1
 1960500	4Q22	Exodus	32	10	CMD[	HCMJDW	CMJD			hif	infc	NA		NA	verb	W			L	nnnnnn	nnnnnn	השמידו		hiph_triliteral	1	38	1	1	0	0	nnnn	nnnn	last	J	1
 1961648	4Q23	Leviticus	14	22	NFG[	TFJG	FJG			hif	impf	sg	f	p3	verb					nnnn	nnnn	תשיג		hiph_triliteral	1	f2_3	0	0	0	0	nnn	nnn	last	J	1
 1961856	4Q23	Leviticus	14	32	NFG[	TFJG	FJG			hif	impf	sg	f	p3	verb					nnnn	nnnn	תשיג		hiph_triliteral	11	f2_3	0	0	0	0	nnn	nnn	last	J	1
@@ -3751,7 +3749,8 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1963226	4Q23	Leviticus	27	11	<MD[	H<MJD	<MJD			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	העמיד		hiph_triliteral	11	f21ii_23	0	1	0	0	nnnn	nnnn	last	J	1
 1963265	4Q23	Leviticus	27	14	<RK[	H<RJKW	<RJK			hif	perf	sg	m	p3	verb	W			W	nnnnnr	nnnnnn	העריכו		hiph_triliteral	1	f24_26	1	1	0	0	nnnn	nnnn	last	J	1
 1963285	4Q23	Leviticus	27	15	QDC[	MQDJC	QDJC			hif	ptca	sg	m	NA	verb				H	nnnnn	nnnnn	מקדיש		hiph_triliteral	1	f24_26	0	1	0	0	nnnn	nnnn	last	J	1
-1963304	4Q23	Leviticus	27	16	QDC[	JQDJC	QDJC			hif	impf	sg	m	p3	verb					rnnnn	nnnnn	יקדיש		hiph_triliteral	2	f24_26	0	0	0	0	rnnn	nnnn	last	J	1
+1963304	4Q23	Leviticus	27	16	QDC[	JQDJC	QDJC			hif	impf	sg	m	p3	verb					rnnnn	nnnnn	יקדיש		hiph_triliteral	2	f24_26	0	0	0	0	nnnn	nnnn	last	J	1
+1964845	4Q23	Numbers	9	7	QRB[	HQRB	QRB			hif	infc	NA		NA	verb					nrnn	nnnn	הקרב		hiph_triliteral	6	f53_54	0	0	0	0	rnn	nnn	last		0
 1966798	4Q24	Leviticus	1	13	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	הקריב		hiph_triliteral	15	f1_7	0	1	0	0	nnnn	nnnn	last	J	1
 1966886	4Q24	Leviticus	1	17	BDL[	JBDJL	BDJL			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יבדיל		hiph_triliteral	20	f1_7	0	0	0	0	nnnn	nnnn	last	J	1
 1967095	4Q24	Leviticus	2	11	QRB[	TQRJBW	QRJB			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תקריבו		hiph_triliteral	32	f1_7	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3766,22 +3765,22 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1967890	4Q24	Leviticus	22	21	QRB[	JQRJB	QRJB			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יקריב		hiph_triliteral	29	f9i+10_17	0	0	0	0	nnnn	nnnn	last	J	1
 1967931	4Q24	Leviticus	22	22	QRB[	TQRJBW	QRJB			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תקריבו		hiph_triliteral	31	f9i+10_17	0	0	0	0	nnnn	nnnn	last	J	1
 1969280	4Q25	Leviticus	1	3	QRB[	JQRJBNW	QRJB			hif	impf	sg	m	p3	verb	NW				nnnnnnn	nnnnnnn	יקריבנו		hiph_triliteral	3	f1i	1	0	0	0	nnnn	nnnn	last	J	1
-1969363	4Q25	Leviticus	3	16	QVR[	HQVJRM	QVJR			hif	perf	sg	m	p3	verb	M			W	rnnnnn	nnnnnn	הקטירם		hiph_triliteral	1	f2	1	1	0	0	rnnn	nnnn	last	J	1
+1969363	4Q25	Leviticus	3	16	QVR[	HQVJRM	QVJR			hif	perf	sg	m	p3	verb	M			W	rnnnnn	nnnnnn	הקטירם		hiph_triliteral	1	f2	1	1	0	0	nnnn	nnnn	last	J	1
 1970141	4Q26	Leviticus	17	4	QRB[	HQRJBW	QRJB			hif	infc	NA		NA	verb	W			L	nnnnnn	nnnnnn	הקריבו		hiph_triliteral	5	f4	1	1	0	0	nnnn	nnnn	last	J	1
 1970375	4Q26a	Leviticus	3	3	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	הקריב		hiph_triliteral	2	f1	0	1	0	0	nnnn	nnnn	last	J	1
 1970475	4Q26a	Leviticus	3	7	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	הקריב		hiph_triliteral	4	f2	0	1	0	0	nnnn	nnnn	last	J	1
 1971230	4Q26c	Leviticus	26	5	NFG[	HFJG	FJG			hif	perf	sg	m	p3	verb				W	nnnn	nnnn	השיג		hiph_triliteral	3	1	0	1	0	0	nnn	nnn	last	J	1
 1971237	4Q26c	Leviticus	26	5	NFG[	JFJG	FJG			hif	impf	sg	m	p3	verb					nnnn	nnnn	ישיג		hiph_triliteral	3	1	0	0	0	0	nnn	nnn	last	J	1
-1971261	4Q26c	Leviticus	26	6	XRD[	MXRJD	XRJD			hif	ptca	sg	m	NA	verb					rnnnn	nnnnn	מחריד		hiph_triliteral	5	1	0	0	0	0	rnnn	nnnn	last	J	1
+1971261	4Q26c	Leviticus	26	6	XRD[	MXRJD	XRJD			hif	ptca	sg	m	NA	verb					rnnnn	nnnnn	מחריד		hiph_triliteral	5	1	0	0	0	0	nnnn	nnnn	last	J	1
 1971442	4Q27	Numbers	11	32	M<V[	MM<JV	M<JV			hif	ptca	sg	m	NA	verb				H	nnnnn	nnnnn	ממעיט		hiph_triliteral	2	f1_4	0	1	0	0	nnnn	nnnn	last	J	1
 1972110	4Q27	Numbers	16	5	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הקריב		hiph_triliteral	17	f6_10	0	0	0	0	nnnn	nnnn	last	J	1
 1972183	4Q27	Numbers	16	9	QRB[	HQRJB	QRJB			hif	infc	NA		NA	verb				L	nnnnn	nnnnn	הקריב		hiph_triliteral	22	f6_10	0	1	0	0	nnnn	nnnn	last	J	1
 1972203	4Q27	Numbers	16	10	QRB[	JQRB	QRB			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יקרב		hiph_triliteral	23	f6_10	0	1	0	0	nnn	nnn	last		0
-1973040	4Q27	Numbers	20	28	PCV[	JPCV	PCV			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יפשט		hiph_triliteral	26	f13ii+15_17i	0	1	0	0	rnn	nnn	last		0
+1973040	4Q27	Numbers	20	28	PCV[	JPCV	PCV			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יפשט		hiph_triliteral	26	f13ii+15_17i	0	1	0	0	nnn	nnn	last		0
 1975143	4Q27	Numbers	27	5	QRB[	JQRB	QRB			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יקרב		hiph_triliteral	8	f42_47	0	1	0	0	nnn	nnn	last		0
 1975291	4Q27	Numbers	27	22	<MD[	J<MJDHW	<MJD			hif	wayq	sg	m	p3	verb	HW			W	nnnnnnn	nnnnnnn	יעמידהו		hiph_triliteral	29	f42_47	1	1	0	0	nnnn	nnnn	last	J	1
 1975792	4Q27	Numbers	30	8	XRC[	HXRJC	XRJC			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	החריש		hiph_triliteral	31	f51_54	0	1	0	0	nnnn	nnnn	last	J	1
-1976523	4Q27	Numbers	32	5	<BR[	T<BJRNW	<BJR			hif	impf	sg	m	p2	verb	NW				rnnnnrr	nnnnnnn	תעבירנו		hiph_triliteral	17	f60_64	1	0	0	0	rnnn	nnnn	last	J	1
+1976523	4Q27	Numbers	32	5	<BR[	T<BJRNW	<BJR			hif	impf	sg	m	p2	verb	NW				rnnnnrr	nnnnnnn	תעבירנו		hiph_triliteral	17	f60_64	1	0	0	0	nnnn	nnnn	last	J	1
 1977771	4Q27	Numbers	35	22	CLK[	HCLJK	CLJK			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	השליך		hiph_triliteral	14	f80_84	0	0	0	0	nnnn	nnnn	last	J	1
 1977790	4Q27	Numbers	35	23	NPL[	JPL	PL			hif	wayq	sg	m	p3	verb				W	nnn	nnn	יפל		hiph_triliteral	15	f80_84	0	1	0	0	nn	nn	last		0
 1977823	4Q27	Numbers	35	25	NYL[	HYJLW	YJL			hif	perf	pl		p3	verb				W	nnnnn	nnnnn	הצילו		hiph_triliteral	16	f80_84	0	1	0	0	nnn	nnn	last	J	1
@@ -3793,7 +3792,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1979662	4Q30	Deuteronomy	8	3	>KL[	J>KJLK	>KJL			hif	wayq	sg	m	p3	verb	K			W	nnnnnn	nnnnnn	יאכילך		hiph_triliteral	4	f5	1	1	0	0	nnnn	nnnn	last	J	1
 1980951	4Q30	Deuteronomy	17	20	>RK[	J>RJK	>RJK			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יאריך		hiph_triliteral	11	f36_41	0	0	0	0	nnnn	nnnn	last	J	1
 1981504	4Q30	Deuteronomy	28	48	CMD[	HCMJDW	CMJD			hif	infc	NA		NA	verb	W				nnnnnr	nnnnnn	השמידו		hiph_triliteral	2	f51	1	0	0	0	nnnn	nnnn	last	J	1
-1981970	4Q31	Deuteronomy	2	30	<BR[	H<BRNW	<BR			hif	infc	NA		NA	verb	NW				rnnnnn	nnnnnn	העברנו		hiph_triliteral	11	1	1	0	0	0	rnn	nnn	last		0
+1981970	4Q31	Deuteronomy	2	30	<BR[	H<BRNW	<BR			hif	infc	NA		NA	verb	NW				rnnnnn	nnnnnn	העברנו		hiph_triliteral	11	1	1	0	0	0	nnn	nnn	last		0
 1982444	4Q31	Deuteronomy	3	28	NXL[	JNXL	NXL			hif	impf	sg	m	p3	verb					nnnn	nnnn	ינחל		hiph_triliteral	19	2	0	0	0	0	nnn	nnn	last		0
 1983020	4Q33	Deuteronomy	4	25	K<S[	HK<JSW	K<JS			hif	infc	NA		NA	verb	W			L	nnnnnn	nnnnnn	הכעיסו		hiph_triliteral	4	f1	1	1	0	0	nnnn	nnnn	last	J	1
 1985325	4Q34	Deuteronomy	25	15	>RK[	J>RJKW	>RJK			hif	impf	pl	m	p3	verb					nnnnnn	nnnnnn	יאריכו		hiph_triliteral	2	f6_9	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3803,21 +3802,19 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1986435	4Q35	Deuteronomy	1	45	>ZN[	H>ZJN	>ZJN			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	האזין		hiph_triliteral	6	f5_6	0	0	0	0	nnnn	nnnn	last	J	1
 1986544	4Q35	Deuteronomy	2	28	CBR=[	TCBJRNJ	CBJR			hif	impf	sg	m	p2	verb	NJ				nnnnnnn	nnnnnnn	תשבירני		hiph_triliteral	1	f7	1	0	0	0	nnnn	nnnn	last	J	1
 1987697	4Q37	Deuteronomy	5	5	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	6	1	0	1	0	0	nnn	nnn	last	J	1
-1988959	4Q37	Deuteronomy	32	8	NXL[	HNXJL	NXJL			hif	infc	NA		NA	verb				B	nnnnr	nnnnn	הנחיל		hiph_triliteral	13	12	0	1	0	0	nnnn	nnnn	last	J	1
 1989226	4Q38	Deuteronomy	11	9	>RK[	T>RJKWN	>RJK			hif	impf	pl	m	p2	verb					nnnnnnn	nnnnnnn	תאריכון		hiph_triliteral	6	f2	0	0	0	0	nnnn	nnnn	last	J	1
 1989746	4Q38a	Deuteronomy	20	12	CLM[	TCLJM	CLJM			hif	impf	sg	f	p3	verb					nnnnn	nnnnn	תשלים		hiph_triliteral	7	f2_3	0	0	0	0	nnnn	nnnn	last	J	1
-1990266	4Q38a	Deuteronomy	21	16	NXL[	HNXJL	NXJL			hif	infc	NA		NA	verb					rnnnn	nnnnn	הנחיל		hiph_triliteral	1	f8	0	0	0	0	rnnn	nnnn	last	J	1
+1990266	4Q38a	Deuteronomy	21	16	NXL[	HNXJL	NXJL			hif	infc	NA		NA	verb					rnnnn	nnnnn	הנחיל		hiph_triliteral	1	f8	0	0	0	0	nnnn	nnnn	last	J	1
 1991232	4Q41	Deuteronomy	5	5	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	10	2	0	1	0	0	nnn	nnn	last	J	1
 1991504	4Q41	Deuteronomy	5	16	>RK[	J>RJKWN	>RJK			hif	impf	pl	m	p3	verb					nnnnnnn	nnnnnnn	יאריכון		hiph_triliteral	8	4	0	0	0	0	nnnn	nnnn	last	J	1
 1992251	4Q42	Deuteronomy	28	15	NFG[	HFJGWK	FJG			hif	perf	pl		p3	verb	K			W	nnnnnn	nnnnnn	השיגוך		hiph_triliteral	3	f8	1	1	0	0	nnn	nnn	last	J	1
-1992888	4Q44	Deuteronomy	32	39	NYL[	MYJL	YJL			hif	ptca	sg	m	NA	verb					nnnr	nnnn	מציל		hiph_triliteral	8	f2_5i	0	0	0	0	nnn	nnn	last	J	1
 1993005	4Q45	Deuteronomy	7	2	XRM[	TXRJM	XRJM			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תחרים		hiph_triliteral	1	f2	0	0	0	0	nnnn	nnnn	last	J	1
-1993319	4Q45	Deuteronomy	7	24	CMD[	HCMJDK	CMJD			hif	infc	NA		NA	verb	K				rnnnnn	nnnnnn	השמידך		hiph_triliteral	5	f7_10	1	0	0	0	rnnn	nnnn	last	J	1
+1993319	4Q45	Deuteronomy	7	24	CMD[	HCMJDK	CMJD			hif	infc	NA		NA	verb	K				rnnnnn	nnnnnn	השמידך		hiph_triliteral	5	f7_10	1	0	0	0	nnnn	nnnn	last	J	1
 1994210	4Q45	Deuteronomy	28	15	NFG[	HFJGWK	FJG			hif	perf	pl		p3	verb	K			W	nnnnnn	nnnnnn	השיגוך		hiph_triliteral	4	f33	1	1	0	0	nnn	nnn	last	J	1
 1994330	4Q45	Deuteronomy	32	8	PRD[	HPRJDW	PRJD			hif	infc	NA		NA	verb	W			B	nnnnnn	nnnnnn	הפרידו		hiph_triliteral	4	f35	1	1	0	0	nnnn	nnnn	last	J	1
 1995176	4Q47	Joshua	7	12	CMD[	TCMJDW	CMJD			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תשמידו		hiph_triliteral	2	f9i_12	0	0	0	0	nnnn	nnnn	last	J	1
 1995229	4Q47	Joshua	7	14	QRB[	TQRJBW	QRJB			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תקריבו		hiph_triliteral	5	f9i_12	0	0	0	0	nnnn	nnnn	last	J	1
-1995285	4Q47	Joshua	7	17	QRB[	JQRB	QRB			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יקרב		hiph_triliteral	10	f9i_12	0	1	0	0	rnn	nnn	last		0
+1995285	4Q47	Joshua	7	17	QRB[	JQRB	QRB			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יקרב		hiph_triliteral	10	f9i_12	0	1	0	0	nnn	nnn	last		0
 1995620	4Q47	Joshua	10	4	CLM[	HCLJMH	CLJM			hif	perf	sg	f	p3	verb					nnnnnn	nnnnnn	השלימה		hiph_triliteral	4	f17_18	0	0	0	0	nnnn	nnnn	last	J	1
 1995724	4Q47	Joshua	10	11	CLK[	HCLJK	CLJK			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	השליך		hiph_triliteral	5	f19_22	0	0	0	0	nnnn	nnnn	last	J	1
 1996284	4Q49	Judges	6	4	CXT[	JCXTW	CXT			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	ישחתו		hiph_triliteral	2	f1	0	1	0	0	nnn	nnn	last		0
@@ -3829,9 +3826,6 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2000527	4Q51	1_Samuel	14	48	NYL[	JYL	YL			hif	wayq	sg	m	p3	verb				W	nnn	nnn	יצל		hiph_triliteral	3	f6	0	1	0	0	nn	nn	last		0
 2000679	4Q51	1_Samuel	15	27	XZQ[	JXZQ	XZQ			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יחזק		hiph_triliteral	5	f8_10a_b+11	0	1	0	0	nnn	nnn	last		0
 2001580	4Q51	1_Samuel	25	12	NGD[	JGJDW	GJD			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	יגידו		hiph_triliteral	10	f29_33	0	1	0	0	nnn	nnn	last	J	1
-2002070	4Q51	1_Samuel	27	11	NGD[	JGJDW	GJD			hif	impf	pl	m	p3	verb					nnnrr	nnnnn	יגידו		hiph_triliteral	5	f43	0	0	0	0	nnn	nnn	last	J	1
-2002528	4Q51	1_Samuel	31	2	DBQ[	JDBQW	DBQ			hif	wayq	pl	m	p3	verb				W	nnnrr	nnnnn	ידבקו		hiph_triliteral	3	f48_49	0	1	0	0	nnn	nnn	last		0
-2002809	4Q51	2_Samuel	2	8	<BR[	J<BRHW	<BR			hif	wayq	sg	m	p3	verb	HW			W	rnnrrn	nnnnnn	יעברהו		hiph_triliteral	8	f52a_b+53	1	1	0	0	rnn	nnn	last		0
 2002951	4Q51	2_Samuel	2	16	XZQ[	JXZJQW	XZJQ			hif	wayq	pl	m	p3	verb				W	nnnnnn	nnnnnn	יחזיקו		hiph_triliteral	18	f52a_b+53	0	1	0	0	nnnn	nnnn	last	J	1
 2003988	4Q51	2_Samuel	4	10	NGD[	MGJD	GJD			hif	ptca	sg	m	NA	verb				H	nnnn	nnnn	מגיד		hiph_triliteral	2	f61ii+63_64a_b+65_67	0	1	0	0	nnn	nnn	last	J	1
 2005489	4Q51	2_Samuel	10	19	CLM[	JCLJMW	CLJM			hif	wayq	pl	m	p3	verb				W	nnnnnr	nnnnnn	ישלימו		hiph_triliteral	3	f88	0	1	0	0	nnnn	nnnn	last	J	1
@@ -3862,17 +3856,19 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2017445	4Q56	Isaiah	19	8	CLK[	MCLJKJ	CLJK			hif	ptca	pl	m	NA	verb		J			nnnnnn	nnnnnn	משליכי		hiph_triliteral	13	f10_13	0	0	0	1	nnnn	nnnn	last	J	1
 2018215	4Q56	Isaiah	26	13	ZKR[	NZKJR	ZKJR			hif	impf	pl		p1	verb					nnnnn	nnnnn	נזכיר		hiph_triliteral	10	f16ii+17_20+20a	0	0	0	0	nnnn	nnnn	last	J	1
 2018228	4Q56	Isaiah	26	14	CMD[	TCMJDM	CMJD			hif	wayq	sg	m	p2	verb	M			W	nnnnnn	nnnnnn	תשמידם		hiph_triliteral	11	f16ii+17_20+20a	1	1	0	0	nnnn	nnnn	last	J	1
+2019156	4Q56	Isaiah	42	12	NGD[	JGJDW	GJD			hif	impf	pl	m	p3	verb					rnnnr	nnnnn	יגידו		hiph_triliteral	12	f28_30	0	0	0	0	nnn	nnn	last	J	1
 2019252	4Q56	Isaiah	44	20	NYL[	JYJL	YJL			hif	impf	sg	m	p3	verb					nnnn	nnnn	יציל		hiph_triliteral	3	f31ii	0	0	0	0	nnn	nnn	last	J	1
 2019360	4Q56	Isaiah	44	26	CLM[	JCLM	CLM			hif	impf	sg	m	p3	verb					nnnn	nnnn	ישלם		hiph_triliteral	11	f31ii	0	0	0	0	nnn	nnn	last		0
 2019392	4Q56	Isaiah	44	28	CLM[	JCLM	CLM			hif	impf	sg	m	p3	verb					nnnn	nnnn	ישלם		hiph_triliteral	13	f31ii	0	0	0	0	nnn	nnn	last		0
 2019690	4Q56	Isaiah	51	1	NBV[	HBJVW	BJV			hif	impv	pl	m	NA	verb					nnnnn	nnnnn	הביטו		hiph_triliteral	1	f35	0	0	0	0	nnn	nnn	last	J	1
 2021036	4Q57	Isaiah	23	11	RGZ[	HRGJZ	RGJZ			hif	infc	NA	m	NA	verb				L	nnnnn	nnnnn	הרגיז		hiph_triliteral	15	f9ii+11+12i+52	0	1	0	0	nnnn	nnnn	last	J	1
-2021588	4Q57	Isaiah	25	11	CPL[	HCPJL	CPJL			hif	perf	sg	m	p3	verb				W	rnnnn	nnnnn	השפיל		hiph_triliteral	25	f12ii+14_15+53	0	1	0	0	rnnn	nnnn	last	J	1
+2021588	4Q57	Isaiah	25	11	CPL[	HCPJL	CPJL			hif	perf	sg	m	p3	verb				W	rnnnn	nnnnn	השפיל		hiph_triliteral	25	f12ii+14_15+53	0	1	0	0	nnnn	nnnn	last	J	1
 2021599	4Q57	Isaiah	25	12	CPL[	HCPJL	CPJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	השפיל		hiph_triliteral	26	f12ii+14_15+53	0	0	0	0	nnnn	nnnn	last	J	1
 2021600	4Q57	Isaiah	25	12	NG<[	HGJ<	GJ<			hif	perf	sg	m	p3	verb					nnnn	nnnn	הגיע		hiph_triliteral	26	f12ii+14_15+53	0	0	0	0	nnn	nnn	last	J	1
-2023017	4Q57	Isaiah	52	13	FKL[	JFKJL	FKJL			hif	impf	sg	m	p3	verb					rnnnn	nnnnn	ישכיל		hiph_triliteral	6	f36_38	0	0	0	0	rnnn	nnnn	last	J	1
+2021667	4Q57	Isaiah	26	5	NG<[	JGJ<NH	GJ<			hif	impf	sg	m	p3	verb	NH				rnnnnn	nnnnnn	יגיענה		hiph_triliteral	32	f12ii+14_15+53	1	0	0	0	nnn	nnn	last	J	1
+2023017	4Q57	Isaiah	52	13	FKL[	JFKJL	FKJL			hif	impf	sg	m	p3	verb					rnnnn	nnnnn	ישכיל		hiph_triliteral	6	f36_38	0	0	0	0	nnnn	nnnn	last	J	1
 2023994	4Q58	Isaiah	47	3	PG<[	>PGJ<	PGJ<			hif	impf	sg		p1	verb					nnnnn	nnnnn	אפגיע		hiph_triliteral	20	2	0	0	0	0	nnnn	nnnn	last	J	1
-2024097	4Q58	Isaiah	48	9	KRT[	HKRJTK	KRJT			hif	infc	NA		NA	verb	K				rnnnnn	nnnnnn	הכריתך		hiph_triliteral	18	3	1	0	0	0	rnnn	nnnn	last	J	1
+2024097	4Q58	Isaiah	48	9	KRT[	HKRJTK	KRJT			hif	infc	NA		NA	verb	K				rnnnnn	nnnnnn	הכריתך		hiph_triliteral	18	3	1	0	0	0	nnnn	nnnn	last	J	1
 2024157	4Q58	Isaiah	48	14	NGD[	HGJD	GJD			hif	perf	sg	m	p3	verb					nnnn	nnnn	הגיד		hiph_triliteral	22	3	0	0	0	0	nnn	nnn	last	J	1
 2024177	4Q58	Isaiah	48	15	YLX[	HYLJX	YLJX			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	הצליח		hiph_triliteral	23	3	0	1	0	0	nnnn	nnnn	last	J	1
 2024215	4Q58	Isaiah	48	17	DRK[	MDRJKK	DRJK			hif	ptca	sg	m	NA	verb	K				nnnnnn	nnnnnn	מדריכך		hiph_triliteral	2	4	1	0	0	0	nnnn	nnnn	last	J	1
@@ -3883,25 +3879,27 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2024727	4Q58	Isaiah	53	10	>RK[	H>RJK	>RJK			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	האריך		hiph_triliteral	19	8	0	1	0	0	nnnn	nnnn	last	J	1
 2024745	4Q58	Isaiah	53	11	YDQ[	JYDJQ	YDJQ			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יצדיק		hiph_triliteral	20	8	0	0	0	0	nnnn	nnnn	last	J	1
 2024807	4Q58	Isaiah	54	2	RXB[	HRXJBJ	RXJB			hif	impv	sg	f	NA	verb					nnnnnn	nnnnnn	הרחיבי		hiph_triliteral	24	8	0	0	0	0	nnnn	nnnn	last	J	1
-2024816	4Q58	Isaiah	54	2	>RK[	H>RJKJ	>RJK			hif	impv	sg	f	NA	verb					rnnnrr	nnnnnn	האריכי		hiph_triliteral	1	9	0	0	0	0	rnnn	nnnn	last	J	1
 2025043	4Q58	Isaiah	57	12	NGD[	>GJD	GJD			hif	impf	sg		p1	verb					nnnn	nnnn	אגיד		hiph_triliteral	17	11	0	0	0	0	nnn	nnn	last	J	1
 2025054	4Q58	Isaiah	57	13	NYL[	JYJLWK	YJL			hif	impf	pl	m	p3	verb	K				nnnnnn	nnnnnn	יצילוך		hiph_triliteral	18	11	1	0	0	0	nnn	nnn	last	J	1
 2025145	4Q58	Isaiah	57	17	STR[	>STR	STR			hif	impf	sg		p1	verb				W	nnnn	nnnn	אסתר		hiph_triliteral	24	11	0	1	0	0	nnn	nnn	last		0
 2025213	4Q58	Isaiah	58	1	NGD[	HGD	GD			hif	impv	sg	m	NA	verb				W	nnn	nnn	הגד		hiph_triliteral	7	12	0	1	0	0	nn	nn	last		0
 2025742	4Q59	Isaiah	8	13	QDC[	TQDJCW	QDJC			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תקדישו		hiph_triliteral	10	f4_10	0	0	0	0	nnnn	nnnn	last	J	1
 2026625	4Q60	Isaiah	1	15	<LM[	><LJM	<LJM			hif	impf	sg		p1	verb					nnnnn	nnnnn	אעלים		hiph_triliteral	7	f1_2	0	0	0	0	nnnn	nnnn	last	J	1
-2027392	4Q60	Isaiah	8	8	NG<[	JGJ<	GJ<			hif	impf	sg	m	p3	verb					nnnr	nnnn	יגיע		hiph_triliteral	22	f12ii+14+15	0	0	0	0	nnn	nnn	last	J	1
+2026667	4Q60	Isaiah	1	18	>DM[	J>DMW	>DM			hif	impf	pl	m	p3	verb					rrnnn	nnnnn	יאדמו		hiph_triliteral	3	f3_6	0	0	0	0	rnn	nnn	last		0
 2028118	4Q61	Isaiah	42	16	DRK[	>DRJKM	DRJK			hif	impf	sg		p1	verb	M				nnnnnn	nnnnnn	אדריכם		hiph_triliteral	3	f1_8	1	0	0	0	nnnn	nnnn	last	J	1
 2028231	4Q61	Isaiah	42	23	>ZN[	J>ZJN	>ZJN			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יאזין		hiph_triliteral	10	f1_8	0	0	0	0	nnnn	nnnn	last	J	1
 2028583	4Q62	Isaiah	42	9	NGD[	MGJD	GJD			hif	ptca	sg	m	NA	verb					nnnn	nnnn	מגיד		hiph_triliteral	7	f1_2	0	0	0	0	nnn	nnn	last	J	1
-2028739	4Q63	Isaiah	1	2	>ZN[	HZJNJ	ZJN			hif	impv	sg	f	NA	verb				W	nnnrr	nnnnn	הזיני		hiph_triliteral	3	f1	0	1	0	0	nnn	nnn	last	J	1
 2028877	4Q64	Isaiah	28	29	NPL[	HPJL	PJL			hif	perf	sg	m	p3	verb					nnnn	nnnn	הפיל		hiph_triliteral	3	f1_5	0	0	0	0	nnn	nnn	last	J	1
 2029125	4Q65	Isaiah	8	13	<RY[	M<RYKM	<RY			hif	ptca	sg	m	NA	verb	KM				nnnnnn	nnnnnn	מערצכם		hiph_triliteral	35	f2	1	0	0	0	nnn	nnn	last		0
 2029351	4Q67	Isaiah	58	14	RKB[	HRKBK	RKB			hif	perf	sg	m	p3	verb	K			W	nnnnn	nnnnn	הרכבך		hiph_triliteral	5	f1	1	1	0	0	nnn	nnn	last		0
+2029503	4Q69	Isaiah	5	29	NYL[	MYJL	YJL			hif	ptca	sg	m	NA	verb					rnnn	nnnn	מציל		hiph_triliteral	3	f1_2	0	0	0	0	nnn	nnn	last	J	1
 2029516	4Q69	Isaiah	5	30	NBV[	HBJV	BJV			hif	perf	sg	m	p3	verb				W	nnnn	nnnn	הביט		hiph_triliteral	4	f1_2	0	1	0	0	nnn	nnn	last	J	1
+2029832	4Q70	Jeremiah	7	33	XRD[	MXRJD	XRJD			hif	ptca	sg	m	NA	verb					rrnnn	nnnnn	מחריד		hiph_triliteral	6	f3+4i+5_7	0	0	0	0	rnnn	nnnn	last	J	1
 2030359	4Q70	Jeremiah	9	2	DRK[	JDRKW	DRK			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	ידרכו		hiph_triliteral	30	f3+4i+5_7	0	1	0	0	nnn	nnn	last		0
 2030543	4Q70	Jeremiah	9	14	>KL[	M>KJLM	>KJL			hif	ptca	sg	m	NA	verb	M				nnnnnn	nnnnnn	מאכילם		hiph_triliteral	14	f4ii+8_10	1	0	0	0	nnnn	nnnn	last	J	1
+2030848	4Q70	Jeremiah	12	3	NTQ[	HTQM	TQ			hif	impv	sg	m	NA	verb	M				rnnn	nnnn	התקם		hiph_triliteral	1	f16	1	0	0	0	nn	nn	last		0
 2032991	4Q72	Jeremiah	8	21	XZQ[	HXZQTNJ	XZQT			hif	perf	sg	f	p3	verb	NJ				nnnnnnn	nnnnnnn	החזקתני		hiph_triliteral	2	f4_5	1	0	0	0	nnnn	nnnn	last		0
+2034708	4Q72	Jeremiah	31	9	HLK[	>WLJKM	WLJK			hif	impf	sg		p1	verb	M				rrnnnn	nnnnnn	אוליכם		hiph_triliteral	8	f44_50	1	0	0	0	rnnn	nnnn	last	J	1
 2034885	4Q72	Jeremiah	31	21	NYB[	HYJBJ	YJB			hif	impv	sg	f	NA	verb					nnnnn	nnnnn	הציבי		hiph_triliteral	10	f47_48ii+51_54	0	0	0	0	nnn	nnn	last	J	1
 2035022	4Q72	Jeremiah	33	18	QVR[	MQVJR	QVJR			hif	ptca	sg	m	NA	verb				W	nnnnn	nnnnn	מקטיר		hiph_triliteral	3	f55ii	0	1	0	0	nnnn	nnnn	last	J	1
 2036816	4Q76	Malachi	3	3	NGC[	MGJCJ	GJC			hif	ptca	pl	m	NA	verb		J			nnnnn	nnnnn	מגישי		hiph_triliteral	18	2	0	0	0	1	nnn	nnn	last	J	1
@@ -3913,14 +3911,15 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2040531	4Q80	Zechariah	1	4	QCB[	HQCJBW	QCJB			hif	perf	pl		p3	verb					nnnnnr	nnnnnn	הקשיבו		hiph_triliteral	2	f3	0	0	0	0	nnnn	nnnn	last	J	1
 2041530	4Q81	Jonah	1	7	NPL[	JPJLW	PJL			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	יפילו		hiph_triliteral	4	1	0	1	0	0	nnn	nnn	last	J	1
 2041587	4Q81	Jonah	1	10	NGD[	HGJD	GJD			hif	perf	sg	m	p3	verb					nnnn	nnnn	הגיד		hiph_triliteral	4	2	0	0	0	0	nnn	nnn	last	J	1
+2043812	4Q82	Joel	4	11	NXT[	HNXT	NXT			hif	impv	sg	m	NA	verb					rrnn	nnnn	הנחת		hiph_triliteral	10	f31bR+38_40a	0	0	0	0	rnn	nnn	last		0
 2044395	4Q82	Amos	4	7	MVR[	>MVJR	MVJR			hif	impf	sg		p1	verb					nnnnn	nnnnn	אמטיר		hiph_triliteral	18	f47ai_48	0	0	0	0	nnnn	nnnn	last	J	1
 2044689	4Q82	Amos	6	3	NGC[	TGJCWN	GJC			hif	wayq	pl	m	p2	verb				W	nnnnnn	nnnnnn	תגישון		hiph_triliteral	4	f47b+51_58	0	1	0	0	nnn	nnn	last	J	1
-2044764	4Q82	Amos	6	8	T>B=[	MT>JB	T>JB			hif	ptca	sg	m	NA	verb					rnnnn	nnnnn	מתאיב		hiph_triliteral	10	f47b+51_58	0	0	0	0	rnnn	nnnn	last	J	1
+2044764	4Q82	Amos	6	8	T>B=[	MT>JB	T>JB			hif	ptca	sg	m	NA	verb					rnnnn	nnnnn	מתאיב		hiph_triliteral	10	f47b+51_58	0	0	0	0	nnnn	nnnn	last	J	1
 2045232	4Q82	Amos	8	5	CBR=[	NCBJM	CBJM			hif	impf	pl		p1	verb				W	nnnnn	nnnnn	נשבים		hiph_triliteral	22	f52b_54b+56b+59_64	0	1	0	0	nnnn	nnnn	last	J	1
 2045896	4Q82	Jonah	1	8	NGD[	HGJDH	GJD			hif	impv	sg	m	NA	verb					nnnnn	nnnnn	הגידה		hiph_triliteral	14	f76_78i+79_81	0	0	0	0	nnn	nnn	last	J	1
 2045976	4Q82	Jonah	2	5	NBV[	HBJV	BJV			hif	infc	NA		NA	verb				L	nnnn	nnnn	הביט		hiph_triliteral	4	f78ii+82_87	0	1	0	0	nnn	nnn	last	J	1
 2046145	4Q82	Jonah	4	6	NYL[	HYL	YL			hif	infc	NA		NA	verb				L	nnn	nnn	הצל		hiph_triliteral	3	f88_91i	0	1	0	0	nn	nn	last		0
-2046917	4Q83	Psalms	5	10	XLQ=[	JXLJQWN	XLJQ			hif	impf	pl	m	p3	verb					rnnnnnn	nnnnnnn	יחליקון		hiph_triliteral	2	f1	0	0	0	0	rnnn	nnnn	last	J	1
+2046917	4Q83	Psalms	5	10	XLQ=[	JXLJQWN	XLJQ			hif	impf	pl	m	p3	verb					rnnnnnn	nnnnnnn	יחליקון		hiph_triliteral	2	f1	0	0	0	0	nnnn	nnnn	last	J	1
 2046919	4Q83	Psalms	5	11	>CM[	H>CJMW	>CJM			hif	impv	sg	m	NA	verb	W				nnnnnn	nnnnnn	האשימו		hiph_triliteral	2	f1	1	0	0	0	nnnn	nnnn	last	J	1
 2047267	4Q83	Psalms	35	2	XZQ[	HXZQ	XZQ			hif	impv	sg	m	NA	verb					nnnn	nnnn	החזק		hiph_triliteral	3	f5	0	0	0	0	nnn	nnn	last		0
 2047644	4Q83	Psalms	38	17	GDL[	JGDJLW	GDJL			hif	impf	pl	m	p3	verb					nnnnnn	nnnnnn	יגדילו		hiph_triliteral	2	f9ii	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3939,20 +3938,19 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2049120	4Q84	Psalms	103	5	FB<[	MFBJ<	FBJ<			hif	ptca	sg	m	NA	verb				H	nnnnn	nnnnn	משביע		hiph_triliteral	3	f15iv+21ii_24	0	1	0	0	nnnn	nnnn	last	J	1
 2049177	4Q84	Psalms	103	12	RXQ[	HRXJQ	RXJQ			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הרחיק		hiph_triliteral	2	f15v+25i	0	0	0	0	nnnn	nnnn	last	J	1
 2049449	4Q84	Psalms	118	25	YLX[	HYLJXH	YLJX			hif	impv	sg	m	NA	verb					nnnnnn	nnnnnn	הצליחה		hiph_triliteral	15	f30ii+32i+33_34	0	0	0	0	nnnn	nnnn	last	J	1
-2049563	4Q85	Psalms	17	1	>ZN[	H>ZJNH	>ZJN			hif	impv	sg	m	NA	verb					rnnnnr	nnnnnn	האזינה		hiph_triliteral	2	f2	0	0	0	0	rnnn	nnnn	last	J	1
+2049563	4Q85	Psalms	17	1	>ZN[	H>ZJNH	>ZJN			hif	impv	sg	m	NA	verb					rnnnnr	nnnnnn	האזינה		hiph_triliteral	2	f2	0	0	0	0	nnnn	nnnn	last	J	1
 2049890	4Q85	Psalms	27	14	>MY[	J>MY	>MY			hif	impf	sg	m	p3	verb				W	nnnn	nnnn	יאמץ		hiph_triliteral	3	f6_7	0	1	0	0	nnn	nnn	last		0
 2050360	4Q85	Psalms	50	19	YMD[	TYMJD	YMJD			hif	impf	sg	f	p3	verb					nnnnn	nnnnn	תצמיד		hiph_triliteral	24	f15ii_16	0	0	0	0	nnnn	nnnn	last	J	1
 2050396	4Q85	Psalms	50	22	NYL[	MYJL	YJL			hif	ptca	sg	m	NA	verb					nnnn	nnnn	מציל		hiph_triliteral	28	f15ii_16	0	0	0	0	nnn	nnn	last	J	1
 2050685	4Q86	Psalms	147	14	FB<[	JFBJ<K	FBJ<			hif	impf	sg	m	p3	verb	K				nnnnnn	nnnnnn	ישביעך		hiph_triliteral	2	2	1	0	0	0	nnnn	nnnn	last	J	1
-2050706	4Q86	Psalms	147	17	CLK[	MCLJK	CLJK			hif	ptca	sg	m	NA	verb					nnnnr	nnnnn	משליך		hiph_triliteral	5	2	0	0	0	0	nnnn	nnnn	last	J	1
 2050818	4Q86	Psalms	104	11	CBR[	JCKJRW	CKJR			hif	impf	pl	m	p3	verb					nnnnnn	nnnnnn	ישכירו		hiph_triliteral	6	3	0	0	0	0	nnnn	nnnn	last	J	1
 2051229	4Q87	Psalms	109	13	KRT[	HKRJT	KRJT			hif	infc	NA		NA	verb				L	nnnnn	nnnnn	הכרית		hiph_triliteral	1	f11	0	1	0	0	nnnn	nnnn	last	J	1
-2051525	4Q87	Psalms	105	40	FB<[	JFBJ<M	FBJ<			hif	impf	sg	m	p3	verb	M				rnnnnn	nnnnnn	ישביעם		hiph_triliteral	4	f18ii+20_24	1	0	0	0	rnnn	nnnn	last	J	1
+2051525	4Q87	Psalms	105	40	FB<[	JFBJ<M	FBJ<			hif	impf	sg	m	p3	verb	M				rnnnnn	nnnnnn	ישביעם		hiph_triliteral	4	f18ii+20_24	1	0	0	0	nnnn	nnnn	last	J	1
 2051651	4Q87	Psalms	125	5	HLK[	JWLJKM	WLJK			hif	impf	sg	m	p3	verb	M				nnnnnn	nnnnnn	יוליכם		hiph_triliteral	5	f26i	1	0	0	0	nnnn	nnnn	last	J	1
 2051685	4Q87	Psalms	126	2	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הגדיל		hiph_triliteral	8	f26i	0	0	0	0	nnnn	nnnn	last	J	1
 2051692	4Q87	Psalms	126	3	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הגדיל		hiph_triliteral	8	f26i	0	0	0	0	nnnn	nnnn	last	J	1
 2051837	4Q88	Psalms	22	17	NQP[	HQJPNJ	QJP			hif	perf	pl		p3	verb	NJ				nnnnnn	nnnnnn	הקיפני		hiph_triliteral	25	f1_2	1	0	0	0	nnn	nnn	last	J	1
-2052037	4Q88	Psalms	107	25	<MD[	J<MD	<MD			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יעמד		hiph_triliteral	14	3	0	1	0	0	rnn	nnn	last		0
+2052037	4Q88	Psalms	107	25	<MD[	J<MD	<MD			hif	wayq	sg	m	p3	verb				W	rnnn	nnnn	יעמד		hiph_triliteral	14	3	0	1	0	0	nnn	nnn	last		0
 2052077	4Q88	Psalms	107	29	HPK[	JWPK	WPK			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יופך		hiph_triliteral	21	3	0	1	0	0	nnn	nnn	last		0
 2052254	4Q89	Psalms	119	37	<BR[	H<BJR	<BJR			hif	impv	sg	m	NA	verb					nnnnn	nnnnn	העביר		hiph_triliteral	1	f1i	0	0	0	0	nnnn	nnnn	last	J	1
 2052271	4Q89	Psalms	119	39	<BR[	H<BR	<BR			hif	impv	sg	m	NA	verb					nnnn	nnnn	העבר		hiph_triliteral	3	f1i	0	0	0	0	nnn	nnn	last		0
@@ -3965,9 +3963,9 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2054892	4Q99	Job	37	5	R<M[	JR<M	R<M			hif	impf	sg	m	p3	verb					nnnn	nnnn	ירעם		hiph_triliteral	15	f16ii	0	0	0	0	nnn	nnn	last		0
 2054953	4Q100	Job	8	15	XZQ[	JXZQ	XZQ			hif	impf	sg	m	p3	verb					nnnn	nnnn	יחזק		hiph_triliteral	1	f1	0	0	0	0	nnn	nnn	last		0
 2055426	4Q103	Proverbs	14	35	FKL[	MFKJL	FKJL			hif	ptca	sg	m	NA	verb					nnnnn	nnnnn	משכיל		hiph_triliteral	5	f5_7i+8_10	0	0	0	0	nnnn	nnnn	last	J	1
-2055449	4Q103	Proverbs	15	2	NB<[	JBJ<	BJ<			hif	impf	sg	m	p3	verb					nnnr	nnnn	יביע		hiph_triliteral	7	f5_7i+8_10	0	0	0	0	nnn	nnn	last	J	1
-2055563	4Q103	Proverbs	15	24	FKL[	MFKJL	FKJL			hif	ptca	sg	m	NA	verb				L	rnnnr	nnnnn	משכיל		hiph_triliteral	6	f7ii+11_14	0	1	0	0	rnnn	nnnn	last	J	1
 2055575	4Q103	Proverbs	15	25	NYB[	JYB	YB			hif	impf	sg	m	p3	verb				W	nnn	nnn	יצב		hiph_triliteral	7	f7ii+11_14	0	1	0	0	nn	nn	last		0
+2056229	4Q106	Song_of_songs	4	2	T>M[	MT>JMWT	T>JM			hif	ptca	pl	f	NA	verb		WT			rrnnnnn	nnnnnnn	מתאימות		hiph_triliteral	10	f2i+3_5	0	0	0	1	rnnn	nnnn	last	J	1
+2056446	4Q107	Song_of_songs	2	9	CGX[	MCGJX	CGJX			hif	ptca	sg	m	NA	verb					nrnnn	nnnnn	משגיח		hiph_triliteral	1	f1	0	0	0	0	rnnn	nnnn	last	J	1
 2056489	4Q107	Song_of_songs	2	12	NG<[	HGJ<	GJ<			hif	perf	sg	m	p3	verb					nnnn	nnnn	הגיע		hiph_triliteral	4	f1	0	0	0	0	nnn	nnn	last	J	1
 2056704	4Q107	Song_of_songs	4	2	T>M[	MT>MWT	T>M			hif	ptca	pl	f	NA	verb		WT			nnnnnn	nnnnnn	מתאמות		hiph_triliteral	4	f2ii	0	0	0	1	nnn	nnn	last		0
 2057627	4Q111	Lamentations	1	9	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הגדיל		hiph_triliteral	10	2	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3975,7 +3973,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2057716	4Q111	Lamentations	1	14	KCL[	HKCJL	KCJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הכשיל		hiph_triliteral	5	3	0	0	0	0	nnnn	nnnn	last	J	1
 2059470	4Q112	Daniel	8	4	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb				W	nnnnn	nnnnn	הגדיל		hiph_triliteral	17	f14	0	1	0	0	nnnn	nnnn	last	J	1
 2060765	4Q113	Daniel	8	4	GDL[	HGDL	GDL			hif	perf	sg	m	p3	verb				W	nnnn	nnnn	הגדל		hiph_triliteral	9	f16_18i+19	0	1	0	0	nnn	nnn	last		0
-2060822	4Q113	Daniel	8	7	NG<[	MGJ<	GJ<			hif	ptca	sg	m	NA	verb					nnnr	nnnn	מגיע		hiph_triliteral	12	f16_18i+19	0	0	0	0	nnn	nnn	last	J	1
+2060867	4Q113	Daniel	8	8	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb					rrnnn	nnnnn	הגדיל		hiph_triliteral	15	f16_18i+19	0	0	0	0	rnnn	nnnn	last	J	1
 2061276	4Q114	Daniel	11	1	XZQ[	MXZQ	XZQ			hif	ptca	sg	m	NA	verb				L	nnnn	nnnn	מחזק		hiph_triliteral	14	2	0	1	0	0	nnn	nnn	last		0
 2061285	4Q114	Daniel	11	2	NGD[	>GJD	GJD			hif	impf	sg		p1	verb					nnnn	nnnn	אגיד		hiph_triliteral	15	2	0	0	0	0	nnn	nnn	last	J	1
 2061297	4Q114	Daniel	11	2	<CR[	J<CJR	<CJR			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יעשיר		hiph_triliteral	16	2	0	0	0	0	nnnn	nnnn	last	J	1
@@ -3985,7 +3983,6 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2067605	4Q137	Deuteronomy	5	5	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	12	f1	0	1	0	0	nnn	nnn	last	J	1
 2068665	4Q138	Deuteronomy	11	9	>RK[	T>RKWN	>RK			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תארכון		hiph_triliteral	21	f1	0	0	0	0	nnn	nnn	last		0
 2069526	4Q140	Deuteronomy	6	2	>RK[	J>RKWN	>RK			hif	impf	pl	m	p3	verb					nnnnnn	nnnnnn	יארכון		hiph_triliteral	27	f1	0	0	0	0	nnn	nnn	last		0
-2069637	4Q141	Deuteronomy	32	16	K<S[	JK<JSWNJ	K<JS			hif	impf	pl	m	p3	verb	NJ				rnnnrnnn	nnnnnnnn	יכעיסוני		hiph_triliteral	9	f1i	1	0	0	0	rnnn	nnnn	last	J	1
 2073461	5Q6	Lamentations	5	1	NBV[	HBJVH	BJV			hif	impv	sg	m	NA	verb					nnnnn	nnnnn	הביטה		hiph_triliteral	5	f1iv	0	0	0	0	nnn	nnn	last	J	1
 2073970	6Q2	Leviticus	8	13	QRB[	JQRB	QRB			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יקרב		hiph_triliteral	2	f1	0	1	0	0	nnn	nnn	last		0
 2077369	8Q3	Deuteronomy	5	5	NGD[	HGD	GD			hif	infc	NA		NA	verb				L	nnn	nnn	הגד		hiph_triliteral	19	f17_25	0	1	0	0	nn	nn	last		0
@@ -3998,6 +3995,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2080448	11Q1	Leviticus	22	24	QRB[	TQRJBW	QRJB			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תקריבו		hiph_triliteral	6	1+Lii	0	0	0	0	nnnn	nnnn	last	J	1
 2080465	11Q1	Leviticus	22	25	QRB[	QRJBW	QRJB			hif	impf	pl	m	p2	verb					nnnnn	nnnnn	קריבו		hiph_triliteral	7	1+Lii	0	0	0	0	nnnn	nnnn	last	J	1
 2081016	11Q1	Leviticus	26	22	M<V[	HM<JVH	M<JV			hif	perf	sg	f	p3	verb				W	nnnnnn	nnnnnn	המעיטה		hiph_triliteral	6	5	0	1	0	0	nnnn	nnnn	last	J	1
+2081080	11Q1	Leviticus	27	11	<MD[	H<MJD	<MJD			hif	perf	sg	m	p3	verb				W	nrnnn	nnnnn	העמיד		hiph_triliteral	1	6	0	1	0	0	rnnn	nnnn	last	J	1
 2081120	11Q1	Leviticus	27	14	QDC[	JQDJC	QDJC			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יקדיש		hiph_triliteral	3	6	0	0	0	0	nnnn	nnnn	last	J	1
 2081127	11Q1	Leviticus	27	14	<RK[	H<RJKW	<RJK			hif	perf	sg	m	p3	verb	W			W	nnnnnn	nnnnnn	העריכו		hiph_triliteral	3	6	1	1	0	0	nnnn	nnnn	last	J	1
 2081137	11Q1	Leviticus	27	14	<RK[	J<RJK	<RJK			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יעריך		hiph_triliteral	4	6	0	0	0	0	nnnn	nnnn	last	J	1
@@ -4007,6 +4005,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2081200	11Q1	Leviticus	27	18	QDC[	JQDJC	QDJC			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יקדיש		hiph_triliteral	7	6	0	0	0	0	nnnn	nnnn	last	J	1
 2081235	11Q1	Leviticus	27	19	QDC[	MQDJC	QDJC			hif	ptca	sg	m	NA	verb				H	nnnnn	nnnnn	מקדיש		hiph_triliteral	9	6	0	1	0	0	nnnn	nnnn	last	J	1
 2081487	11Q2	Leviticus	10	1	QRB[	JQRJBW	QRJB			hif	wayq	pl	m	p3	verb				W	nnnnnn	nnnnnn	יקריבו		hiph_triliteral	6	f2	0	1	0	0	nnnn	nnnn	last	J	1
+2082800	11Q5	Psalms	104	32	NBV[	MBJV	BJV			hif	ptca	sg	m	NA	verb				H	rnnn	nnnn	מביט		hiph_triliteral	11	fEii	0	1	0	0	nnn	nnn	last	J	1
 2082983	11Q5	Psalms	105	10	<MD[	J<MJDH	<MJD			hif	wayq	sg	m	p3	verb	H			W	nnnnnn	nnnnnn	יעמידה		hiph_triliteral	15	fEiii	1	1	0	0	nnnn	nnnn	last	J	1
 2083303	11Q5	Psalms	148	6	<MD[	J<MJDM	<MJD			hif	wayq	sg	m	p3	verb	M			W	nnnnnn	nnnnnn	יעמידם		hiph_triliteral	10	2	1	1	0	0	nnnn	nnnn	last	J	1
 2083685	11Q5	Psalms	126	2	GDL[	HGDJL	GDJL			hif	perf	sg	m	p3	verb					nnnnn	nnnnn	הגדיל		hiph_triliteral	11	4	0	0	0	0	nnnn	nnnn	last	J	1
@@ -4037,7 +4036,8 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2086504	11Q5	Psalms	143	7	STR[	TSTR	STR			hif	impf	sg	m	p2	verb					nnnn	nnnn	תסתר		hiph_triliteral	13	25	0	0	0	0	nnn	nnn	last		0
 2087135	11Q7	Psalms	12	5	GBR[	NGBJR	GBJR			hif	impf	pl		p1	verb					nnnnn	nnnnn	נגביר		hiph_triliteral	1	f4_7	0	0	0	0	nnnn	nnnn	last	J	1
 2087206	11Q7	Psalms	13	2	STR[	TSTJR	STJR			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תסתיר		hiph_triliteral	6	f4_7	0	0	0	0	nnnn	nnnn	last	J	1
-2087274	11Q7	Psalms	14	1	T<B[	HT<JBW	T<JB			hif	perf	pl		p3	verb					rnnnnr	nnnnnn	התעיבו		hiph_triliteral	11	f4_7	0	0	0	0	rnnn	nnnn	last	J	1
+2087274	11Q7	Psalms	14	1	T<B[	HT<JBW	T<JB			hif	perf	pl		p3	verb					rnnnnr	nnnnnn	התעיבו		hiph_triliteral	11	f4_7	0	0	0	0	nnnn	nnnn	last	J	1
+2087291	11Q7	Psalms	14	2	FKL[	MFKJL	FKJL			hif	ptca	sg	m	NA	verb					nrnnn	nnnnn	משכיל		hiph_triliteral	12	f4_7	0	0	0	0	rnnn	nnnn	last	J	1
 2087828	11Q8	Psalms	18	28	CPL[	TCPJL	CPJL			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תשפיל		hiph_triliteral	3	f3	0	0	0	0	nnnn	nnnn	last	J	1
 2089374	Xq2	Deuteronomy	6	2	>RK[	J>RJKWN	>RJK			hif	impf	pl	m	p3	verb					nnnnnnn	nnnnnnn	יאריכון		hiph_triliteral	21	1	0	0	0	0	nnnn	nnnn	last	J	1
 2089575	Xq3	Deuteronomy	5	5	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	12	1	0	1	0	0	nnn	nnn	last	J	1
@@ -4055,29 +4055,29 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2093398	Mur88	Obadiah	1	14	SGR[	TSGR	SGR			hif	impf	sg	m	p2	verb					nnnn	nnnn	תסגר		hiph_triliteral	23	9	0	0	0	0	nnn	nnn	last		0
 2093710	Mur88	Jonah	1	7	NPL[	NPJLH	PJL			hif	impf	pl		p1	verb				W	nnnnn	nnnnn	נפילה		hiph_triliteral	11	10	0	1	0	0	nnn	nnn	last	J	1
 2093724	Mur88	Jonah	1	7	NPL[	JPLW	PL			hif	wayq	pl	m	p3	verb				W	nnnn	nnnn	יפלו		hiph_triliteral	12	10	0	1	0	0	nn	nn	last		0
+2093736	Mur88	Jonah	1	8	NGD[	HGJDH	GJD			hif	impv	sg	m	NA	verb					rnnnn	nnnnn	הגידה		hiph_triliteral	12	10	0	0	0	0	nnn	nnn	last	J	1
 2093810	Mur88	Jonah	1	10	NGD[	HGJD	GJD			hif	perf	sg	m	p3	verb					nnnn	nnnn	הגיד		hiph_triliteral	17	10	0	0	0	0	nnn	nnn	last	J	1
 2093997	Mur88	Jonah	2	4	CLK[	TCLJKNJ	CLJK			hif	wayq	sg	m	p2	verb	NJ			W	nnnnnnn	nnnnnnn	תשליכני		hiph_triliteral	29	10	1	1	0	0	nnnn	nnnn	last	J	1
 2094022	Mur88	Jonah	2	5	NBV[	HBJV	BJV			hif	infc	NA		NA	verb				L	nnnn	nnnn	הביט		hiph_triliteral	31	10	0	1	0	0	nnn	nnn	last	J	1
-2094176	Mur88	Jonah	3	5	>MN[	J>MJNW	>MJN			hif	wayq	pl	m	p3	verb				W	nnnnrn	nnnnnn	יאמינו		hiph_triliteral	4	11	0	1	0	0	nnnn	nnnn	last	J	1
 2094205	Mur88	Jonah	3	6	<BR[	J<BR	<BR			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יעבר		hiph_triliteral	5	11	0	1	0	0	nnn	nnn	last		0
 2094219	Mur88	Jonah	3	7	Z<Q[	JZ<Q	Z<Q			hif	wayq	sg	m	p3	verb				W	nnnn	nnnn	יזעק		hiph_triliteral	6	11	0	1	0	0	nnn	nnn	last		0
 2094445	Mur88	Jonah	4	6	NYL[	HYJL	YJL			hif	infc	NA		NA	verb				L	nnnn	nnnn	הציל		hiph_triliteral	21	11	0	1	0	0	nnn	nnn	last	J	1
 2094865	Mur88	Micah	1	16	RXB[	HRXBJ	RXB			hif	impv	sg	f	NA	verb					nnnnr	nnnnn	הרחבי		hiph_triliteral	14	12	0	0	0	0	nnn	nnn	last		0
-2094978	Mur88	Micah	2	6	NVP[	TVPW	VP			hif	impf	pl	m	p2	verb					nnrr	nnnn	תטפו		hiph_triliteral	23	12	0	0	0	0	nn	nn	last		0
+2094979	Mur88	Micah	2	6	NVP[	JVJPWN	VJP			hif	impf	pl	m	p3	verb					rnnnnn	nnnnnn	יטיפון		hiph_triliteral	23	12	0	0	0	0	nnn	nnn	last	J	1
 2094981	Mur88	Micah	2	6	NVP[	JVPW	VP			hif	impf	pl	m	p3	verb					nnnr	nnnn	יטפו		hiph_triliteral	23	12	0	0	0	0	nn	nn	last		0
-2095018	Mur88	Micah	2	8	PCV[	TPCVWN	PCV			hif	impf	pl	m	p2	verb					rnnnnr	nnnnnn	תפשטון		hiph_triliteral	26	12	0	0	0	0	rnn	nnn	last		0
+2095018	Mur88	Micah	2	8	PCV[	TPCVWN	PCV			hif	impf	pl	m	p2	verb					rnnnnr	nnnnnn	תפשטון		hiph_triliteral	26	12	0	0	0	0	nnn	nnn	last		0
 2095062	Mur88	Micah	2	11	NVP[	>VP	VP			hif	impf	sg		p1	verb					nnn	nnn	אטף		hiph_triliteral	30	12	0	0	0	0	nn	nn	last		0
-2095191	Mur88	Micah	3	4	STR[	JSTR	STR			hif	impf	sg	m	p3	verb				W	rnnn	nnnn	יסתר		hiph_triliteral	39	12	0	1	0	0	rnn	nnn	last		0
+2095071	Mur88	Micah	2	11	NVP[	MVJP	VJP			hif	ptca	sg	m	NA	verb					rnnn	nnnn	מטיף		hiph_triliteral	30	12	0	0	0	0	nnn	nnn	last	J	1
+2095191	Mur88	Micah	3	4	STR[	JSTR	STR			hif	impf	sg	m	p3	verb				W	rnnn	nnnn	יסתר		hiph_triliteral	39	12	0	1	0	0	nnn	nnn	last		0
 2095286	Mur88	Micah	3	8	NGD[	HGJD	GJD			hif	infc	NA		NA	verb				L	nnnn	nnnn	הגיד		hiph_triliteral	8	13	0	1	0	0	nnn	nnn	last	J	1
-2095806	Mur88	Micah	5	7	NYL[	MYJL	YJL			hif	ptca	sg	m	NA	verb					nnnr	nnnn	מציל		hiph_triliteral	21	14	0	0	0	0	nnn	nnn	last	J	1
 2096196	Mur88	Micah	7	5	>MN[	T>MJNW	>MJN			hif	impf	pl	m	p2	verb					nnnnnn	nnnnnn	תאמינו		hiph_triliteral	21	15	0	0	0	0	nnnn	nnnn	last	J	1
+2096422	Mur88	Micah	7	18	XZQ[	HXZJQ	XZJQ			hif	perf	sg	m	p3	verb					rrnnn	nnnnn	החזיק		hiph_triliteral	2	16	0	0	0	0	rnnn	nnnn	last	J	1
 2096670	Mur88	Nahum	1	14	KRT[	>KRJT	KRJT			hif	impf	sg		p1	verb					nnnnn	nnnnn	אכרית		hiph_triliteral	22	16	0	0	0	0	nnnn	nnnn	last	J	1
 2097142	Mur88	Nahum	3	14	XZQ[	HXZJQJ	XZJQ			hif	impv	sg	f	NA	verb					nnnnnn	nnnnnn	החזיקי		hiph_triliteral	24	17	0	0	0	0	nnnn	nnnn	last	J	1
-2097239	Mur88	Habakkuk	1	3	NBV[	TBJV	BJV			hif	impf	sg	m	p2	verb					nnnr	nnnn	תביט		hiph_triliteral	1	18	0	0	0	0	nnn	nnn	last	J	1
+2097265	Mur88	Habakkuk	1	4	KTR[	MKTJR	KTJR			hif	ptca	sg	m	NA	verb					rrnnn	nnnnn	מכתיר		hiph_triliteral	2	18	0	0	0	0	rnnn	nnnn	last	J	1
 2098716	Mur88	Zephaniah	3	13	XRD[	MXRJD	XRJD			hif	ptca	sg	m	NA	verb					nnnnn	nnnnn	מחריד		hiph_triliteral	9	21	0	0	0	0	nnnn	nnnn	last	J	1
 2098771	Mur88	Zephaniah	3	17	XRC[	JXRJC	XRJC			hif	impf	sg	m	p3	verb					nnnnn	nnnnn	יחריש		hiph_triliteral	14	21	0	0	0	0	nnnn	nnnn	last	J	1
 2101173	5/6hev1b	Psalms	18	28	CPL[	TCPJL	CPJL			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תשפיל		hiph_triliteral	14	f6_7	0	0	0	0	nnnn	nnnn	last	J	1
-2101238	5/6hev1b	Psalms	18	34	<MD[	J<MJDNJ	<MJD			hif	impf	sg	m	p3	verb	NJ				nnnnrrr	nnnnnnn	יעמידני		hiph_triliteral	20	f6_7	1	0	0	0	nnnn	nnnn	last	J	1
 2101294	5/6hev1b	Psalms	18	40	KR<[	TKRJ<	KRJ<			hif	impf	sg	m	p2	verb					nnnnn	nnnnn	תכריע		hiph_triliteral	25	f6_7	0	0	0	0	nnnn	nnnn	last	J	1
 2101305	5/6hev1b	Psalms	18	41	YMT[	>YMJTM	YMJT			hif	impf	sg		p1	verb	M				nnnnnn	nnnnnn	אצמיתם		hiph_triliteral	26	f6_7	1	0	0	0	nnnn	nnnn	last	J	1
 2101367	5/6hev1b	Psalms	22	8	L<G[	JL<GW	L<G			hif	impf	pl	m	p3	verb					nnnnn	nnnnn	ילעגו		hiph_triliteral	4	f8_9	0	0	0	0	nnn	nnn	last		0
@@ -4087,14 +4087,12 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2101431	5/6hev1b	Psalms	22	18	NBV[	JBJVW	BJV			hif	impf	pl	m	p3	verb					nnnnn	nnnnn	יביטו		hiph_triliteral	13	f8_9	0	0	0	0	nnn	nnn	last	J	1
 2101441	5/6hev1b	Psalms	22	19	NPL[	JPJLW	PJL			hif	impf	pl	m	p3	verb					nnnnn	nnnnn	יפילו		hiph_triliteral	14	f8_9	0	0	0	0	nnn	nnn	last	J	1
 2101466	5/6hev1b	Psalms	23	2	RBY[	JRBJYNJ	RBJY			hif	impf	sg	m	p3	verb	NJ				nnnnnrr	nnnnnnn	ירביצני		hiph_triliteral	1	f10_12	1	0	0	0	nnnn	nnnn	last	J	1
-2103355	Mas1a	Leviticus	4	3	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb				W	rnnnn	nnnnn	הקריב		hiph_triliteral	1	f1_2	0	1	0	0	rnnn	nnnn	last	J	1
+2103355	Mas1a	Leviticus	4	3	QRB[	HQRJB	QRJB			hif	perf	sg	m	p3	verb				W	rnnnn	nnnnn	הקריב		hiph_triliteral	1	f1_2	0	1	0	0	nnnn	nnnn	last	J	1
 2103776	Mas1b	Leviticus	9	9	QRB[	JQRBW	QRB			hif	wayq	pl	m	p3	verb				W	nnnnn	nnnnn	יקרבו		hiph_triliteral	21	1	0	1	0	0	nnn	nnn	last		0
-2103822	Mas1b	Leviticus	9	10	QVR[	HQVJR	QVJR			hif	perf	sg	m	p3	verb					rnnnn	nnnnn	הקטיר		hiph_triliteral	23	1	0	0	0	0	rnnn	nnnn	last	J	1
-2104289	Mas1b	Leviticus	10	19	QRB[	HQRJBW	QRJB			hif	perf	pl		p3	verb					rnnnrr	nnnnnn	הקריבו		hiph_triliteral	24	3	0	0	0	0	rnnn	nnnn	last	J	1
+2103822	Mas1b	Leviticus	9	10	QVR[	HQVJR	QVJR			hif	perf	sg	m	p3	verb					rnnnn	nnnnn	הקטיר		hiph_triliteral	23	1	0	0	0	0	nnnn	nnnn	last	J	1
 2104379	Mas1b	Leviticus	11	4	PRS[	MPRJSJ	PRJS			hif	ptca	pl	m	NA	verb		J		WM	nnnnnr	nnnnnn	מפריסי		hiph_triliteral	6	4	0	1	0	1	nnnn	nnnn	last	J	1
-2104434	Mas1b	Leviticus	11	7	PRS[	MPRJS	PRJS			hif	ptca	sg	m	NA	verb					nnnnr	nnnnn	מפריס		hiph_triliteral	10	4	0	0	0	0	nnnn	nnnn	last	J	1
+2106102	Mas1d	Ezekiel	37	2	<BR[	H<BJRNJ	<BJR			hif	infc	NA	m	NA	verb	NJ			W	rrnnnnn	nnnnnnn	העבירני		hiph_triliteral	2	3	1	1	0	0	rnnn	nnnn	last	J	1
 2106782	Mas1e	Psalms	81	15	KN<[	>KNJ<	KNJ<			hif	impf	sg		p1	verb					nnnnn	nnnnn	אכניע		hiph_triliteral	28	1	0	0	0	0	nnnn	nnnn	last	J	1
 2106800	Mas1e	Psalms	81	17	>KL[	J>KJLHW	>KJL			hif	wayq	sg	m	p3	verb	HW			W	nnnnnnn	nnnnnnn	יאכילהו		hiph_triliteral	1	2	1	1	0	0	nnnn	nnnn	last	J	1
 2106808	Mas1e	Psalms	81	17	FB<[	>FBJ<K	FBJ<			hif	impf	sg		p1	verb	K				nnnnnn	nnnnnn	אשביעך		hiph_triliteral	2	2	1	0	0	0	nnnn	nnnn	last	J	1
-2106840	Mas1e	Psalms	82	3	YDQ[	HYDJQW	YDJQ			hif	impv	pl	m	NA	verb					nnnnrr	nnnnnn	הצדיקו		hiph_triliteral	6	2	0	0	0	0	nnnn	nnnn	last	J	1
 2106849	Mas1e	Psalms	82	4	NYL[	HYJLW	YJL			hif	impv	pl	m	NA	verb					nnnnn	nnnnn	הצילו		hiph_triliteral	7	2	0	0	0	0	nnn	nnn	last	J	1
