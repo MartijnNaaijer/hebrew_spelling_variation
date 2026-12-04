@@ -44,6 +44,11 @@
 #     full forms (a full form whose neighbours are defective).
 #   - Robustness checks with the same number of permutations as the main
 #     analysis (before: B / 5 = 2,000).
+# Correction of 2026-12-04:
+#   - The four-form alternations have their own criterion: a book enters their
+#     Benjamini-Hochberg correction and figures only if the number of four-form
+#     alternations varies within lexeme x suffix (sd > 0, alt4_informative).
+#     Before, the criterion of the changes (strat_informative) was used.
 # Data: the cleaned chapter 8-9 datasets (../clustering/data, from
 # ../clustering/export_cleaned_data.R). Forms in textual order (tf_id).
 #
@@ -241,6 +246,7 @@ analyse_feature <- function(feature, strata_col = 'stratum', drop_lexeme = NULL,
              strat_z = if (sd(st$changes) > 0) (obs - mean(st$changes)) / sd(st$changes) else 0,
              strat_p_block = p_low(st$changes, obs), strat_p_alt = p_high(st$changes, obs),
              alt4_free_p = p_high(fr$alt4, obs4), alt4_strat_p = p_high(st$alt4, obs4),
+             alt4_informative = sd(st$alt4) > 0,
              alt4_strat_z = if (sd(st$alt4) > 0) (obs4 - mean(st$alt4)) / sd(st$alt4) else 0))
   }
   res <- bind_rows(rows) |>
@@ -250,11 +256,12 @@ analyse_feature <- function(feature, strata_col = 'stratum', drop_lexeme = NULL,
            model_p2 = pmin(1, 2 * pmin(model_p_block, model_p_alt)))
   mt <- res$corpus == 'MT'
   mi <- mt & res$strat_informative
+  ma <- mt & res$alt4_informative      # four-form alternations: own criterion
   mm <- mt & !is.na(res$model_p2)
   res$free_q <- NA_real_; res$strat_q <- NA_real_; res$alt4_q <- NA_real_; res$model_q <- NA_real_
   res$free_q[mt] <- p.adjust(res$free_p2[mt], 'BH')
   res$strat_q[mi] <- p.adjust(res$strat_p2[mi], 'BH')
-  res$alt4_q[mi] <- p.adjust(res$alt4_strat_p2[mi], 'BH')
+  res$alt4_q[ma] <- p.adjust(res$alt4_strat_p2[ma], 'BH')
   if (any(mm)) res$model_q[mm] <- p.adjust(res$model_p2[mm], 'BH')
   # all MT books together: totals per permutation (the same permutation index in every book)
   mt_units <- res$unit[mt]
@@ -323,7 +330,7 @@ books_plot <- function(res) {
 }
 
 alt_plot <- function(res) {
-  d <- res |> filter(corpus == 'MT', strat_informative) |>
+  d <- res |> filter(corpus == 'MT', alt4_informative) |>
     mutate(unit = fct_reorder(unit, alt4_strat_z), sig = !is.na(alt4_q) & alt4_q < 0.05)
   ggplot(d, aes(x = alt4_strat_z, y = unit, colour = sig)) +
     geom_vline(xintercept = 0, colour = BOOK_GREY, linewidth = 0.4) +
@@ -423,7 +430,7 @@ if (sys.nframe() == 0) {
                         p = summary(fit)$coefficients[2, 4], correlation = cor(mt_units$fullness, mt_units$strat_z),
                         books = nrow(mt_units))
     h <- max(8, 0.42 * sum(r$units$corpus == 'MT') + 3)
-    hi <- max(6, 0.42 * nrow(mt_units) + 3)
+    hi <- max(6, 0.42 * sum(r$units$corpus == 'MT' & r$units$alt4_informative) + 3)
     save_fig(books_plot(r$units), paste0('fig_ch12_', f, '_books'), 15.8, h)
     save_fig(alt_plot(r$units), paste0('fig_ch12_', f, '_alternation'), 15.8, hi)
     save_fig(fullness_plot(r$units, fit), paste0('fig_ch12_', f, '_fullness'), 15.8, 10)
