@@ -9,7 +9,7 @@ from selection import feature_mask
 from steps import get_vowel_indices_first_and_last_syllables, get_syllable_pattern, add_syllable_rows, \
     remove_reconstructed_syllables, split_off_other_vowel_endings, remove_final_yod, add_neighboring_vowel_letter, \
     remove_syllables_without_variation, add_matres_patterns, correct_syllables
-from verb_steps import make_ptc_patterns, correct_infc_lamed_he, move_construct_yod_of_dss_participles, \
+from verb_steps import make_ptc_patterns, correct_infc_lamed_he, remove_reconstructed_nme,move_construct_yod_of_dss_participles, \
     remove_root_letter_endings_of_active_participles, add_nme_type, align_rec_cor_signs_with_hiphil_stem
 from words import parse_nme_dss, to_hebrew, get_prs, DSSWordProcessor
 from parallels import lcs_alignment, match_words, compare_lexemes
@@ -211,6 +211,15 @@ def test_correct_infc_lamed_he():
     result = correct_infc_lamed_he(data)
     assert list(result.stem) == ['BN', 'BN']
     assert list(result.nme) == ['WT', 'T']
+
+
+def test_remove_reconstructed_nme_ignores_suffix():
+    # 4Q37 Deut 5:1 <FWTM and 4Q51 2 Sam 24:17 R>TW: only the suffix is reconstructed (kept);
+    # 1Q13 Deut 5:1 <FTM: T reconstructed; 4Q134 Deut 5:1 <FWTM: W reconstructed; <FWT without suffix (removed).
+    data = pd.DataFrame({'rec_signs': ['nnnnr', 'nnnr', 'nnrr', 'rrrnn', 'nnnr'],
+                         'nme': ['WT', 'T', 'T', 'WT', 'WT'],
+                         'prs': ['M', 'W', 'M', 'M', None]})
+    assert list(remove_reconstructed_nme(data).index) == [0, 1]
 
 
 def test_move_construct_yod_of_dss_participles():

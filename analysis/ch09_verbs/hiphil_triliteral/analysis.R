@@ -81,6 +81,11 @@
 #   additions to section 9.7. No model changed.
 # CHANGES 2026-11-14: "Corpus group" -> "Document group" in the effect labels and captions, as in the
 #   book text. fig_hif_effects (Figure 9.45) redrawn from table_hif_effects.csv (no fitting).
+# CHANGES 2026-12-05 (data release v1.5.1; refit approved by the author 2026-12-04): the flags of
+#   reconstructed letters were misaligned with the stem in the pipeline (25 scroll forms out, 26 in;
+#   now 3438 forms). All models and k-folds refitted with the file prefix hif_d5_ (the earlier hif_
+#   fits are kept); max R-hat 1.006, no divergences. M7 is now also the best-predicting model in the
+#   grouped k-fold; no effect changed credibility.
 ################################################################################
 
 
@@ -446,7 +451,7 @@ priors <- book_priors(PRIOR_SD)
 
 # ---- 3a. Prior predictive check ----
 
-model_prior_only <- fit_model('hif_M7_prior_only.rds',
+model_prior_only <- fit_model('hif_d5_M7_prior_only.rds',
                               has_vowel_letter ~ corpus_group * vt + corpus_group * has_suffix +
                                 (1 | scr_book2/lex),
                               dat, priors, sample_prior = 'only')
@@ -488,8 +493,8 @@ model_specs <- list(
 )
 
 model_file <- function(id, scale_b = PRIOR_SD) {
-  if (scale_b == PRIOR_SD) paste0('hif_', id, '.rds')
-  else paste0('hif_', id, '_prior', scale_b, '.rds')
+  if (scale_b == PRIOR_SD) paste0('hif_d5_', id, '.rds')
+  else paste0('hif_d5_', id, '_prior', scale_b, '.rds')
 }
 
 ensure_model <- function(id, scale_b = PRIOR_SD) {
@@ -521,7 +526,7 @@ folds <- loo::kfold_split_grouped(K = 5, x = as.character(dat$scr_book2))
 
 if (RUN_KFOLD) {
   kfolds <- map(set_names(names(model_specs)),
-                \(id) kfold_lazy(model_file(id), paste0('hif_', id, '_k5'), folds))
+                \(id) kfold_lazy(model_file(id), paste0('hif_d5_', id, '_k5'), folds))
   kfold_comparison <- loo_compare(kfolds)
   print(kfold_comparison)
   kfold_table <- as.data.frame(kfold_comparison) |>
@@ -546,9 +551,9 @@ if (RUN_KFOLD) {
 # NGD[ (the largest lexeme), so that every effect can be checked (rule 3(i)).
 
 robustness_specs <- list(
-  no_1qisaa = list(file = 'hif_M7_no_1QIsaa.rds', formula = model_specs$M7,
+  no_1qisaa = list(file = 'hif_d5_M7_no_1QIsaa.rds', formula = model_specs$M7,
                    data = dat_no_1qisaa),
-  no_ngd    = list(file = 'hif_M7_no_NGD.rds', formula = model_specs$M7,
+  no_ngd    = list(file = 'hif_d5_M7_no_NGD.rds', formula = model_specs$M7,
                    data = dat_no_ngd)
 )
 walk(robustness_specs, function(r) {
@@ -714,8 +719,8 @@ save_book_figure(p, 'fig_hif_predicted', height = 18)
 
 robust_specs <- c(setNames(model_file(FINAL_ID), paste0(FINAL_ID, ' (final)')),
                   'M5'                = model_file('M5'),
-                  'M7 without 1QIsaa' = 'hif_M7_no_1QIsaa.rds',
-                  'M7 without NGD['   = 'hif_M7_no_NGD.rds',
+                  'M7 without 1QIsaa' = 'hif_d5_M7_no_1QIsaa.rds',
+                  'M7 without NGD['   = 'hif_d5_M7_no_NGD.rds',
                   setNames(model_file(FINAL_ID, 1.5), paste0(FINAL_ID, ', prior sd 1.5')),
                   setNames(model_file(FINAL_ID, 4),   paste0(FINAL_ID, ', prior sd 4')))
 key_effects <- tribble(

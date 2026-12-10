@@ -182,12 +182,15 @@ def add_vowel_letter_infc_lamed_he(data):
 
 
 def remove_reconstructed_nme(data):
-    """Removes cases where the nme or the letter before it is reconstructed."""
+    """Removes cases where the nme or the letter before it is reconstructed.
+    rec_signs covers the whole word, so the signs of a pronominal suffix (prs) are left out first:
+    a reconstructed suffix letter does not remove a form whose ending is preserved."""
     is_reconstructed = []
-    for rec_signs, nme in zip(data.rec_signs, data.nme):
-        if isinstance(nme, float):
-            nme = ''
-        is_reconstructed.append('r' in rec_signs[-(len(nme) + 1):])
+    for rec_signs, nme, prs in zip(data.rec_signs, data.nme, data.prs):
+        nme = nme if isinstance(nme, str) else ''
+        prs = prs if isinstance(prs, str) else ''
+        signs = rec_signs[:len(rec_signs) - len(prs)]
+        is_reconstructed.append('r' in signs[-(len(nme) + 1):])
     return data[~np.array(is_reconstructed, dtype=bool)]
 
 

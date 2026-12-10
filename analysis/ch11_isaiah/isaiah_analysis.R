@@ -153,13 +153,17 @@ REFIT_D2 <- c('final_w', 'single_w', 'ptca_qal', 'ptcp_qal', 'infc_qal_trilitera
 # full form, 4Q130 Exod. 13.5, is 'milk' and was removed in the pipeline, so the
 # variation filter drops the lexeme). Refitted with the prefix isa_d4_.
 REFIT_D4 <- c('first_y')
+# Data release v1.5.1 (2026-12-04): the flags of reconstructed letters of the
+# triliteral hiphil were misaligned with the stem (25 scroll forms out, 26 in).
+# Refitted with the prefix isa_d5_ (author's approval, 2026-12-04).
+REFIT_D5 <- c('hiphil_triliteral')
 has_suffix_term <- function(dat) n_distinct(dat$has_suffix) > 1
 
 fit_feature <- function(feature, dat, noun, interaction = FALSE) {
   f <- if (interaction) has_vowel_letter ~ scroll * has_suffix + (1 | lex)
        else if (has_suffix_term(dat)) has_vowel_letter ~ scroll + has_suffix + (1 | lex)
        else has_vowel_letter ~ scroll + (1 | lex)
-  prefix <- if (feature %in% REFIT_D4) 'isa_d4_' else if (feature %in% REFIT_D2) 'isa_d2_' else 'isa_'
+  prefix <- if (feature %in% REFIT_D5) 'isa_d5_' else if (feature %in% REFIT_D4) 'isa_d4_' else if (feature %in% REFIT_D2) 'isa_d2_' else 'isa_'
   fit_model(paste0(prefix, feature, if (interaction) '_suffix' else '', '.rds'), f, dat, book_priors(1.5))
 }
 

@@ -44,9 +44,11 @@ script only loads stored fits.
 ## Data
 
 - `ptcp_qal` was refitted completely on data release v1.2.0 (model files `ptcp_d3_*`).
-- `ptca_qal` and `hiphil_triliteral` were fitted on the data of 19 October 2026. Release v1.2.0 changed
-  `has_suffix` of 24 and 8 DSS forms; M7 was refitted on v1.2.0 as a check (`tools/refit_verbs_newdata.R`):
-  no coefficient changed credibility, and the stored models were kept.
+- `ptca_qal` was fitted on the data of 19 October 2026. Release v1.2.0 changed `has_suffix` of 24 DSS forms;
+  M7 was refitted on v1.2.0 as a check (`tools/refit_verbs_newdata.R`): no coefficient changed credibility, and
+  the stored models were kept. The same was done for `hiphil_triliteral` (8 forms).
+- `hiphil_triliteral` was refitted completely on data release v1.5.1 (model files `hif_d5_*`; reconstruction
+  flags corrected, 25 DSS forms out, 26 in). Its tables in `figures/` are computed from v1.5.1.
 - The infinitive datasets did not change in v1.2.0, and the final pe-yod model has no suffix term, so their
   model data are the same.
 

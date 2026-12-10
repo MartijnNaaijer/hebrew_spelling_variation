@@ -90,3 +90,14 @@ prefix `isa_d4_` (`REFIT_D4`; follow-up fits `isa_p25_d4_first_y`, `isa_pair_d4_
 forms (4 full; 33 before); 1QIsaᵃ Part I 20 forms, contrast 0.18 [−1.60, 2.07]; Part II (5 forms, below the minimum
 of 6) leaves the model; 4Q61 and Mur3 have no first_y forms any more. Parallels: Part I 19 (17 both defective, 2 scroll fuller), Part II 5 (2 both full, 3 both
 defective). The prior-sensitivity check now has 64 contrasts (65 before); none changes classification.
+
+## Data release v1.5.1 (2026-12-04)
+
+The flags of reconstructed letters of the triliteral hiphil were misaligned with the stem in the pipeline; only
+hiphil_triliteral changes. Refitted with the prefix `isa_d5_` (`REFIT_D5`; follow-up fits `isa_p25_d5_hiphil_triliteral`,
+`isa_pair_d5_hiphil_triliteral`; max Rhat 1.004, no divergences). 1Q8 54 forms (56 before), contrast 0.46 [−0.83, 1.94];
+4Q56 12 forms (11); 4Q58 13 (14); 4Q57 (6 forms, all full) now enters the model, flagged (small, separated). No contrast
+is credible, as before. Suffix −0.81 [−1.71, 0.08] (−0.84 [−1.77, 0.10]). Parallels: 1Q8 54 (49 both full, 0 both
+defective, 3 scroll fuller, 2 MT fuller); 4Q56 12; 4Q57 6; 4Q58 13; 4Q60 now has one MT-fuller parallel (Isa. 1.18). The
+prior-sensitivity check now has 65 contrasts (64 before); none changes classification. The other features are unchanged
+(all other rows of `results/` identical after a rerun from the stored fits).

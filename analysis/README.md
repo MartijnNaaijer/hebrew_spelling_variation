@@ -50,7 +50,7 @@ permutations; default 10,000), `ISA_ONLY_DATA=1` (chapter 11 without models).
 
 ### Data versions of the stored fits
 
-The book uses data release v1.4.0 (see below; until 14 November 2026 v1.2.0, commit `37b4f01`). Release v1.2.0 corrected the suffix and ending coding of
+The book uses data release v1.5.1 (see below; until 14 November 2026 v1.2.0, commit `37b4f01`, then v1.4.0). Release v1.2.0 corrected the suffix and ending coding of
 some DSS forms after most models of chapters 8 and 9 had been fitted (on the data of 19 October 2026):
 
 - refitted on v1.2.0: the qal passive participle (`ptcp_d3_*`), all models of chapter 11 (`isa_d2_*`; the
@@ -76,7 +76,20 @@ form of XLB=/, so the variation filter now drops the lexeme (177 forms). Only th
 
 Chapters 7, 9 and 12 use no noun data affected by the change.
 
-The descriptive tables in `figures/` are computed from the v1.2.0 data, those of `first_y` from v1.4.0.
+Data release v1.5.1 (2026-12-04) corrects the flags of reconstructed letters of the triliteral hiphil, which were
+misaligned with the stem in the pipeline (`preprocess_data/src/verb_steps.py`): 25 DSS forms leave the dataset and 26
+enter (3,437 to 3,438 forms). Only the hiphil datasets change. Refitted or rerun on v1.5.1:
+
+- chapter 9 `hiphil_triliteral`: all models, k-folds and robustness fits (`hif_d5_*`); M7 stays the final model and
+  is now also the best-predicting model; no effect changed credibility (see `ch09_verbs/hiphil_triliteral/REPORT.md`);
+- chapter 11 hiphil (`isa_d5_hiphil_triliteral`, `isa_p25_d5_hiphil_triliteral`, `isa_pair_d5_hiphil_triliteral`);
+- chapter 10: the cleaned datasets and the whole cluster analysis, now with 5,000 bootstrap replicates (1,000
+  before).
+
+Chapters 7, 8 and 12 use no hiphil data.
+
+The descriptive tables in `figures/` are computed from the v1.2.0 data, those of `first_y` from v1.4.0 and those of
+`hiphil_triliteral` from v1.5.1.
 
 ### Choice of the final model (chapters 8 and 9)
 
