@@ -33,10 +33,11 @@ local({
 suppressMessages(library(brms))
 
 main_file <- function(feature, interaction = FALSE)
-  paste0(if (feature %in% REFIT_D4) 'isa_d4_' else if (feature %in% REFIT_D2) 'isa_d2_' else 'isa_', feature,
+  paste0(if (feature %in% REFIT_D5) 'isa_d5_' else if (feature %in% REFIT_D4) 'isa_d4_' else if (feature %in% REFIT_D2) 'isa_d2_' else 'isa_', feature,
          if (interaction) '_suffix' else '', '.rds')
 # data release v1.4.0: the refits of the features in REFIT_D4 get 'd4_' in their file names
-d4 <- function(feature) if (feature %in% REFIT_D4) 'd4_' else ''
+# data release v1.5.1: REFIT_D5 gets 'd5_'
+d4 <- function(feature) if (feature %in% REFIT_D5) 'd5_' else if (feature %in% REFIT_D4) 'd4_' else ''
 formula_for <- function(dat, interaction) {
   if (interaction) has_vowel_letter ~ scroll * has_suffix + (1 | lex)
   else if (has_suffix_term(dat)) has_vowel_letter ~ scroll + has_suffix + (1 | lex)

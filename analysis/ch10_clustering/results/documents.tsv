@@ -46,8 +46,8 @@ nouns	SP_Exodus	SP Exodus	SP	2422
 nouns	SP_Genesis	SP Genesis	SP	1964
 nouns	SP_Leviticus	SP Leviticus	SP	1639
 nouns	SP_Numbers	SP Numbers	SP	1814
-verbs	11Q5_Psalms	11Q5 Psalms	QSP	179
-verbs	1Q8_Isaiah	1Q8 Isaiah	Non-QSP	198
+verbs	11Q5_Psalms	11Q5 Psalms	QSP	180
+verbs	1Q8_Isaiah	1Q8 Isaiah	Non-QSP	196
 verbs	1QisaaI_Isaiah	1QIsaᵃ I Isaiah	QSP	512
 verbs	1QisaaII_Isaiah	1QIsaᵃ II Isaiah	QSP	590
 verbs	MT_Amos	MT Amos	MT other books	112
@@ -74,9 +74,9 @@ verbs	MT_Proverbs	MT Proverbs	MT other books	503
 verbs	MT_Psalms	MT Psalms	MT other books	1136
 verbs	MT_Samuel	MT Samuel	MT Former Prophets	896
 verbs	MT_Zechariah	MT Zechariah	MT other books	183
-combined	11Q1_Leviticus	11Q1 Leviticus	Non-QSP	174
-combined	11Q5_Psalms	11Q5 Psalms	QSP	606
-combined	1Q8_Isaiah	1Q8 Isaiah	Non-QSP	620
+combined	11Q1_Leviticus	11Q1 Leviticus	Non-QSP	175
+combined	11Q5_Psalms	11Q5 Psalms	QSP	607
+combined	1Q8_Isaiah	1Q8 Isaiah	Non-QSP	618
 combined	1QisaaI_Isaiah	1QIsaᵃ I Isaiah	QSP	1483
 combined	1QisaaII_Isaiah	1QIsaᵃ II Isaiah	QSP	1724
 combined	4Q11_Exodus	4Q11 Exodus	Non-QSP	100
@@ -84,14 +84,14 @@ combined	4Q22_Exodus	4Q22 Exodus	Non-QSP	200
 combined	4Q24_Leviticus	4Q24 Leviticus	Non-QSP	91
 combined	4Q27_Numbers	4Q27 Numbers	QSP	129
 combined	4Q41_Deuteronomy	4Q41 Deuteronomy	Non-QSP	89
-combined	4Q51_Samuel	4Q51 Samuel	Non-QSP	257
-combined	4Q56_Isaiah	4Q56 Isaiah	Non-QSP	130
-combined	4Q57_Isaiah	4Q57 Isaiah	QSP	116
-combined	4Q58_Isaiah	4Q58 Isaiah	Non-QSP	81
-combined	4Q70_Jeremiah	4Q70 Jeremiah	Non-QSP	93
+combined	4Q51_Samuel	4Q51 Samuel	Non-QSP	255
+combined	4Q56_Isaiah	4Q56 Isaiah	Non-QSP	131
+combined	4Q57_Isaiah	4Q57 Isaiah	QSP	117
+combined	4Q58_Isaiah	4Q58 Isaiah	Non-QSP	80
+combined	4Q70_Jeremiah	4Q70 Jeremiah	Non-QSP	95
 combined	4Q83_Psalms	4Q83 Psalms	Non-QSP	83
 combined	4Q84_Psalms	4Q84 Psalms	Non-QSP	85
-combined	5/6hev1b_Psalms	5/6hev1b Psalms	Non-QSP	82
+combined	5/6hev1b_Psalms	5/6hev1b Psalms	Non-QSP	81
 combined	MT_Amos	MT Amos	MT other books	370
 combined	MT_Chronicles	MT Chronicles	MT LBH	3747
 combined	MT_Daniel	MT Daniel	MT LBH	451
@@ -127,4 +127,4 @@ combined	MT_Samuel	MT Samuel	MT Former Prophets	3010
 combined	MT_Song_of_songs	MT Song of Songs	MT other books	235
 combined	MT_Zechariah	MT Zechariah	MT other books	543
 combined	MT_Zephaniah	MT Zephaniah	MT other books	160
-combined	Mur88_Micah	Mur88 Micah	Non-QSP	113
+combined	Mur88_Micah	Mur88 Micah	Non-QSP	114

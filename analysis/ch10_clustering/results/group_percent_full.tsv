@@ -131,8 +131,8 @@ verbs	qal act. ptc., no suffix	MT other books	ptca_qal_s0	30.273168719688098	11
 verbs	qal act. ptc., suffix	MT other books	ptca_qal_s1	16.721832006276333	11
 verbs	qal pass. ptc., no suffix	MT other books	ptcp_qal_s0	92.982433519554	10
 verbs	qal pass. ptc., suffix	MT other books	ptcp_qal_s1	67.38754578754579	10
-verbs	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	97.39583333333333	1
-verbs	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	86.3013698630137	1
+verbs	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	97.29729729729729	1
+verbs	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	93.33333333333333	1
 verbs	qal inf. abs.	Non-QSP	infa_qal	75	1
 verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	1
 verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	100	1
@@ -143,7 +143,7 @@ verbs	qal act. ptc., no suffix	Non-QSP	ptca_qal_s0	76.85459940652818	1
 verbs	qal act. ptc., suffix	Non-QSP	ptca_qal_s1	28.925619834710748	1
 verbs	qal pass. ptc., no suffix	Non-QSP	ptcp_qal_s0	75	1
 verbs	qal pass. ptc., suffix	Non-QSP	ptcp_qal_s1	81.25	1
-verbs	hiphil, no suffix	QSP	hiphil_triliteral_s0	93.68759720013367	3
+verbs	hiphil, no suffix	QSP	hiphil_triliteral_s0	93.81014621974151	3
 verbs	hiphil, suffix	QSP	hiphil_triliteral_s1	90.57850090390767	3
 verbs	qal inf. abs.	QSP	infa_qal	82.63157894736842	3
 verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	3
@@ -259,8 +259,8 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, n
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	Non-QSP	first_w_s1	31.031704952512406	14
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	Non-QSP	first_y_s0	75	2
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	Non-QSP	first_y_s1	40	5
-combined	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	88.39414953326244	13
-combined	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	85.52511415525115	12
+combined	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	90.23895594273746	14
+combined	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	86.94444444444444	12
 combined	qal inf. abs.	Non-QSP	infa_qal	51.333333333333336	10
 combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	11
 combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	80	5
@@ -283,8 +283,8 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, n
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	QSP	first_w_s1	70.48439256425493	5
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	QSP	first_y_s0	9.821428571428571	4
 combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	QSP	first_y_s1	33.333333333333336	3
-combined	hiphil, no suffix	QSP	hiphil_triliteral_s0	96.21255832008019	5
-combined	hiphil, suffix	QSP	hiphil_triliteral_s1	92.93387567793076	4
+combined	hiphil, no suffix	QSP	hiphil_triliteral_s0	96.2860877318449	5
+combined	hiphil, suffix	QSP	hiphil_triliteral_s1	94.3471005423446	5
 combined	qal inf. abs.	QSP	infa_qal	89.57894736842105	5
 combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	5
 combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	QSP	infc_qal_lamed_he_s1	100	2

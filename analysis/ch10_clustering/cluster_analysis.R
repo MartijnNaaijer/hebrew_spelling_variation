@@ -30,8 +30,11 @@
 # documents with at least MIN_FORMS forms before capping; units as in the
 # models (scr_book2; 1QIsaa in two halves); Ward linkage on Euclidean
 # distances; three analyses (nouns and adjectives with SP, verbs, combined).
+# 2026-12-05 (author): the sign of the second principal component is fixed by
+# orient_pc2() (its loadings sum to a positive value), as on the printed maps; the
+# sign returned by prcomp() is arbitrary and flipped for the verbs on data v1.5.1.
 #
-# Run:  Rscript cluster_analysis.R      (CH10_B bootstrap replicates, default 1000;
+# Run:  Rscript cluster_analysis.R      (CH10_B bootstrap replicates, default 5000 (1000 until 2026-12-04);
 #                                       CH10_BT permutations for the tests, default 10000)
 # Output: results/*.tsv, figures/*.png|pdf
 ################################################################################
@@ -56,7 +59,7 @@ SUPPORT_MIN <- 0.70    # rule: bootstrap support ...
 RECUR_MIN <- 24        # ... and recurrence in at least 24 of the 36 settings
 PROFILES <- c('rates', 'counts', 'lexadj')
 MAIN <- 'rates'
-B <- as.integer(Sys.getenv('CH10_B', '1000'))
+B <- as.integer(Sys.getenv('CH10_B', '5000'))
 BT <- as.integer(Sys.getenv('CH10_BT', '10000'))
 SEED <- 20261113
 
@@ -362,8 +365,16 @@ heatmap_plot <- function(res) {
           plot.caption.position = 'plot', plot.caption = element_text(size = 7.5, colour = BOOK_INK_2, hjust = 0))
 }
 
+# The sign of a principal component is arbitrary. The second component is oriented
+# so that its loadings sum to a positive value (a document that is fuller in every
+# feature scores higher); this reproduces the orientation of the printed maps.
+orient_pc2 <- function(pc) {
+  if (sum(pc$rotation[, 2]) < 0) { pc$rotation[, 2] <- -pc$rotation[, 2]; pc$x[, 2] <- -pc$x[, 2] }
+  pc
+}
+
 map_plot <- function(res, doc_group) {
-  pc <- prcomp(res$x, center = TRUE, scale. = FALSE)
+  pc <- orient_pc2(prcomp(res$x, center = TRUE, scale. = FALSE))
   ve <- 100 * pc$sdev^2 / sum(pc$sdev^2)
   sc <- pc$x[, 1:2]
   # orient PC1 so that fuller documents lie to the right
@@ -435,7 +446,7 @@ if (sys.nframe() == 0) {
       out$tests2[[paste(a, p)]] <- tt$pairs |> mutate(analysis = a, profile = !!p, .before = 1)
     }
     # principal components of the main profile
-    pc <- prcomp(main$x, center = TRUE, scale. = FALSE)
+    pc <- orient_pc2(prcomp(main$x, center = TRUE, scale. = FALSE))
     out$pca[[a]] <- tibble(analysis = a, feature = colnames(main$x), label = base_label(colnames(main$x)),
                            loading_pc1 = pc$rotation[, 1], loading_pc2 = pc$rotation[, 2],
                            var_pc1 = summary(pc)$importance[2, 1], var_pc2 = summary(pc)$importance[2, 2])

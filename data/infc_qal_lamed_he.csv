@@ -891,6 +891,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 1983771	4Q33	Deuteronomy	19	20	<FH[	<FWT	<F			qal	infc	NA		NA	verb		WT		L	rnnn	nnnn	עשות		infc_qal	4	f13_16	0	1	0	1	rn	nn	nme	W	1
 1985138	4Q34	Deuteronomy	24	18	<FH[	<FWT	<F			qal	infc	NA		NA	verb		WT		L	nnnn	nnnn	עשות		infc_qal	3	f3	0	1	0	1	nn	nn	nme	W	1
 1985960	4Q35	Deuteronomy	1	14	<FH[	<FWT	<F			qal	infc	NA		NA	verb		WT		L	nnnn	nnnn	עשות		infc_qal	11	f1	0	1	0	1	nn	nn	nme	W	1
+1987643	4Q37	Deuteronomy	5	1	<FH[	<FWTM	<F			qal	infc	NA		NA	verb	M	WT		L	nnnnr	nnnnn	עשותם		infc_qal	3	1	1	1	0	1	nn	nn	nme	W	1
 1991174	4Q41	Deuteronomy	5	1	<FH[	<FWTM	<F			qal	infc	NA		NA	verb	M	WT		L	nnnnn	nnnnn	עשותם		infc_qal	4	2	1	1	0	1	nn	nn	nme	W	1
 1993477	4Q45	Deuteronomy	11	32	<FH[	<FWT	<F			qal	infc	NA		NA	verb		WT		L	nnnn	nnnn	עשות		infc_qal	4	f13_14	0	1	0	1	nn	nn	nme	W	1
 1994984	4Q47	Joshua	5	6	R>H[	R>WT	R>			qal	infc	NA		NA	verb		WT			nnnn	nnnn	ראות		infc_qal	10	f1_2	0	0	0	1	nn	nn	nme	W	1
@@ -901,6 +902,7 @@ tf_id	scroll	book	chapter	verse	lex	g_cons	stem	pattern	pattern_g_cons	vs	vt	nu	
 2004929	4Q51	2_Samuel	7	23	<FH[	<FWT	<F			qal	infc	NA		NA	verb		WT		WL	rnnn	nnnn	עשות		infc_qal	2	f78_79	0	1	0	1	rn	nn	nme	W	1
 2005247	4Q51	2_Samuel	8	7	<LH[	<LWTW	<L			qal	infc	NA		NA	verb	W	WT		B	nnnnn	nnnnn	עלותו		infc_qal	12	f80_83	1	1	0	1	nn	nn	nme	W	1
 2006398	4Q51	2_Samuel	13	5	R>H[	R>WTK	R>			qal	infc	NA		NA	verb	K	WT		L	nnnnn	nnnnn	ראותך		infc_qal	12	f102i	1	1	0	1	nn	nn	nme	W	1
+2010230	4Q51	2_Samuel	24	17	R>H[	R>TW	R>			qal	infc	NA		NA	verb	W	T		B	nnnr	nnnn	ראתו		infc_qal	3	f164_165	1	1	0	1	nn	nn	nme		0
 2014333	4Q54	1_Kings	8	16	HJH[	HJWT	HJ			qal	infc	NA		NA	verb		WT		L	nnnn	nnnn	היות		infc_qal	1	f7	0	1	0	1	nn	nn	nme	W	1
 2014351	4Q54	1_Kings	8	16	HJH[	HJWT	HJ			qal	infc	NA		NA	verb		WT		L	nnnn	nnnn	היות		infc_qal	2	f7	0	1	0	1	nn	nn	nme	W	1
 2015367	4Q55	Isaiah	21	3	R>H[	R>WT	R>			qal	infc	NA		NA	verb		WT		M	nnnn	nnnn	ראות		infc_qal	25	f10_11i+12_14	0	1	0	1	nn	nn	nme	W	1
