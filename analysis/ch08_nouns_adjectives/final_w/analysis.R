@@ -70,12 +70,13 @@ source(file.path(SHARED_DIR, 'functions.R'))
 source(file.path(ANALYSIS_DIR, 'functions_nouns.R'))
 
 TAG <- 'finalw'                  # figure and table names
-MODEL_PREFIX <- 'na_finalw_'     # model and k-fold files in MODEL_FOLDER
+MODEL_PREFIX <- 'na_finalw_d5_'  # model and k-fold files in MODEL_FOLDER (refit on data v1.5.1, 2026-12-05/08)
 
 # ALLOW_FIT = FALSE: only load stored results; stop instead of fitting.
 ALLOW_FIT <- FALSE  # nothing fitted yet; set TRUE only after approval
 options(analysis_verbs.allow_fit = ALLOW_FIT)
 RUN_KFOLD <- TRUE
+RUN_KFOLD_FORMS <- FALSE  # 3c2 not repeated in the refit on v1.5.1 (author, 2026-12-05)
 
 
 # ==== 1. DATA IMPORT AND PREPARATION ====
@@ -303,7 +304,7 @@ if (RUN_KFOLD) {
 set.seed(2026)
 folds_forms <- loo::kfold_split_stratified(K = 5, x = interaction(dat$scr_book2, dat$lex, drop = TRUE))
 
-if (RUN_KFOLD) {
+if (RUN_KFOLD && RUN_KFOLD_FORMS) {
   kfolds_forms <- map(set_names(c('M2', 'M3', 'M6')),
                       \(id) kfold_lazy(model_file(id), paste0(MODEL_PREFIX, id, '_k5forms'), folds_forms))
   kfold_forms_comparison <- kfold_table(kfolds_forms)

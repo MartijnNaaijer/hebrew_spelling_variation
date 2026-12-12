@@ -344,7 +344,7 @@ PRIOR_SD <- 2.5
 priors <- book_priors(PRIOR_SD)
 # Model files and k-fold stems (new prefix with the reference level MT
 # Pentateuch, 2026-10-17; the old infc_lh_* fits are not used).
-PREFIX <- 'infc_lh2_'
+PREFIX <- 'infc_lh_d5_'  # refit on the corrected data (two DSS forms restored, commit 4818251), 2026-12-12
 
 # ---- 3a. Prior predictive check ----
 

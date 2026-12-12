@@ -12,7 +12,7 @@ Run from the repository root.
    `data/manifest.tsv` (not in the repository): the cleaned datasets of chapters 8 and 9 (six noun datasets,
    seven verb datasets). Nouns come from `read_nouns()` + `noun_dataset()`; each verb
    `analysis.R` is run only up to its section 2. Nothing is fitted. The counts equal
-   Table 6.1 (51,310 noun forms since data release v1.4.0, 51,487 before; verbs 5,716 / 1,200 / 2,186 / 963 / 414 / 3,438 / 2,248; the hiphil 3,437 before data release v1.5.1).
+   Table 6.1 (51,310 noun forms since data release v1.4.0, 51,487 before; verbs 5,716 / 1,200 / 2,186 / 965 / 414 / 3,438 / 2,248; the hiphil 3,437 before data release v1.5.1, the III-he infinitive 963 before commit `4818251`).
 2. `Rscript analysis/ch10_clustering/cluster_analysis.R` runs the three analyses (nouns and adjectives with
    SP, verbs, combined), the bootstrap (`CH10_B` replicates, default 5,000 since 2026-12-04, 1,000 before; `CH10_B=20` for a quick test), the
    grid of settings and the direct group tests (`CH10_BT` permutations, default 10,000), and writes
@@ -81,3 +81,8 @@ Run from the repository root.
   longer meets it; not caused by the hiphil data); verbs 11Q5 + 1QIsaᵃ I + II 97 percent (36 settings).
   The sign of a principal component is arbitrary, and prcomp() reversed the second component of the verbs; it is
   now fixed by `orient_pc2()` (loadings sum to a positive value), which keeps the orientation of the printed maps.
+- 2026-12-12, data of commit `4818251` (after v1.5.1): two III-he infinitives restored (965 forms; 4Q37 Deut.
+  5.1, 4Q51 2 Sam. 24.17). 4Q37 enters no analysis and 4Q51 has too few verbal forms for the verb analysis, so
+  the noun and verb results are identical; the combined analysis gains one 4Q51 form (256). Supports change
+  by less than one percentage point, no cluster crosses the rule, no group test or contrast changes its
+  conclusion (combined lexeme-adjusted MT LBH ratio 0.9450 -> 0.9448, printed 0.95 -> 0.94).

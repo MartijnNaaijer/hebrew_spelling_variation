@@ -60,7 +60,8 @@ some DSS forms after most models of chapters 8 and 9 had been fitted (on the dat
 - unchanged model data: the infinitives (datasets identical), the noun datasets `final_y`, `single_y`,
   `first_w` and `affix_types_mt`, and the final pe-yod model (no suffix term);
 - fitted on the earlier data and kept: the nouns `final_w` (2 DSS forms with another `has_suffix`) and
-  `single_w` (9), the qal active participle (24) and the triliteral hiphil (8). Their final models were
+  `single_w` (9), the qal active participle (24) and the triliteral hiphil (8); all but the participle were
+  refitted completely later (v1.5.1, below). Their final models were
   refitted on v1.2.0 as a check (`ch08_nouns_adjectives/tools/refit_m6_newdata.R`,
   `ch09_verbs/tools/refit_verbs_newdata.R`; fits `*_data20261103`); no effect changed credibility.
 
@@ -88,8 +89,19 @@ enter (3,437 to 3,438 forms). Only the hiphil datasets change. Refitted or rerun
 
 Chapters 7, 8 and 12 use no hiphil data.
 
-The descriptive tables in `figures/` are computed from the v1.2.0 data, those of `first_y` from v1.4.0 and those of
-`hiphil_triliteral` from v1.5.1.
+Also refitted on v1.5.1 (2026-12-05/11), because their fits predated the suffix correction of v1.2.0: chapter 8
+`final_w` (`na_finalw_d5_*`; the k-fold over forms was not repeated) and `single_w` (`na_singlew_d5_*`, both
+k-folds). No effect changed credibility.
+
+After v1.5.1 (commit `4818251`, 2026-12-10; not yet in a release): `remove_reconstructed_nme()` in
+`preprocess_data/src/verb_steps.py` checked the end of the whole word, pronominal suffix included, and dropped two
+III-he infinitives whose suffix letter is reconstructed (4Q37 Deut. 5.1, 4Q51 2 Sam. 24.17). Only
+`infc_qal_lamed_he.csv` changes (963 to 965 forms after cleaning). Chapter 9 `infc_qal_lamed_he`: all models,
+k-folds, robustness and prior fits refitted (`infc_lh_d5_*`); no effect changed credibility. Chapter 10 rerun
+(2026-12-12; only the combined analysis changes, slightly); chapters 11 and 12 do not use these manuscripts.
+
+The descriptive tables in `figures/` are computed from the v1.2.0 data, those of `first_y` from v1.4.0, those of
+`hiphil_triliteral`, `final_w` and `single_w` from v1.5.1, and those of `infc_qal_lamed_he` from commit `4818251`.
 
 ### Choice of the final model (chapters 8 and 9)
 

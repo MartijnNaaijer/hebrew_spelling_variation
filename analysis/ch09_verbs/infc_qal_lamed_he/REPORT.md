@@ -12,6 +12,12 @@ in all verb forms; refitted with the MT Pentateuch as reference level of
 `corpus_group` (`infc_lh2_*`, warmup 1000 / iter 3000); prior sensitivity of
 M4p added.*
 
+*2026-12-12: two DSS forms restored (4Q37 Deut 5:1, QSP, full; 4Q51 2 Sam 24:17, non-QSP,
+defective; commit 4818251); 965 forms. The tables in `figures/` come from the refit of all models
+(model files `infc_lh_d5_*`). No effect changes credibility: QSP 3.45 [0.82, 6.82], non-QSP 0.81
+[−1.07, 2.69], suffix −3.89, Pentateuch prefix −2.88; M4p −1.3 (SE 5.1) behind the model without
+corpus_group. The numbers below are those of the October fits.*
+
 ## Summary
 
 - The ending -WT is the norm outside the MT Pentateuch: MT Former Prophets,

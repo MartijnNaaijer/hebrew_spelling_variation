@@ -6,6 +6,13 @@ Fitting run approved by the author on 2026-10-22; fits and grouped k-folds
 2026-10-28. Final model **M6** (`corpus_group * has_suffix + corpus_group *
 has_prefix`; author, 2026-10-28, option (a) of `../KFOLD_ISSUE.md`).*
 
+**Refit on data v1.5.1 (2026-12-08/11).** The tables in `figures/` come from the refit of all
+models, both k-folds, the robustness and the prior fits (model files `na_singlew_d5_*`). The numbers
+in this report are those of the first fits, on the data of 19 October 2026. The refit changes no
+conclusion: no effect changes credibility, the grouped k-fold ranks the models as before (M2 best,
+M6 −869.2), and the k-fold over forms again prefers M6 (M3 −12.6, SE 7.9; M2 −182.0, SE 20.7).
+Largest change: QSP suffix −0.77 [−1.88, 0.40] (was −1.05).
+
 Intervals: median with 95% quantile interval (66% in the figures), logit
 scale unless an odds ratio (OR) is given; pd = probability of direction;
 credible = pd ≥ 0.975. Reference levels: MT Pentateuch, no suffix, no prefix.
