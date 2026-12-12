@@ -263,7 +263,7 @@ combined	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	90.23895594273746	14
 combined	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	86.94444444444444	12
 combined	qal inf. abs.	Non-QSP	infa_qal	51.333333333333336	10
 combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	11
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	80	5
+combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	73.33333333333333	5
 combined	qal inf. cs.	Non-QSP	infc_qal_triliteral	29.636316064887495	14
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	Non-QSP	niph_hiph_pe_yod_s0	93.02884615384616	13
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	Non-QSP	niph_hiph_pe_yod_s1	69.6969696969697	8

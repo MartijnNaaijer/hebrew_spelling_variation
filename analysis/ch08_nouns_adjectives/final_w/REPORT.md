@@ -6,6 +6,12 @@ k-fold over forms and robustness fits 2026-10-29 to 2026-11-01; prior-
 sensitivity fits 2026-11-01. Final model **M6** (`corpus_group * has_suffix
 + corpus_group * has_prefix`; author, 2026-11-01).*
 
+**Refit on data v1.5.1 (2026-12-05/08).** The tables in `figures/` come from the refit of all
+models, the grouped k-folds, the robustness and the prior fits (model files `na_finalw_d5_*`); the
+k-fold over forms (section 3c2) was not repeated. The numbers in this report are those of the first
+fits, on the data of 19 October 2026. The refit changes no conclusion: no effect changes
+credibility, and M6 again predicts best (M4 −119.9, SE 6.7; M5 −167.6, SE 11.2).
+
 Intervals: median with 95% quantile interval (66% in the figures), logit
 scale unless an odds ratio (OR) is given; pd = probability of direction;
 credible = pd ≥ 0.975. Reference levels: MT Pentateuch, no suffix, no prefix.

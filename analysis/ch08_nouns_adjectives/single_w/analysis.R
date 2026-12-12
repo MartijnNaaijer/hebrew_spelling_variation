@@ -61,7 +61,7 @@ source(file.path(SHARED_DIR, 'functions.R'))
 source(file.path(ANALYSIS_DIR, 'functions_nouns.R'))
 
 TAG <- 'singlew'                 # figure and table names
-MODEL_PREFIX <- 'na_singlew_'    # model and k-fold files in MODEL_FOLDER
+MODEL_PREFIX <- 'na_singlew_d5_' # model and k-fold files in MODEL_FOLDER (refit on data v1.5.1, 2026-12-08/11)
 
 # ALLOW_FIT = FALSE: only load stored results; stop instead of fitting.
 ALLOW_FIT <- FALSE  # nothing fitted yet; set TRUE only after approval

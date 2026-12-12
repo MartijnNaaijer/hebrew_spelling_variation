@@ -12,11 +12,11 @@ verbs	rates	Trebolle: first vs second series	20	13 / 7	1.1899592737171503	0.2785
 verbs	rates	Trebolle without the Pentateuch	15	8 / 7	2.6944763400712004	0.0211978802119788
 verbs	counts	Trebolle: first vs second series	20	13 / 7	1.1210652829565135	0.3337666233376662
 verbs	counts	Trebolle without the Pentateuch	15	8 / 7	1.7009068958357636	0.12568743125687432
-verbs	lexadj	Trebolle: first vs second series	20	13 / 7	1.400468654908341	0.1872812718728127
-verbs	lexadj	Trebolle without the Pentateuch	15	8 / 7	1.9470912224225716	0.05929407059294071
-combined	rates	Trebolle: first vs second series	27	20 / 7	0.8920220622360758	0.48575142485751427
-combined	rates	Trebolle without the Pentateuch	22	15 / 7	1.870828200359893	0.035996400359964
+verbs	lexadj	Trebolle: first vs second series	20	13 / 7	1.4041937072678827	0.18648135186481352
+verbs	lexadj	Trebolle without the Pentateuch	15	8 / 7	1.9494359088880848	0.05879412058794121
+combined	rates	Trebolle: first vs second series	27	20 / 7	0.8929246095012784	0.48495150484951505
+combined	rates	Trebolle without the Pentateuch	22	15 / 7	1.8711073788767687	0.035896410358964105
 combined	counts	Trebolle: first vs second series	27	20 / 7	0.7878753989097622	0.6607339266073393
 combined	counts	Trebolle without the Pentateuch	22	15 / 7	0.9419109393423075	0.5142485751424858
-combined	lexadj	Trebolle: first vs second series	27	20 / 7	1.129911338424963	0.3050694930506949
-combined	lexadj	Trebolle without the Pentateuch	22	15 / 7	1.7321584556838479	0.08239176082391761
+combined	lexadj	Trebolle: first vs second series	27	20 / 7	1.1315725235767684	0.30416958304169583
+combined	lexadj	Trebolle without the Pentateuch	22	15 / 7	1.7330346351928692	0.08209179082091791

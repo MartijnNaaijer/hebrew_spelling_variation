@@ -5,6 +5,7 @@ passage,scroll,corpus,lex,g_cons,mt_g_cons,has_prs,has_vowel_letter,mt_full,patt
 2_Samuel 3 6 HJH[,4Q51,Non-QSP,HJH[,HJWT,HJWT,0,1,1,both full
 2_Samuel 7 23 <FH[,4Q51,Non-QSP,<FH[,<FWT,<FWT,0,1,1,both full
 2_Samuel 13 5 R>H[,4Q51,Non-QSP,R>H[,R>WTK,R>WTK,1,1,1,both full
+2_Samuel 24 17 R>H[,4Q51,Non-QSP,R>H[,R>TW,R>TW,1,0,0,both defective
 Amos 8 6 QNH[,Mur88,Non-QSP,QNH[,QNWT,QNWT,0,1,1,both full
 Daniel 8 2 R>H[,4Q112,Non-QSP,R>H[,R>TJ,R>TJ,1,0,0,both defective
 Daniel 8 15 R>H[,4Q113,Non-QSP,R>H[,R>WTJ,R>TJ,1,1,0,scroll fuller
@@ -15,6 +16,7 @@ Deuteronomy 4 14 <FH[,4Q30,Non-QSP,<FH[,<FWTKM,<FTKM,1,1,0,scroll fuller
 Deuteronomy 5 1 <FH[,4Q129,QSP,<FH[,<FWTMH,<FTM,1,1,0,scroll fuller
 Deuteronomy 5 1 <FH[,4Q134,QSP,<FH[,<FWTM,<FTM,1,1,0,scroll fuller
 Deuteronomy 5 1 <FH[,4Q142,QSP,<FH[,<FWTMH,<FTM,1,1,0,scroll fuller
+Deuteronomy 5 1 <FH[,4Q37,QSP,<FH[,<FWTM,<FTM,1,1,0,scroll fuller
 Deuteronomy 5 1 <FH[,4Q41,Non-QSP,<FH[,<FWTM,<FTM,1,1,0,scroll fuller
 Deuteronomy 5 1 <FH[,8Q3,Non-QSP,<FH[,<FTM,<FTM,1,0,0,both defective
 Deuteronomy 5 1 <FH[,Xq3,Non-QSP,<FH[,<FWTM,<FTM,1,1,0,scroll fuller

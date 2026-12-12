@@ -45,83 +45,83 @@ nouns	43	14	0.29663777670106123	0	0	0	1	36	0	0	1QIsaᵃ I Isaiah; 4Q22 Exodus; 4
 nouns	44	32	0.38638631130460244	0	0	0	1	36	0	0	1QIsaᵃ I Isaiah; 4Q11 Exodus; 4Q22 Exodus; 4Q51 Samuel; MT Amos; MT Chronicles; MT Qoheleth; MT Esther; MT Ezekiel; MT Ezra; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Joshua; MT Judges; MT Lamentations; MT Micah; MT Nahum; MT Nehemiah; MT Proverbs; MT Psalms; MT Ruth; MT Song of Songs; MT Zephaniah; SP Deuteronomy; SP Exodus; SP Genesis; SP Leviticus; SP Numbers	FALSE
 nouns	45	44	0.5683152419317088	0.1712	0.1268	0.0236	2	36	1	0	11Q1 Leviticus; 1Q8 Isaiah; 1QIsaᵃ I Isaiah; 4Q11 Exodus; 4Q22 Exodus; 4Q51 Samuel; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; SP Deuteronomy; SP Exodus; SP Genesis; SP Leviticus; SP Numbers	FALSE
 nouns	46	47	0.8380886338004184	1	1	1	24	36	8	8	11Q1 Leviticus; 11Q5 Psalms; 1Q8 Isaiah; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; 4Q11 Exodus; 4Q22 Exodus; 4Q27 Numbers; 4Q51 Samuel; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; SP Deuteronomy; SP Exodus; SP Genesis; SP Leviticus; SP Numbers	FALSE
-verbs	1	2	0.050146283318329016	0.1948	0.1674	0.196	12	36	0	3	MT Genesis; MT Numbers	FALSE
-verbs	2	3	0.05256353448238546	0.1896	0.0114	0.275	21	36	0	9	MT Genesis; MT Kings; MT Numbers	FALSE
-verbs	3	2	0.06435896975136214	0.365	0.1246	0.0952	18	36	6	0	MT Deuteronomy; MT Leviticus	FALSE
-verbs	4	2	0.07335099186625688	0.1998	0.0642	0.1994	9	36	0	3	MT Ezekiel; MT Isaiah	FALSE
-verbs	5	2	0.083263035612556	0.7496	0.2276	0.7174	30	36	6	12	11Q5 Psalms; 1QIsaᵃ II Isaiah	TRUE
-verbs	6	2	0.08699787608997064	0.1324	0.0304	0.097	4	36	0	0	MT Esther; MT Judges	FALSE
+verbs	1	2	0.050146283318329016	0.1948	0.1674	0.1964	12	36	0	3	MT Genesis; MT Numbers	FALSE
+verbs	2	3	0.05256353448238546	0.1896	0.0114	0.2746	21	36	0	9	MT Genesis; MT Kings; MT Numbers	FALSE
+verbs	3	2	0.06435896975136214	0.365	0.1246	0.0954	18	36	6	0	MT Deuteronomy; MT Leviticus	FALSE
+verbs	4	2	0.07335099186625688	0.1998	0.0642	0.2012	9	36	0	3	MT Ezekiel; MT Isaiah	FALSE
+verbs	5	2	0.083263035612556	0.7496	0.2276	0.7176	30	36	6	12	11Q5 Psalms; 1QIsaᵃ II Isaiah	TRUE
+verbs	6	2	0.08699787608997064	0.1324	0.0304	0.0968	4	36	0	0	MT Esther; MT Judges	FALSE
 verbs	7	4	0.09240402442394272	0.2432	0.0194	0.1652	14	36	0	2	MT Genesis; MT Kings; MT Numbers; MT Samuel	FALSE
-verbs	8	2	0.0949982368769548	0.1594	0.2638	0.1218	21	36	6	5	MT Amos; MT Proverbs	FALSE
-verbs	9	3	0.10495439609951927	0.0676	0.0516	0.044	5	36	0	0	MT Ezekiel; MT Isaiah; MT Psalms	FALSE
+verbs	8	2	0.0949982368769548	0.1594	0.2638	0.1216	21	36	6	5	MT Amos; MT Proverbs	FALSE
+verbs	9	3	0.10495439609951927	0.0676	0.0516	0.0444	5	36	0	0	MT Ezekiel; MT Isaiah; MT Psalms	FALSE
 verbs	10	2	0.1058110381635044	0.1484	0.327	0.1446	17	36	6	3	MT Chronicles; MT Nehemiah	FALSE
-verbs	11	2	0.11007132279656213	0.1412	0.0102	0.148	15	36	4	4	MT Jeremiah; MT Micah	FALSE
-verbs	12	2	0.11465342169577593	0.1364	0.0036	0.1142	3	36	0	0	MT Job; MT Joshua	FALSE
+verbs	11	2	0.11007132279656213	0.1412	0.0102	0.1476	15	36	4	4	MT Jeremiah; MT Micah	FALSE
+verbs	12	2	0.11465342169577593	0.1364	0.0036	0.1134	3	36	0	0	MT Job; MT Joshua	FALSE
 verbs	13	4	0.11702473670682818	0.0324	0.0094	0.0148	3	36	0	0	MT Ezekiel; MT Hosea; MT Isaiah; MT Psalms	FALSE
-verbs	14	3	0.11707445001006866	0.0226	0	0.0048	1	36	0	0	MT Daniel; MT Esther; MT Judges	FALSE
-verbs	15	3	0.11863515357192536	0.1622	0.0262	0.1102	14	36	0	2	MT Deuteronomy; MT Exodus; MT Leviticus	FALSE
-verbs	16	3	0.12994956530076804	0.0554	0.0808	0.051	3	36	1	0	MT Amos; MT Qoheleth; MT Proverbs	FALSE
+verbs	14	3	0.11707445001006866	0.0226	0	0.005	1	36	0	0	MT Daniel; MT Esther; MT Judges	FALSE
+verbs	15	3	0.11863515357192536	0.1622	0.0262	0.1098	14	36	0	2	MT Deuteronomy; MT Exodus; MT Leviticus	FALSE
+verbs	16	3	0.12994956530076804	0.0554	0.0808	0.0506	3	36	1	0	MT Amos; MT Qoheleth; MT Proverbs	FALSE
 verbs	17	5	0.14492598809089116	0.0036	0	6e-4	1	36	0	0	MT Daniel; MT Esther; MT Job; MT Joshua; MT Judges	FALSE
 verbs	18	3	0.14638606855067218	0.9722	0.9002	0.9978	36	36	12	12	11Q5 Psalms; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah	TRUE
 verbs	19	3	0.1499230873215476	0.139	0.1788	0.2924	19	36	4	9	1Q8 Isaiah; MT Chronicles; MT Nehemiah	FALSE
-verbs	20	3	0.14997584154914953	0.0332	0.003	0.0698	3	36	0	0	MT Jeremiah; MT Micah; MT Zechariah	FALSE
-verbs	21	7	0.16715292732597248	0.1878	0.0118	0.073	6	36	0	0	MT Deuteronomy; MT Exodus; MT Genesis; MT Kings; MT Leviticus; MT Numbers; MT Samuel	FALSE
+verbs	20	3	0.14997584154914953	0.0332	0.003	0.0694	3	36	0	0	MT Jeremiah; MT Micah; MT Zechariah	FALSE
+verbs	21	7	0.16715292732597248	0.1878	0.0118	0.0722	6	36	0	0	MT Deuteronomy; MT Exodus; MT Genesis; MT Kings; MT Leviticus; MT Numbers; MT Samuel	FALSE
 verbs	22	8	0.18221899903002456	0.0012	0	4e-4	1	36	0	0	MT Daniel; MT Esther; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Micah; MT Zechariah	FALSE
 verbs	23	12	0.20662980087806218	0.0024	0	0.0012	1	36	0	0	MT Daniel; MT Esther; MT Ezekiel; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Micah; MT Psalms; MT Zechariah	FALSE
 verbs	24	6	0.21446927574275085	0.0228	0	0.0188	3	36	0	0	1Q8 Isaiah; MT Amos; MT Chronicles; MT Qoheleth; MT Nehemiah; MT Proverbs	FALSE
 verbs	25	19	0.3625376551893079	0.013	4e-4	0.0144	3	36	0	0	MT Daniel; MT Deuteronomy; MT Esther; MT Exodus; MT Ezekiel; MT Genesis; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Leviticus; MT Micah; MT Numbers; MT Psalms; MT Samuel; MT Zechariah	FALSE
 verbs	26	25	0.4956533237747522	0.8864	0.7646	0.9936	24	36	8	8	1Q8 Isaiah; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Genesis; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Leviticus; MT Micah; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Samuel; MT Zechariah	FALSE
 verbs	27	28	1.0416047534170976	1	1	1	24	36	8	8	11Q5 Psalms; 1Q8 Isaiah; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Genesis; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Leviticus; MT Micah; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Samuel; MT Zechariah	FALSE
-combined	1	2	0.07307525668310079	0.5922	0.359	0.3782	30	36	9	9	MT Kings; MT Samuel	FALSE
-combined	2	2	0.07733789615706052	0.0678	0.0014	0.147	22	36	0	10	MT Joel; MT Proverbs	FALSE
-combined	3	2	0.08801389600895503	0.211	0.1224	0.2566	10	36	0	4	MT Deuteronomy; MT Leviticus	FALSE
-combined	4	2	0.08986977966458234	0.0836	0.0012	0.0424	9	36	0	3	MT Hosea; MT Isaiah	FALSE
-combined	5	2	0.09123039028212074	0.2438	0.3424	0.2478	18	36	6	9	MT Genesis; MT Numbers	FALSE
-combined	6	2	0.09357592592150793	0.7128	0.1838	0.6092	27	36	6	9	11Q5 Psalms; 1QIsaᵃ II Isaiah	TRUE
-combined	7	2	0.09510123943103875	0.4776	0.0104	0.336	26	36	6	8	1QIsaᵃ I Isaiah; 4Q57 Isaiah	FALSE
-combined	8	2	0.09616618814852024	0.0548	0	0.033	15	36	4	5	MT Haggai; MT Judges	FALSE
-combined	9	2	0.10027729894247545	0.1104	0.0886	0.0854	3	36	0	0	MT Lamentations; MT Song of Songs	FALSE
-combined	10	3	0.10075511086440181	0.0424	0.0016	8e-4	6	36	0	0	MT Ezekiel; MT Hosea; MT Isaiah	FALSE
-combined	11	2	0.10520059763852567	0.1244	0.0174	0.071	19	36	4	5	4Q70 Jeremiah; MT Zechariah	FALSE
-combined	12	2	0.10602764456679799	0.1222	0.1196	0.0906	9	36	0	1	MT Daniel; MT Habakkuk	FALSE
-combined	13	2	0.10624070188011413	0.084	0.0204	0.068	12	36	0	0	MT Amos; MT Ezra	FALSE
-combined	14	2	0.10813945838081754	0.135	0.0972	0.444	36	36	12	12	MT Micah; Mur88 Micah	FALSE
-combined	15	4	0.11104632382215343	0.1116	0.012	0.1046	7	36	0	4	MT Deuteronomy; MT Genesis; MT Leviticus; MT Numbers	FALSE
-combined	16	3	0.11152658195982322	0.016	0	0.0138	3	36	0	0	MT Joel; MT Proverbs; MT Psalms	FALSE
-combined	17	3	0.1146561318983353	0.1852	0.141	0.132	13	36	3	1	MT Jeremiah; MT Kings; MT Samuel	FALSE
-combined	18	3	0.11536078875999047	0.0192	0.0038	0.04	4	36	0	1	MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
-combined	19	3	0.12339406801857009	0.0074	0	0.0026	5	36	0	1	MT Haggai; MT Job; MT Judges	FALSE
-combined	20	3	0.1294258093309249	0.0076	0.001	0.0038	4	36	0	0	MT Amos; MT Ezra; MT Nahum	FALSE
-combined	21	5	0.1297476608560381	0.3128	0.1542	0.3328	14	36	0	6	MT Deuteronomy; MT Exodus; MT Genesis; MT Leviticus; MT Numbers	FALSE
-combined	22	4	0.12989052408249444	0.0012	0	0.0014	2	36	0	0	MT Haggai; MT Job; MT Joshua; MT Judges	FALSE
-combined	23	2	0.13209301178195662	0.0854	0.246	0.0124	15	36	6	4	4Q84 Psalms; MT Jonah	FALSE
-combined	24	2	0.1327735892979853	0.1068	0.087	0.0454	14	36	4	4	4Q56 Isaiah; 5/6hev1b Psalms	FALSE
-combined	25	2	0.13397962776813835	0.1162	0	0.2814	8	36	0	5	MT Chronicles; MT Qoheleth	FALSE
-combined	26	4	0.13458211975992013	0.0014	0	2e-4	1	36	0	0	MT Joel; MT Malachi; MT Proverbs; MT Psalms	FALSE
-combined	27	2	0.1386510830930255	0.1146	0.0344	0.0328	16	36	4	4	11Q1 Leviticus; 4Q58 Isaiah	FALSE
-combined	28	2	0.1391670122608888	0.2402	0.091	0.0708	15	36	6	0	1Q8 Isaiah; MT Zephaniah	FALSE
-combined	29	4	0.14757236736343954	0.0084	0	0.0016	5	36	0	0	4Q11 Exodus; MT Ezekiel; MT Hosea; MT Isaiah	FALSE
-combined	30	3	0.15455368337874148	0.2646	0.0038	0.1256	14	36	0	2	11Q5 Psalms; 1QIsaᵃ II Isaiah; 4Q27 Numbers	FALSE
-combined	31	6	0.15865162677500158	0	0	0	1	36	0	0	4Q84 Psalms; MT Joel; MT Jonah; MT Malachi; MT Proverbs; MT Psalms	FALSE
-combined	32	5	0.1594910868019822	0.001	0	2e-4	2	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Nahum; MT Zechariah	FALSE
-combined	33	3	0.16263408529048526	0.0238	0	0.0868	5	36	0	0	MT Chronicles; MT Qoheleth; MT Esther	FALSE
-combined	34	3	0.17087306465203242	0.1928	0	0.0618	15	36	4	4	1QIsaᵃ I Isaiah; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
-combined	35	4	0.17779161934729767	0.0038	0.0018	0	5	36	0	0	4Q56 Isaiah; 5/6hev1b Psalms; MT Daniel; MT Habakkuk	FALSE
-combined	36	5	0.17935881922600647	0.001	0	0	3	36	0	0	4Q11 Exodus; 4Q24 Leviticus; MT Ezekiel; MT Hosea; MT Isaiah	FALSE
-combined	37	9	0.1836105843938949	0	0	0	1	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Haggai; MT Job; MT Joshua; MT Judges; MT Nahum; MT Zechariah	FALSE
-combined	38	5	0.19041604865985248	0.0016	0	0.005	3	36	0	0	11Q1 Leviticus; 4Q58 Isaiah; MT Jeremiah; MT Kings; MT Samuel	FALSE
-combined	39	4	0.19523682104055676	0.0974	0	0.077	8	36	0	4	1QIsaᵃ I Isaiah; 4Q22 Exodus; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
-combined	40	4	0.2072746276606291	0.0018	0	0.008	2	36	0	0	4Q83 Psalms; MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
-combined	41	7	0.20916915119049337	2e-4	0	6e-4	1	36	0	0	4Q83 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
-combined	42	6	0.21573565640276166	2e-4	0	0	1	36	0	0	4Q11 Exodus; 4Q24 Leviticus; MT Ezekiel; MT Hosea; MT Isaiah; MT Ruth	FALSE
-combined	43	11	0.22466924879753356	0	0	0	1	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Haggai; MT Job; MT Joshua; MT Judges; MT Micah; MT Nahum; MT Zechariah; Mur88 Micah	FALSE
-combined	44	7	0.22826617879548175	0.4388	0.1692	0.5208	10	36	0	6	11Q5 Psalms; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; 4Q22 Exodus; 4Q27 Numbers; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
-combined	45	13	0.23617434671176551	2e-4	0	0	1	36	0	0	4Q83 Psalms; 4Q84 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Joel; MT Jonah; MT Lamentations; MT Malachi; MT Nehemiah; MT Proverbs; MT Psalms; MT Song of Songs	FALSE
-combined	46	9	0.2430759850821565	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 5/6hev1b Psalms; MT Daniel; MT Habakkuk; MT Jeremiah; MT Kings; MT Samuel	FALSE
-combined	47	17	0.25362231689166614	0	0	0	1	36	0	0	4Q11 Exodus; 4Q24 Leviticus; 4Q70 Jeremiah; MT Amos; MT Ezekiel; MT Ezra; MT Haggai; MT Hosea; MT Isaiah; MT Job; MT Joshua; MT Judges; MT Micah; MT Nahum; MT Ruth; MT Zechariah; Mur88 Micah	FALSE
-combined	48	3	0.2629114166900304	0.0176	0.0188	8e-4	1	36	0	0	1Q8 Isaiah; 4Q51 Samuel; MT Zephaniah	FALSE
-combined	49	16	0.2866718762133329	0	0	0	1	36	0	0	1Q8 Isaiah; 4Q51 Samuel; 4Q83 Psalms; 4Q84 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Joel; MT Jonah; MT Lamentations; MT Malachi; MT Nehemiah; MT Proverbs; MT Psalms; MT Song of Songs; MT Zephaniah	FALSE
-combined	50	26	0.30323557499134585	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q11 Exodus; 4Q24 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 5/6hev1b Psalms; MT Amos; MT Daniel; MT Ezekiel; MT Ezra; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Micah; MT Nahum; MT Ruth; MT Samuel; MT Zechariah; Mur88 Micah	FALSE
-combined	51	31	0.3930422260086433	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q11 Exodus; 4Q24 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 5/6hev1b Psalms; MT Amos; MT Daniel; MT Deuteronomy; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Leviticus; MT Micah; MT Nahum; MT Numbers; MT Ruth; MT Samuel; MT Zechariah; Mur88 Micah	FALSE
-combined	52	47	0.4883353988616889	0.429	0.134	0.4662	9	36	0	5	11Q1 Leviticus; 1Q8 Isaiah; 4Q11 Exodus; 4Q24 Leviticus; 4Q51 Samuel; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 4Q83 Psalms; 4Q84 Psalms; 5/6hev1b Psalms; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Jonah; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Malachi; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; Mur88 Micah	FALSE
-combined	53	54	1.1716952346338454	1	1	1	24	36	8	8	11Q1 Leviticus; 11Q5 Psalms; 1Q8 Isaiah; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; 4Q11 Exodus; 4Q22 Exodus; 4Q24 Leviticus; 4Q27 Numbers; 4Q41 Deuteronomy; 4Q51 Samuel; 4Q56 Isaiah; 4Q57 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 4Q83 Psalms; 4Q84 Psalms; 5/6hev1b Psalms; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Jonah; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Malachi; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; Mur88 Micah	FALSE
+combined	1	2	0.07307262066483604	0.592	0.359	0.3786	30	36	9	9	MT Kings; MT Samuel	FALSE
+combined	2	2	0.07733636893234135	0.0678	0.0014	0.147	22	36	0	10	MT Joel; MT Proverbs	FALSE
+combined	3	2	0.08801326858401529	0.211	0.1224	0.2568	10	36	0	4	MT Deuteronomy; MT Leviticus	FALSE
+combined	4	2	0.08989198712652505	0.0838	0.0012	0.0424	9	36	0	3	MT Hosea; MT Isaiah	FALSE
+combined	5	2	0.0912297624281641	0.2438	0.3424	0.2478	18	36	6	9	MT Genesis; MT Numbers	FALSE
+combined	6	2	0.09363294380507504	0.7128	0.1836	0.6098	27	36	6	9	11Q5 Psalms; 1QIsaᵃ II Isaiah	TRUE
+combined	7	2	0.09513029764416658	0.4778	0.0104	0.3362	26	36	6	8	1QIsaᵃ I Isaiah; 4Q57 Isaiah	FALSE
+combined	8	2	0.09618421522649612	0.0548	0	0.032	14	36	4	4	MT Haggai; MT Judges	FALSE
+combined	9	2	0.10027531872349713	0.1104	0.0884	0.0854	3	36	0	0	MT Lamentations; MT Song of Songs	FALSE
+combined	10	3	0.10081812582184083	0.0428	0.0016	8e-4	6	36	0	0	MT Ezekiel; MT Hosea; MT Isaiah	FALSE
+combined	11	2	0.10519852019704916	0.1244	0.0174	0.071	19	36	4	5	4Q70 Jeremiah; MT Zechariah	FALSE
+combined	12	2	0.106006739359202	0.1222	0.1196	0.091	9	36	0	1	MT Daniel; MT Habakkuk	FALSE
+combined	13	2	0.10623860389925155	0.0838	0.0204	0.068	12	36	0	0	MT Amos; MT Ezra	FALSE
+combined	14	2	0.10813732290439317	0.1346	0.0972	0.444	36	36	12	12	MT Micah; Mur88 Micah	FALSE
+combined	15	4	0.11104431893665545	0.1116	0.012	0.1048	7	36	0	4	MT Deuteronomy; MT Genesis; MT Leviticus; MT Numbers	FALSE
+combined	16	3	0.11160603534845137	0.016	0	0.0138	3	36	0	0	MT Joel; MT Proverbs; MT Psalms	FALSE
+combined	17	3	0.11465356346758922	0.1856	0.141	0.132	13	36	3	1	MT Jeremiah; MT Kings; MT Samuel	FALSE
+combined	18	3	0.1153585106808473	0.0192	0.0038	0.0398	4	36	0	1	MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
+combined	19	3	0.12345234866272417	0.007	0	0.0026	5	36	0	1	MT Haggai; MT Job; MT Judges	FALSE
+combined	20	3	0.12942325350376735	0.0076	0.001	0.0038	4	36	0	0	MT Amos; MT Ezra; MT Nahum	FALSE
+combined	21	5	0.12974447968990474	0.313	0.1542	0.3342	14	36	0	6	MT Deuteronomy; MT Exodus; MT Genesis; MT Leviticus; MT Numbers	FALSE
+combined	22	4	0.1298919568922731	0.0012	0	0.0014	2	36	0	0	MT Haggai; MT Job; MT Joshua; MT Judges	FALSE
+combined	23	2	0.13210030351698568	0.0854	0.246	0.0124	15	36	6	4	4Q84 Psalms; MT Jonah	FALSE
+combined	24	2	0.13277096736077595	0.1068	0.087	0.0458	14	36	4	4	4Q56 Isaiah; 5/6hev1b Psalms	FALSE
+combined	25	2	0.1339843544408133	0.1162	0	0.281	8	36	0	5	MT Chronicles; MT Qoheleth	FALSE
+combined	26	4	0.13458792333172118	0.0014	0	2e-4	1	36	0	0	MT Joel; MT Malachi; MT Proverbs; MT Psalms	FALSE
+combined	27	2	0.13866956617282095	0.1146	0.0346	0.0332	16	36	4	4	11Q1 Leviticus; 4Q58 Isaiah	FALSE
+combined	28	2	0.13918540649217886	0.24	0.091	0.0708	15	36	6	0	1Q8 Isaiah; MT Zephaniah	FALSE
+combined	29	4	0.14756927431159203	0.0084	0	0.0016	5	36	0	0	4Q11 Exodus; MT Ezekiel; MT Hosea; MT Isaiah	FALSE
+combined	30	3	0.15456251489114042	0.2642	0.0038	0.1256	14	36	0	2	11Q5 Psalms; 1QIsaᵃ II Isaiah; 4Q27 Numbers	FALSE
+combined	31	6	0.15864860596568695	0	0	0	1	36	0	0	4Q84 Psalms; MT Joel; MT Jonah; MT Malachi; MT Proverbs; MT Psalms	FALSE
+combined	32	5	0.15948793726285132	0.001	0	2e-4	2	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Nahum; MT Zechariah	FALSE
+combined	33	3	0.16263289822171145	0.0238	0	0.0866	5	36	0	0	MT Chronicles; MT Qoheleth; MT Esther	FALSE
+combined	34	3	0.1708703281500465	0.193	0	0.0618	15	36	4	4	1QIsaᵃ I Isaiah; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
+combined	35	4	0.17778249964415163	0.0038	0.0018	0	5	36	0	0	4Q56 Isaiah; 5/6hev1b Psalms; MT Daniel; MT Habakkuk	FALSE
+combined	36	5	0.17935518904478162	0.001	0	0	3	36	0	0	4Q11 Exodus; 4Q24 Leviticus; MT Ezekiel; MT Hosea; MT Isaiah	FALSE
+combined	37	9	0.1836160455689005	0	0	0	1	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Haggai; MT Job; MT Joshua; MT Judges; MT Nahum; MT Zechariah	FALSE
+combined	38	5	0.19040211499679394	0.0016	0	0.005	3	36	0	0	11Q1 Leviticus; 4Q58 Isaiah; MT Jeremiah; MT Kings; MT Samuel	FALSE
+combined	39	4	0.19524448294022545	0.0974	0	0.077	8	36	0	4	1QIsaᵃ I Isaiah; 4Q22 Exodus; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
+combined	40	4	0.2072705345193524	0.0018	0	0.008	2	36	0	0	4Q83 Psalms; MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
+combined	41	7	0.20916681964208217	2e-4	0	8e-4	1	36	0	0	4Q83 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Lamentations; MT Nehemiah; MT Song of Songs	FALSE
+combined	42	6	0.2157329436133539	2e-4	0	0	1	36	0	0	4Q11 Exodus; 4Q24 Leviticus; MT Ezekiel; MT Hosea; MT Isaiah; MT Ruth	FALSE
+combined	43	11	0.2246658923771347	0	0	0	1	36	0	0	4Q70 Jeremiah; MT Amos; MT Ezra; MT Haggai; MT Job; MT Joshua; MT Judges; MT Micah; MT Nahum; MT Zechariah; Mur88 Micah	FALSE
+combined	44	7	0.22826130204824938	0.4386	0.1694	0.5216	10	36	0	6	11Q5 Psalms; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; 4Q22 Exodus; 4Q27 Numbers; 4Q41 Deuteronomy; 4Q57 Isaiah	FALSE
+combined	45	13	0.2361747214078739	2e-4	0	0	1	36	0	0	4Q83 Psalms; 4Q84 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Joel; MT Jonah; MT Lamentations; MT Malachi; MT Nehemiah; MT Proverbs; MT Psalms; MT Song of Songs	FALSE
+combined	46	9	0.24309313251487719	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 5/6hev1b Psalms; MT Daniel; MT Habakkuk; MT Jeremiah; MT Kings; MT Samuel	FALSE
+combined	47	17	0.25361858431655504	0	0	0	1	36	0	0	4Q11 Exodus; 4Q24 Leviticus; 4Q70 Jeremiah; MT Amos; MT Ezekiel; MT Ezra; MT Haggai; MT Hosea; MT Isaiah; MT Job; MT Joshua; MT Judges; MT Micah; MT Nahum; MT Ruth; MT Zechariah; Mur88 Micah	FALSE
+combined	48	3	0.2628804592165517	0.0176	0.0184	6e-4	1	36	0	0	1Q8 Isaiah; 4Q51 Samuel; MT Zephaniah	FALSE
+combined	49	16	0.2864849343777257	0	0	0	1	36	0	0	1Q8 Isaiah; 4Q51 Samuel; 4Q83 Psalms; 4Q84 Psalms; MT Chronicles; MT Qoheleth; MT Esther; MT Joel; MT Jonah; MT Lamentations; MT Malachi; MT Nehemiah; MT Proverbs; MT Psalms; MT Song of Songs; MT Zephaniah	FALSE
+combined	50	26	0.3032284476917881	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q11 Exodus; 4Q24 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 5/6hev1b Psalms; MT Amos; MT Daniel; MT Ezekiel; MT Ezra; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Micah; MT Nahum; MT Ruth; MT Samuel; MT Zechariah; Mur88 Micah	FALSE
+combined	51	31	0.393022707204143	0	0	0	1	36	0	0	11Q1 Leviticus; 4Q11 Exodus; 4Q24 Leviticus; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 5/6hev1b Psalms; MT Amos; MT Daniel; MT Deuteronomy; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joshua; MT Judges; MT Kings; MT Leviticus; MT Micah; MT Nahum; MT Numbers; MT Ruth; MT Samuel; MT Zechariah; Mur88 Micah	FALSE
+combined	52	47	0.48818436606060406	0.429	0.1338	0.4678	9	36	0	5	11Q1 Leviticus; 1Q8 Isaiah; 4Q11 Exodus; 4Q24 Leviticus; 4Q51 Samuel; 4Q56 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 4Q83 Psalms; 4Q84 Psalms; 5/6hev1b Psalms; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Jonah; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Malachi; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; Mur88 Micah	FALSE
+combined	53	54	1.1716801956438037	1	1	1	24	36	8	8	11Q1 Leviticus; 11Q5 Psalms; 1Q8 Isaiah; 1QIsaᵃ I Isaiah; 1QIsaᵃ II Isaiah; 4Q11 Exodus; 4Q22 Exodus; 4Q24 Leviticus; 4Q27 Numbers; 4Q41 Deuteronomy; 4Q51 Samuel; 4Q56 Isaiah; 4Q57 Isaiah; 4Q58 Isaiah; 4Q70 Jeremiah; 4Q83 Psalms; 4Q84 Psalms; 5/6hev1b Psalms; MT Amos; MT Chronicles; MT Daniel; MT Deuteronomy; MT Qoheleth; MT Esther; MT Exodus; MT Ezekiel; MT Ezra; MT Genesis; MT Habakkuk; MT Haggai; MT Hosea; MT Isaiah; MT Jeremiah; MT Job; MT Joel; MT Jonah; MT Joshua; MT Judges; MT Kings; MT Lamentations; MT Leviticus; MT Malachi; MT Micah; MT Nahum; MT Nehemiah; MT Numbers; MT Proverbs; MT Psalms; MT Ruth; MT Samuel; MT Song of Songs; MT Zechariah; MT Zephaniah; Mur88 Micah	FALSE

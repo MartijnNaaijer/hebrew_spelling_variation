@@ -49,6 +49,9 @@ script only loads stored fits.
   the stored models were kept. The same was done for `hiphil_triliteral` (8 forms).
 - `hiphil_triliteral` was refitted completely on data release v1.5.1 (model files `hif_d5_*`; reconstruction
   flags corrected, 25 DSS forms out, 26 in). Its tables in `figures/` are computed from v1.5.1.
+- `infc_qal_lamed_he` was refitted completely on the data of commit `4818251` (2026-12-10, after v1.5.1; model
+  files `infc_lh_d5_*`): two DSS forms with a reconstructed suffix letter were wrongly excluded (963 to 965
+  forms). Its tables in `figures/` are computed from these data.
 - The infinitive datasets did not change in v1.2.0, and the final pe-yod model has no suffix term, so their
   model data are the same.
 

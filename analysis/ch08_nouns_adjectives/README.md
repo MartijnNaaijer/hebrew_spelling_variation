@@ -51,6 +51,11 @@ default) the script only loads stored fits.
 `single_w` changed. The stored models were kept. The model data of the other five datasets are the same in
 v1.2.0.
 
+Both were later refitted completely on data release v1.5.1: `final_w` 2026-12-05/08 (`na_finalw_d5_*`; the
+k-fold over forms, section 3c2, was not repeated and is switched off with `RUN_KFOLD_FORMS`) and `single_w`
+2026-12-08/11 (`na_singlew_d5_*`, both k-folds). No effect changed credibility; their tables in `figures/` are
+computed from v1.5.1.
+
 ## Data release v1.4.0 (2026-11-14)
 
 The only full form of XLB=/ (heleb 'fat'), XJLB in 4Q130 at Exod. 13.5, is halab 'milk' (XLB/ in the MT),

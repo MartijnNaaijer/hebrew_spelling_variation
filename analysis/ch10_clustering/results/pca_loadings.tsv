@@ -23,27 +23,27 @@ verbs	ptca_qal_s0	qal act. ptc., no suffix	-0.6192658424466537	0.479003987430394
 verbs	ptca_qal_s1	qal act. ptc., suffix	-0.6084087432519414	-0.5144671025576344	0.77786	0.06034
 verbs	ptcp_qal_s0	qal pass. ptc., no suffix	0.023223672679082513	-0.06334548695026118	0.77786	0.06034
 verbs	ptcp_qal_s1	qal pass. ptc., suffix	-0.1530874167756427	0.1419036354394061	0.77786	0.06034
-combined	final_w_s0	final syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.17635927819784	-0.0925851621350974	0.56871	0.06465
-combined	final_w_s1	final syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.4844857512075581	-0.6946630280183338	0.56871	0.06465
-combined	final_y_s0	final syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	-0.013044216032848388	0.09941097408583453	0.56871	0.06465
-combined	final_y_s1	final syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.05212071250819711	0.08948102300251165	0.56871	0.06465
-combined	first_w_s0	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.29642195050269893	0.3638443926856016	0.56871	0.06465
-combined	first_w_s1	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.237266727815678	0.2043524048346359	0.56871	0.06465
-combined	first_y_s0	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	-0.015212806805365976	-0.013828207578858722	0.56871	0.06465
-combined	first_y_s1	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.00192877336630818	-0.037320179724183715	0.56871	0.06465
-combined	hiphil_triliteral_s0	hiphil, no suffix	0.034092267581398154	-0.01743898534807085	0.56871	0.06465
-combined	hiphil_triliteral_s1	hiphil, suffix	0.06554023774264368	-0.036931108485992556	0.56871	0.06465
-combined	infa_qal	qal inf. abs.	0.06956385913350666	-0.031061839344822987	0.56871	0.06465
-combined	infc_qal_lamed_he_s0	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	0.02023376103857808	-0.06351195765372505	0.56871	0.06465
-combined	infc_qal_lamed_he_s1	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	0.02423178302043615	-0.06115326628279026	0.56871	0.06465
-combined	infc_qal_triliteral	qal inf. cs.	0.3246111524967185	0.09556020907519622	0.56871	0.06465
-combined	niph_hiph_pe_yod_s0	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	0.03517434383675852	-0.03737832992694462	0.56871	0.06465
-combined	niph_hiph_pe_yod_s1	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	0.0033738090229669324	0.022896932345745205	0.56871	0.06465
-combined	ptca_qal_s0	qal act. ptc., no suffix	0.4567060599688512	0.2400822656448699	0.56871	0.06465
-combined	ptca_qal_s1	qal act. ptc., suffix	0.39319435746775855	0.11124614344423775	0.56871	0.06465
-combined	ptcp_qal_s0	qal pass. ptc., no suffix	-0.009605811833289051	-0.012478449629492305	0.56871	0.06465
-combined	ptcp_qal_s1	qal pass. ptc., suffix	0.08091653007620822	-0.10304010066437116	0.56871	0.06465
-combined	single_w_s0	monosyll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.1856703383886853	0.4119456870024256	0.56871	0.06465
-combined	single_w_s1	monosyll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.2531379476923009	-0.19614180353169097	0.56871	0.06465
-combined	single_y_s0	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	0.023320751385111055	-0.012826818940115598	0.56871	0.06465
-combined	single_y_s1	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.007412447493104737	-0.06835301777142312	0.56871	0.06465
+combined	final_w_s0	final syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.17636636924756577	-0.0930559979480158	0.56871	0.06465
+combined	final_w_s1	final syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.48449295214441424	-0.6948577619237317	0.56871	0.06465
+combined	final_y_s0	final syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	-0.013030068686809018	0.09827873105934828	0.56871	0.06465
+combined	final_y_s1	final syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.05214500045142682	0.08741116700517099	0.56871	0.06465
+combined	first_w_s0	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.2964412050108163	0.36336115158666404	0.56871	0.06465
+combined	first_w_s1	first syll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.23728799680667254	0.20399373038505814	0.56871	0.06465
+combined	first_y_s0	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	-0.015217376896388093	-0.013548459296136874	0.56871	0.06465
+combined	first_y_s1	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.0019271862516588058	-0.03727964493081131	0.56871	0.06465
+combined	hiphil_triliteral_s0	hiphil, no suffix	0.03411118301767435	-0.018131251167968456	0.56871	0.06465
+combined	hiphil_triliteral_s1	hiphil, suffix	0.06555002993275574	-0.03754110384202382	0.56871	0.06465
+combined	infa_qal	qal inf. abs.	0.06956308253566179	-0.030929073816984117	0.56871	0.06465
+combined	infc_qal_lamed_he_s0	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	0.020232023357289436	-0.06351537178805669	0.56871	0.06465
+combined	infc_qal_lamed_he_s1	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	0.02325614630421259	-0.06031632992417632	0.56871	0.06465
+combined	infc_qal_triliteral	qal inf. cs.	0.32461491910087414	0.09560840540215493	0.56871	0.06465
+combined	niph_hiph_pe_yod_s0	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	0.03518206126949735	-0.03803527818446552	0.56871	0.06465
+combined	niph_hiph_pe_yod_s1	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	0.0033722692513910336	0.02285636411658217	0.56871	0.06465
+combined	ptca_qal_s0	qal act. ptc., no suffix	0.45669965530916207	0.24074271259085042	0.56871	0.06465
+combined	ptca_qal_s1	qal act. ptc., suffix	0.3932144147898622	0.11074919388185797	0.56871	0.06465
+combined	ptcp_qal_s0	qal pass. ptc., no suffix	-0.009602010047596046	-0.012604010220771143	0.56871	0.06465
+combined	ptcp_qal_s1	qal pass. ptc., suffix	0.08091222157926026	-0.10294170007205955	0.56871	0.06465
+combined	single_w_s0	monosyll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, no suffix	0.1856675623593796	0.41300850231283914	0.56871	0.06465
+combined	single_w_s1	monosyll. <span style=""font-family:'SBL Hebrew'"">‎ו‎</span>, suffix	0.2531375307333791	-0.19551641922982466	0.56871	0.06465
+combined	single_y_s0	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, no suffix	0.02331866188277025	-0.012825302405440282	0.56871	0.06465
+combined	single_y_s1	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix	0.007403015497169905	-0.06762592982972035	0.56871	0.06465
