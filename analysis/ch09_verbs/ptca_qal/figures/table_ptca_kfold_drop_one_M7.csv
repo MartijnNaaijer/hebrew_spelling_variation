@@ -1,0 +1,5 @@
+effect_dropped,model,elpd_diff,se_diff
+corpus group x suffix,M7_no_suffix_x,10.901618490066687,4.704059485702371
+corpus group x prefix,M7_no_prefix_x,1.6847711337687556,3.0661017131899357
+corpus group x I-yod,M5,2.5828650154658446,6.5711307826251435
+ע-ע verbs,M7_no_ay_ay,-34.01361722864907,7.6367664776777096

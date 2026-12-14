@@ -56,11 +56,11 @@
 #   - fig_pey_effects and table_pey_effects: tense contrasts with the
 #     imperfect (as in the book and the triliteral hiphil; author,
 #     2026-10-19), computed from the draws of M1; new table
-#     table_pey_vs_imperfect.csv for Table 9.69. The model keeps the perfect
+#     table_pey_vs_imperfect.csv for Table 9.75. The model keeps the perfect
 #     as reference.
 #   - New figures fig_pey_jcb_books, fig_pey_jsp_books, fig_pey_jbc_books
-#     (Figs. 9.47, 9.48, 9.50) and fig_pey_suffix_groups, fig_pey_prefix_groups
-#     (Figs. 9.52, 9.53).
+#     (later replaced by Tables 9.64, 9.65, 9.67) and fig_pey_suffix_groups, fig_pey_prefix_groups
+#     (Figs. 9.49, 9.50).
 #
 # CHANGES 2026-11-10 (author: chapter 9 figures like chapter 8):
 #   - The book figures by document group use corpus_group, with the non-QSP
@@ -74,7 +74,7 @@
 # CHANGES 2026-11-12 (author: sparse lexeme figures as tables):
 #   - The three lexemes per MT book (JCB[, JSP[, JBC[) are now count tables
 #     table_pey_jcb_books.csv, table_pey_jsp_books.csv, table_pey_jbc_books.csv
-#     (book, defective, full; new Tables 9.63, 9.64, 9.66) instead of the
+#     (book, defective, full; now Tables 9.64, 9.65, 9.67) instead of the
 #     figures fig_pey_*_books (old Figs. 9.47, 9.48, 9.50). Many books have
 #     one to three forms, so a share with a 95% interval says little there.
 #   - New descriptive subsection 2c3 (hiphil wayyiqtol by person, ending and
@@ -253,7 +253,7 @@ save_book_figure(p, 'fig_pey_stems_yod', height = 7)
 # Original yod verbs per tense: the low perfect is JBC[ (HBJC vs HWBJC)
 shares_by(filter(dat, yod_verb == 1), vt, lex) |> print(n = 40)
 
-# ---- 2c2. Three lexemes per MT book (for the book, Tables 9.63, 9.64, 9.66) ----
+# ---- 2c2. Three lexemes per MT book (for the book, Tables 9.64, 9.65, 9.67) ----
 # JCB[ (yashav), JSP[ (yasaf) and JBC[ (yavesh) in the MT, books in canonical
 # order (the order of the MT rows in the data); Qoheleth for Ecclesiastes.
 # Count tables, not figures (author, 2026-11-12): most books have only a few
@@ -338,7 +338,7 @@ affixes
 write_csv(select(affixes, row, full, n, mean, lower, upper),
           file.path(IMAGE_FOLDER, 'table_pey_affixes.csv'))
 
-# Suffix and prefix per document group (for the book, Figs. 9.52 and 9.53)
+# Suffix and prefix per document group (for the book, Figs. 9.49 and 9.50)
 affix_groups <- function(var, labels, name) {
   tab <- dat |>
     mutate(affix = factor(if_else(.data[[var]] == 1, labels[2], labels[1]), levels = labels)) |>
@@ -603,7 +603,7 @@ effects <- vs_imperfect(final_model) |>
 effects
 write_csv(effects, file.path(IMAGE_FOLDER, 'table_pey_effects.csv'))
 
-# Table for the book (Table 9.69): posterior mean, error and 95% interval of
+# Table for the book (Table 9.75): posterior mean, error and 95% interval of
 # the intercept of the imperfect and the contrasts with the imperfect.
 d_m1 <- as_draws_df(final_model)
 book_table <- bind_rows(

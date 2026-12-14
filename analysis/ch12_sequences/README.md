@@ -30,7 +30,7 @@ From the repository root, in this order:
 - Null models: free shuffling (exact runs test for the changes; permutations for the four-form
   measure); shuffling within each lexeme × suffix status; and a model-based null (since 2026-11-13):
   within each book, the observed number of full forms is placed with probabilities proportional to the
-  odds of the chapter 9 final model (participle M7, infinitive M2; posterior mean of the linear
+  odds of the chapter 9 final model (participle M8, infinitive M2; posterior mean of the linear
   predictor), by exact conditional-Bernoulli sampling, so that book-level terms cancel. MT books only.
   p-values count ties on the null side: (k + 1) / (B + 1).
 - All books together: the total number of changes against the totals of the same permutations.
@@ -97,3 +97,14 @@ The correction and the figures of the four-form alternations (Figures 12.5 and 1
 changes (`strat_informative`); they now use `alt4_informative`. Participle: Joel and Ezra out, Malachi and
 Lamentations in (29 books); infinitive: Psalms out, Esther in (9 books). All corrected p-values are 1, as before.
 In `results/`, only `units.tsv` changes (and the run date in `settings.txt`).
+
+
+## Rerun of 2026-12-14 (participle weights from M8)
+
+The chapter 9 participle model was refitted on data release v1.5.1 and its final model is now M8 (`ptca_d5_M8.rds`;
+one suffix effect for MT, an extra one for the QSP scrolls). `model_weights.R` now reads that fit (MT forms have
+`qsp_suffix` = 0); the participle weights correlate 0.998 with those of M7, the infinitive weights are identical.
+`model_weights.R`, `sequence_analysis.R` and `chronicles_precision.R` were rerun. Only the model-based columns
+change. All books together: participle 1,273.2 changes expected (was 1,272.6), z = −4.94 (was −4.89), p < 0.001.
+Chronicles, 1,000,000 permutations: model-based p = 0.00017 (was 0.00019), corrected p = 0.011 (was 0.013). No
+p-value crosses 0.025 or 0.05, and no number in the text of chapter 12 changes after rounding.

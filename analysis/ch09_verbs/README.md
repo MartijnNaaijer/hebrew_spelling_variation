@@ -5,7 +5,7 @@ the biblical DSS. One folder per verbal form:
 
 | Folder | Book § | Dataset | Final model |
 |---|---|---|---|
-| `ptca_qal` | 9.2 | `ptca_qal.csv` | M7 |
+| `ptca_qal` | 9.2 | `ptca_qal.csv` | M8 |
 | `ptcp_qal` | 9.3 | `ptcp_qal.csv` | M7 |
 | `infc_qal_triliteral` | 9.4 | `infc_qal_triliteral.csv` | M2 |
 | `infc_qal_lamed_he` | 9.5 | `infc_qal_lamed_he.csv` | M4p |
@@ -44,9 +44,12 @@ script only loads stored fits.
 ## Data
 
 - `ptcp_qal` was refitted completely on data release v1.2.0 (model files `ptcp_d3_*`).
-- `ptca_qal` was fitted on the data of 19 October 2026. Release v1.2.0 changed `has_suffix` of 24 DSS forms;
-  M7 was refitted on v1.2.0 as a check (`tools/refit_verbs_newdata.R`): no coefficient changed credibility, and
-  the stored models were kept. The same was done for `hiphil_triliteral` (8 forms).
+- `ptca_qal` was refitted completely on data release v1.5.1 (model files `ptca_d5_*`; release v1.2.0 had changed
+  `has_suffix` of 24 DSS forms). The refit changed the final model from M7 to M8: the suffix interaction only for
+  the QSP scrolls (`qsp_suffix`), because the k-fold rejected the four non-credible suffix interactions of the other
+  groups. Its tables in `figures/` are computed from v1.5.1 (see `ptca_qal/REPORT.md`).
+- `hiphil_triliteral` was checked on v1.2.0 in the same way as the first ptca fits (`tools/refit_verbs_newdata.R`, 8 forms)
+  and then refitted (next item).
 - `hiphil_triliteral` was refitted completely on data release v1.5.1 (model files `hif_d5_*`; reconstruction
   flags corrected, 25 DSS forms out, 26 in). Its tables in `figures/` are computed from v1.5.1.
 - `infc_qal_lamed_he` was refitted completely on the data of commit `4818251` (2026-12-10, after v1.5.1; model

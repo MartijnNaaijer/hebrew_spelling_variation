@@ -3,8 +3,13 @@
 *Started 2026-10-16. Script: `ptca_qal/analysis.R`. Figures and tables:
 `ptca_qal/figures/`. Design and model set approved by the author on
 2026-10-16; models fitted 2026-10-16/17; final model M7 (author,
-2026-10-17). Harmonised 2026-10-17 (`../TODO.md` section 13): quantile
+2026-10-17). Harmonised 2026-10-17: quantile
 intervals instead of HDI.*
+
+**Current state (2026-12-14):** all models were refitted on data release v1.5.1 (model files `ptca_d5_*`), and
+the final model is now **M8** (suffix interaction for the QSP scrolls only); see the last two sections. The
+sections before them describe the first fits (data of 2026-10-16, final model M7). The tables in `figures/`
+are those of the refit with M8.
 
 ## Summary
 
@@ -321,7 +326,7 @@ verb class (`check_ptca_ppc_verb_classes`) and for the largest lexemes
   for the largest lexemes. <FH[ is slightly overpredicted (12.9% vs 15.8%,
   at the lower edge of the interval), >MR[ too (14.5% vs 18.5%).
 
-## Comparison with the book (section 9.2, manuscript 2026-09-10)
+## Comparison with the book (section 9.2, version of 2026-09-10)
 
 - The refitted n3 (`table_ptca_n3_fixed_effects.csv`) gives the same picture
   as M7 for the effects that are credible in both: suffix -2.35, prefix
@@ -339,4 +344,132 @@ verb class (`check_ptca_ppc_verb_classes`) and for the largest lexemes
 - Points in the book to revise: the non-QSP subgroups
   (one group), "suffix" (= suffix or ending, with the new ending decisions in
   "Suffix or ending"), interactions reported but not credible, and the
-  k-fold result instead of Bayes factors (`../TODO.md` section 12).
+  k-fold result instead of Bayes factors.
+
+## Refit on data release v1.5.1 (prefix `ptca_d5_`, 2026-12-12/13)
+
+*Approved by the author 2026-12-12. `analysis.R` with the prefix `ptca_d5_` (then still with final model M7);
+fits 2026-12-12 14:19 to 2026-12-13 20:05. The fits above (`ptca_*`) predate data
+v1.2.0, which set `has_suffix` = 1 for 24 scroll forms; the 5,716 rows are otherwise the same.*
+
+**Convergence.** All 23 fits: max Rhat 1.008 (M6 without 1QIsaa; M7 1.004), min bulk ESS 1234, min tail ESS 2092, no divergent transitions, none at max treedepth (posterior::summarise_draws on all parameters, 2026-12-13).
+
+**Unchanged:** all descriptive tables and figures (`table_ptca_groups`, `_suffix`, `_prefix`, `_endings`,
+`_verb_classes*`, `_lexemes`, `_parallel_*`, `table_fig_*`), the credibility of every effect in M7, the
+robustness fits (no-JCB, no-HLK, no-1QIsaa) and the prior sensitivity.
+
+**M7, effects per group** (`table_ptca_effects.csv`; median [95% interval], old → new):
+
+| Effect | Old | New |
+|---|---|---|
+| MT LBH vs MT Pentateuch | 1.62 [−0.00, 3.12], pd 0.9748 | 1.64 [−0.00, 3.15], pd 0.9746 |
+| QSP vs MT Pentateuch | 5.76 [4.35, 7.12] | 5.81 [4.45, 7.19] |
+| Suffix, MT Pentateuch | −2.34 [−3.33, −1.47] | −2.36 [−3.33, −1.47] |
+| Suffix, non-QSP | −2.20 [−2.96, −1.46] | −2.14 [−2.92, −1.41] |
+| Suffix, QSP | −0.08 [−0.71, 0.55], pd 0.60 | −0.23 [−0.87, 0.40], pd 0.77 |
+| QSP × suffix (coefficient) | 2.27 [1.16, 3.38] | 2.13 [1.04, 3.25] |
+| Prefix, MT Pentateuch | −1.48 [−2.36, −0.67] | −1.47 [−2.35, −0.66] |
+| I-yod, non-QSP | 2.17 [1.31, 3.05] | 2.14 [1.29, 3.01] |
+| I-yod, QSP | −0.41 [−1.49, 0.70] | −0.37 [−1.44, 0.72] |
+| Ayin-ayin | 2.08 [1.43, 2.77] | 2.10 [1.46, 2.77] |
+| σ book / σ lexeme (mean) | 1.10 [0.73, 1.53] / 1.96 [1.70, 2.26] | 1.09 [0.72, 1.54] / 1.96 [1.70, 2.24] |
+
+Other effects move by at most 0.07. Predicted probabilities (`table_ptca_predicted.csv`): QSP with a suffix 91 → 90%,
+non-QSP with a suffix 2.5 → 2.6%, MT other books without suffix 18 → 17%; the rest the same when rounded.
+
+**Check models.** III-he (M7_iii_h) 0.49 [0.12, 0.88], pd 0.996 (was 0.50 [0.11, 0.87]); −0.8 elpd against M7,
+SE 3.1 (was −1.6, SE 3.0); without ZNH[ 0.25 [−0.14, 0.63], pd 0.897: still a lexeme effect of זנה. I-nun −0.34
+[−0.83, 0.14]. Ayin-ayin × group (M6): medians −1.27 to 0.84, all pd < 0.85. Endings (M3e): fem. sg. −0.70
+[−1.21, −0.21] (was −0.56). Without HLK[ the Pentateuch prefix effect is −1.04 [−2.00, −0.20]; without JCB[ QSP ×
+I-yod total −1.25 [−2.42, −0.01], pd 0.977 (just credible, as before). Prior sd 1.5: MT LBH 0.93 [−0.58, 2.32]; sd 4:
+2.01 [0.37, 3.63], pd 0.990.
+
+**1QIsaa split** (`table_ptca_1qisaa_split.csv`): the suffix interaction of 1QIsaa II drops from 1.52 [0.10,
+2.91] to 1.18 [−0.27, 2.63]. Total suffix effect: 1QIsaa I 0.29 [−0.69, 1.27]; 1QIsaa II −1.07 [−2.35, 0.07],
+pd 0.968 (was −0.69, pd 0.88); other QSP −0.23 [−1.46, 1.03]. None is credible, but in Part II the suffix effect
+now nearly is.
+
+**k-fold** (`table_ptca_kfold.csv`, difference to M3e, old → new): M3 −4.5 → −2.7 (SE 3.8); M7_no_suffix_x −6.9 →
+−4.4; M3n −5.7 → −5.1; M5 −11.9 → −12.7; M4 −9.6 → −12.9; M7_no_prefix_x −9.9 → −13.6; **M7 −12.2 → −15.3 (SE
+9.8)**; M7_iii_h −13.8 → −16.0; M6 −13.9 → −17.9; n3 −41.5 → −42.8; M7_no_ay_ay −48.5 → −49.3; M2 −251.8; M1 −335.0;
+M0 −944.5.
+
+**Drop-one for M7** (`table_ptca_kfold_drop_one.csv`; positive = the reduced model predicts better):
+
+| Effect dropped | Old | New |
+|---|---|---|
+| corpus group × suffix | +5.3 (SE 4.9) | **+10.9 (SE 4.7)** |
+| corpus group × prefix | +2.3 (SE 3.0) | +1.7 (SE 3.1) |
+| corpus group × I-yod (M5) | +0.3 (SE 6.5) | +2.6 (SE 6.6) |
+| ayin-ayin | −36.3 (SE 7.5) | −34.0 (SE 7.6) |
+
+**The one substantive change: the k-fold now argues against corpus group × suffix** (2.3 SE). Under rule 1
+("the grouped k-fold does not clearly prefer" another model; cf. the פ״י suffix, −9.6 elpd, SE 3.3, not retained)
+this needs the author's decision. Pointwise (`kfold_ptca_d5_*`), M7_no_suffix_x minus M7 by group × suffix:
+
+| | without suffix | with suffix |
+|---|---|---|
+| MT Pentateuch | +2.4 | −3.6 |
+| MT Former Prophets | +0.8 | +3.5 |
+| MT LBH | +0.4 | +0.8 |
+| MT other books | +1.6 | +9.1 |
+| Non-QSP | +0.1 | +1.3 |
+| QSP | +6.6 | **−12.1** |
+
+The interaction does what it is meant to do for the QSP scrolls: without it, the suffixed QSP forms are predicted
+12 elpd worse. The loss comes from the four non-credible MT/non-QSP interaction terms (above all the suffixed forms of
+the MT other books, +9.1, spread over Jeremiah, Ezekiel, Isaiah …). A model with a suffix interaction for QSP only
+would separate the two (fitted next, below).
+
+### Check model: suffix interaction for QSP only (author, 2026-12-13)
+
+Separate run; fit 2026-12-13 20:34–20:44, k-fold to 22:31; same folds as section 3c. Model
+`M7_qsp_suffix_x`: M7 with `corpus_group + has_suffix + qsp_suffix` instead of `corpus_group * has_suffix`
+(`qsp_suffix` = 1 for the 308 suffixed QSP forms). Max Rhat 1.003, min bulk ESS 1399, no divergences.
+
+- Effects: suffix (MT and non-QSP) −1.87 [−2.12, −1.63]; QSP extra +1.65 [0.95, 2.35] (credible); total suffix
+  effect in QSP −0.22 [−0.88, 0.42], pd 0.75 (M7: −0.23). MT LBH 1.54 [−0.01, 3.01], pd 0.974; QSP 5.84 [4.51, 7.20].
+- k-fold (computed by the separate run; not in `figures/`): **best of all models of the first run**: M3e −2.1 (SE 9.5), M3 −4.8 (8.5),
+  M7_no_suffix_x −6.4 (SE 4.1), M7 −17.3 (SE 2.5).
+- Pointwise: against M7_no_suffix_x it gains on the suffixed QSP forms (+12.4) and loses on the
+  unsuffixed QSP forms (−7.3); against M7 it gains on the MT groups (MT other books with suffix +8.6, MT Former
+  Prophets +4.1, MT Pentateuch without suffix +2.7).
+
+So the QSP difference in the suffix effect is both credible and predictive; what the k-fold rejected in M7 were
+the four interactions for MT and non-QSP groups, none of them credible.
+
+### Final model M8 (author, 2026-12-14)
+
+The check model above is now the final model **M8** (`FINAL_ID <- 'M8'`; fit and k-fold copied from
+`ptca_d5_M7_qsp_suffix_x`). Second run of `analysis.R` 2026-12-14 05:44–12:08: drop-one fits and k-folds, prior 1.5/4
+fits, all tables and figures (`figures/`; M7's drop-one in `table_ptca_kfold_drop_one_M7.csv`).
+
+Convergence (b_ and sd_ parameters): max Rhat 1.005, min bulk ESS 1556, min tail ESS 2349, no divergences, no
+maximum treedepth (M8, M8_no_prefix_x, M8_no_iyod_x, M8_no_ay_ay, M8_prior1.5, M8_prior4).
+
+Drop-one k-fold for M8 (`table_ptca_kfold_drop_one.csv`; positive = the model without the effect predicts better):
+
+| Effect dropped | Model | elpd diff (SE) |
+|---|---|---|
+| QSP × suffix | M7_no_suffix_x | −6.4 (4.1) |
+| corpus group × prefix | M8_no_prefix_x | −1.2 (2.9) |
+| corpus group × I-yod | M8_no_iyod_x | +2.2 (6.5) |
+| ayin-ayin | M8_no_ay_ay | −36.3 (7.8) |
+
+The I-yod interaction gives no gain (as in M7: +2.6, SE 6.6), but the difference is a third of an SE, so the k-fold does
+not clearly prefer the smaller model; it stays under rules 1–3 (credible: I-yod in five groups, not in QSP). Full table:
+M8_no_iyod_x first, M8 −2.2 (6.5), M8_no_prefix_x −3.4, M3e −4.3 (6.2), M3 −7.0, M7_no_suffix_x −8.6, …, M7 −19.5 (7.1).
+
+M8 effects (medians, 95% QI; `table_ptca_effects.csv`): group vs MT Pentateuch: FP 0.19 [−1.32, 1.68]; LBH 1.54
+[−0.01, 3.01], pd 0.974; MT other 1.91 [0.73, 3.03]; non-QSP 1.91 [0.68, 3.05]; QSP 5.84 [4.51, 7.20]. Suffix −1.87
+[−2.12, −1.63] in all groups except QSP −0.22 [−0.88, 0.42] (QSP extra +1.64 [0.95, 2.35]). Prefix: Pentateuch −1.45
+[−2.32, −0.66], MT other −0.32 [−0.63, −0.01] (pd 0.978), others not credible. I-yod: Pent 2.67, FP 2.53, LBH 3.39,
+MT other 2.34, non-QSP 2.06 (all credible), QSP −0.40 [−1.46, 0.69]. Ayin-ayin 2.10 [1.44, 2.77]. Intercept (mean)
+−3.40 [−4.45, −2.38].
+
+Predicted probabilities (no suffix, no prefix, other verbs): MT Pentateuch 3.2%, FP 3.9%, LBH 13.6%, MT other 18.3%,
+non-QSP 18.1%, QSP 92.0%; with suffix 0.5%, 0.6%, 2.4%, 3.3%, 3.3%, 90.2%.
+
+Prior sensitivity: as for M7. MT LBH is credible only with the wider prior (sd 1.5: 0.86 [−0.56, 2.21], pd 0.887;
+sd 4: 1.94 [0.28, 3.55], pd 0.988); non-QSP stays credible at sd 1.5 (1.21 [0.02, 2.23], pd 0.977). All other effects
+keep their credibility under both priors.

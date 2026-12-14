@@ -68,8 +68,8 @@
 #   - Charis and Hebrew in SBL Hebrew; 'MT Other' instead of 'MT other books'
 #     (labels only); legends 'with/without pronominal suffix'; no model IDs
 #     in the labels and notes of fig_infc_lh_effects_not_in_final_model.
-#   - New figures fig_infc_lh_groups_all (Fig. 9.30) and
-#     fig_infc_lh_pent_books_prefix (Fig. 9.33).
+#   - New figures fig_infc_lh_groups_all (Fig. 9.29) and
+#     fig_infc_lh_pent_books_prefix (Fig. 9.32).
 #
 # CHANGES 2026-11-10 (author: chapter 9 figures like chapter 8):
 #   - The book figures by document group use corpus_group, with the non-QSP
@@ -202,7 +202,7 @@ p <- plot_shares(groups_prs, colour_var = 'suffix', dodge_width = 0.6,
 p
 save_book_figure(p, 'fig_infc_lh_groups', height = 9)
 
-# All forms per document group (for the book, Fig. 9.30)
+# All forms per document group (for the book, Fig. 9.29)
 groups_all <- shares_by(dat, fig_group) |>
   mutate(row = fct_rev(fig_group))
 p <- plot_shares(groups_all)
