@@ -225,7 +225,7 @@ p <- plot_shares(groups)
 p
 save_book_figure(p, 'fig_hif_groups', height = 7)
 
-# Document groups of the book figure (Fig. 9.43): the non-QSP scrolls as one
+# Document groups of the book figure (Fig. 9.40): the non-QSP scrolls as one
 # group, as in chapter 8 (author, 2026-11-10)
 groups_all <- shares_by(dat, fig_group) |>
   mutate(row = fct_rev(fig_group))
@@ -265,7 +265,7 @@ p <- plot_shares(suffix_groups, colour_var = 'suffix', dodge_width = 0.6,
 p
 save_book_figure(p, 'fig_hif_suffix', height = 9)
 
-# ---- 2d. Suffix per tense, MT, non-QSP and QSP (book Fig. 9.45) ----
+# ---- 2d. Suffix per tense, MT, non-QSP and QSP (book Fig. 9.42) ----
 # MT: the suffix lowers fullness in every tense except the wayyiqtol (58% vs
 # 55%); participle 97% vs 67%.
 
@@ -317,7 +317,7 @@ p <- plot_shares(prefix_groups, colour_var = 'prefix', dodge_width = 0.6,
 p
 save_book_figure(p, 'fig_hif_explore_prefix', height = 9)
 
-# Prefix per tense, MT, non-QSP and QSP (book Fig. 9.47). Every wayyiqtol has
+# Prefix per tense, MT, non-QSP and QSP (book Fig. 9.44). Every wayyiqtol has
 # the prefix W. MT imperfect 90% without vs 78% with a prefix, QSP 95% vs 72%.
 prefix_tenses <- shares_by(dat, corpus, vt, has_prefix) |>
   mutate(row = fct_rev(vt_label(vt)), prefix = prefix_label(has_prefix))
@@ -764,7 +764,7 @@ p <- plot_or(robustness, variant) +
 p
 save_book_figure(p, 'fig_hif_robustness', height = 20)
 
-# ---- 4e. The book's model 9v2 (comparison with Table 9.57) ----
+# ---- 4e. The book's former model 9v2 (comparison with its former table; now Table 9.61 shows M7) ----
 
 n9v2_model <- load_model(model_file('n9v2'))
 n9v2_table <- make_fixed_effects_table(n9v2_model)

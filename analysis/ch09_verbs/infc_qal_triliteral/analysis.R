@@ -64,7 +64,7 @@
 #     (>MR[)", ר in the guttural labels; 'MT Other' instead of 'MT other
 #     books' (labels only).
 #   - New figures for the book: fig_infc_gutturals_2nd/_3rd/_either (MT
-#     without אמר; Figs. 9.23-9.25) and fig_infc_random_qsp / _lbh (random
+#     without אמר; Figs. 9.24-9.26) and fig_infc_random_qsp / _lbh (random
 #     intercepts of M2 for the QSP documents and the MT LBH books; Figs.
 #     9.28-9.29), with tables table_fig_infc_random_*.csv.
 #   - Note of fig_infc_predicted on two lines.
@@ -292,7 +292,7 @@ p <- plot_shares(classes_corpus, colour_var = 'guttural', dodge_width = 0.6,
 p
 save_book_figure(p, 'fig_infc_explore_gutturals', height = 7)
 
-# For the book (Figs. 9.23-9.25): MT without le'mor, guttural or R as 2nd
+# For the book (Figs. 9.24-9.26): MT without le'mor, guttural or R as 2nd
 # radical, as 3rd radical, and in either position (Hornkohl's observation,
 # tested against the base rate).
 dat_mt_no_amr <- filter(dat_no_amr, corpus == 'MT')
@@ -669,7 +669,7 @@ p <- plot_random_intercepts(final_model, 'scr_book2', text_size = 5) + theme_boo
 save_book_figure(p, 'check_infc_random_books', height = 24)
 
 # ---- 4f. Random intercepts of the QSP documents and the MT LBH books ----
-# For the book (Figs. 9.28 and 9.29): the document-level (scr_book2)
+# Formerly for the book (no longer in the manuscript of 2026-11-22): the document-level (scr_book2)
 # intercepts of the final model, median with 66% and 95% interval.
 
 doc_label <- function(x) {

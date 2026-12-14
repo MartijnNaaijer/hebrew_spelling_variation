@@ -16,8 +16,9 @@
 #   4. Are I-yod and ayin-ayin verbs fuller, and I-nun verbs more defective,
 #      than other verbs (Barr 1989)?
 #
-# Final model: M7 = corpus_group x (has_suffix + has_prefix + i_yod) + ay_ay
-#           + (1 | scr_book2/lex) (author, 2026-10-17). Results: REPORT.md.
+# Final model: M8 = corpus_group + has_suffix + qsp_suffix + corpus_group x (has_prefix + i_yod)
+#           + ay_ay + (1 | scr_book2/lex) (author, 2026-12-13; before: M7 = corpus_group x
+#           (has_suffix + has_prefix + i_yod) + ay_ay, author 2026-10-17). Results: REPORT.md.
 #
 # Status (2026-10-17): rebuilt on the design of the other verb forms
 # (analysis/README.md); model set approved by the author (2026-10-16); all models,
@@ -92,6 +93,18 @@
 #     equal-tailed intervals, one fit for Figs. 7.4 and 7.5b); kept for reference.
 # CHANGES 2026-11-14: "Corpus group" -> "Document group" in the effect labels and captions, as in the
 #   book text (figures not redrawn; not in the book).
+# CHANGES 2026-12-14 (refit on data release v1.5.1; author, 2026-12-12/13):
+#   - All model and k-fold files have the prefix ptca_d5_ (refit on v1.5.1; the fits of the first book
+#     version, on the data of 2026-10-16, were ptca_*).
+#   - New final model M8 = M7 with the suffix interaction for the QSP scrolls only (qsp_suffix = 1 for a
+#     suffixed QSP form) instead of corpus_group x has_suffix. On v1.5.1 the k-fold prefers M7 without
+#     corpus_group x has_suffix (+10.9 elpd, SE 4.7); M8 predicts better than all models of the first run
+#     (+17.3 vs M7, SE 2.5; +6.4 vs M7 without the interaction, SE 4.1), and its QSP extra is credible. Of its
+#     drop-one models only M8 without corpus_group x i_yod is ahead (+2.2, SE 6.5; kept, rule 1). The four suffix
+#     interactions for the other groups (none credible in M7) are reported as effects not in the model.
+#   - Drop-one k-fold for M8 (M8 without qsp_suffix = M7_no_suffix_x); M7's drop-one kept as
+#     table_ptca_kfold_drop_one_M7.csv. Prior sensitivity, effects, predictions and checks use M8.
+#   - total_effects() adds b_qsp_suffix to the suffix effect in QSP (0 in models without it).
 ################################################################################
 
 
@@ -219,6 +232,8 @@ dat$i_yod <- factor(as.numeric((substr(dat$lex, 1, 1) == 'J' & !(dat$lex %in% YO
                                  dat$lex == 'HLK['))
 dat$i_nun <- factor(as.numeric(substr(dat$lex, 1, 1) == 'N'))
 dat$iii_h <- factor(as.numeric(substr(dat$lex, 3, 3) == 'H'))   # check model M7_iii_h only
+# Suffix interaction for the QSP scrolls only (final model M8; author, 2026-12-13): 308 forms.
+dat$qsp_suffix <- as.integer(dat$corpus_group == 'QSP' & dat$has_suffix == '1')
 
 # Robustness: the two halves of 1QIsaa separate from the other QSP scrolls.
 dat$corpus_group_isa <- factor(case_when(dat$scroll == '1QisaaI' ~ '1QIsaa I',
@@ -508,20 +523,32 @@ model_specs <- list(
   # Check model for the book (author, 2026-10-19): M7 + III-he verbs (the
   # book's Bayes-factor result for ל״ה is replaced by this k-fold comparison).
   M7_iii_h = has_vowel_letter ~ corpus_group * has_suffix + corpus_group * has_prefix +
-          corpus_group * i_yod + ay_ay + iii_h + (1 | scr_book2/lex)
+          corpus_group * i_yod + ay_ay + iii_h + (1 | scr_book2/lex),
+  # Final model (author, 2026-12-13): M7 with the suffix interaction for the
+  # QSP scrolls only (fitted first as the check model M7_qsp_suffix_x; the
+  # stored fit and k-fold were copied to the M8 names).
+  M8  = has_vowel_letter ~ corpus_group + has_suffix + qsp_suffix + corpus_group * has_prefix +
+          corpus_group * i_yod + ay_ay + (1 | scr_book2/lex)
 )
-# Drop-one comparison for the final model M7 (rule 4). Without
-# corpus_group x i_yod, M7 is M5, which is already in the list.
+# Drop-one comparison for M7, the final model until 2026-12-13 (rule 4).
+# Without corpus_group x i_yod, M7 is M5, which is already in the list.
 M7_DROP_ONE <- c(M7_no_suffix_x = 'corpus_group:has_suffix',
                  M7_no_prefix_x = 'corpus_group:has_prefix',
                  M7_no_ay_ay    = 'ay_ay')
+# Drop-one comparison for the final model M8. Without qsp_suffix, M8 is
+# M7_no_suffix_x, which is already in the list.
+M8_DROP_ONE <- c(M8_no_prefix_x = 'corpus_group:has_prefix',
+                 M8_no_iyod_x   = 'corpus_group:i_yod',
+                 M8_no_ay_ay    = 'ay_ay')
 model_specs <- c(model_specs,
                  imap(M7_DROP_ONE, \(term, id) update(model_specs$M7,
+                                                     as.formula(paste('. ~ . -', term)))),
+                 imap(M8_DROP_ONE, \(term, id) update(model_specs$M8,
                                                      as.formula(paste('. ~ . -', term)))))
 
 model_file <- function(id, scale_b = PRIOR_SD) {
-  if (scale_b == PRIOR_SD) paste0('ptca_', id, '.rds')
-  else paste0('ptca_', id, '_prior', scale_b, '.rds')
+  if (scale_b == PRIOR_SD) paste0('ptca_d5_', id, '.rds')
+  else paste0('ptca_d5_', id, '_prior', scale_b, '.rds')
 }
 
 fit_ptca <- function(file_name, formula, data, priors, ...) {
@@ -530,7 +557,7 @@ fit_ptca <- function(file_name, formula, data, priors, ...) {
 
 # ---- 3a. Prior predictive check ----
 
-model_prior_only <- fit_ptca('ptca_M6_prior_only.rds', model_specs$M6, dat, priors,
+model_prior_only <- fit_ptca('ptca_d5_M6_prior_only.rds', model_specs$M6, dat, priors,
                              sample_prior = 'only')
 
 prior_shares <- posterior_predict(model_prior_only, ndraws = 4000) |> rowMeans()
@@ -577,7 +604,7 @@ folds <- loo::kfold_split_grouped(K = 5, x = as.character(dat$scr_book2))
 
 if (RUN_KFOLD) {
   kfolds <- map(set_names(names(model_specs)),
-                \(id) kfold_lazy(model_file(id), paste0('ptca_', id, '_k5'), folds))
+                \(id) kfold_lazy(model_file(id), paste0('ptca_d5_', id, '_k5'), folds))
   kfold_comparison <- loo_compare(kfolds)
   print(kfold_comparison)
   kfold_table <- as.data.frame(kfold_comparison) |>
@@ -585,13 +612,21 @@ if (RUN_KFOLD) {
     select(model, elpd_diff, se_diff, elpd_kfold, se_elpd_kfold)
   write_csv(kfold_table, file.path(IMAGE_FOLDER, 'table_ptca_kfold.csv'))
 
-  # Final model M7 against the model without each of its effects (rule 4).
+  # Final model M8 against the model without each of its effects (rule 4).
   drop_one <- drop_one_kfold_table(
+    kfolds, 'M8',
+    c('QSP x suffix' = 'M7_no_suffix_x', 'corpus group x prefix' = 'M8_no_prefix_x',
+      'corpus group x I-yod' = 'M8_no_iyod_x', 'ע-ע verbs' = 'M8_no_ay_ay'))
+  print(drop_one)
+  write_csv(drop_one, file.path(IMAGE_FOLDER, 'table_ptca_kfold_drop_one.csv'))
+
+  # The same for M7, the final model until 2026-12-13.
+  drop_one_m7 <- drop_one_kfold_table(
     kfolds, 'M7',
     c('corpus group x suffix' = 'M7_no_suffix_x', 'corpus group x prefix' = 'M7_no_prefix_x',
       'corpus group x I-yod' = 'M5', 'ע-ע verbs' = 'M7_no_ay_ay'))
-  print(drop_one)
-  write_csv(drop_one, file.path(IMAGE_FOLDER, 'table_ptca_kfold_drop_one.csv'))
+  print(drop_one_m7)
+  write_csv(drop_one_m7, file.path(IMAGE_FOLDER, 'table_ptca_kfold_drop_one_M7.csv'))
 }
 
 # ---- 3d. Robustness ----
@@ -604,11 +639,11 @@ isa_formula <- has_vowel_letter ~ corpus_group_isa * has_suffix + corpus_group_i
   corpus_group_isa * i_yod + corpus_group_isa * ay_ay + (1 | scr_book2/lex)
 
 robustness_specs <- list(
-  no_jcb    = list(file = 'ptca_M6_no_JCB.rds', formula = model_specs$M6, data = dat_no_jcb),
-  no_hlk    = list(file = 'ptca_M6_no_HLK.rds', formula = model_specs$M6, data = dat_no_hlk),
-  no_1qisaa = list(file = 'ptca_M6_no_1QIsaa.rds', formula = model_specs$M6,
+  no_jcb    = list(file = 'ptca_d5_M6_no_JCB.rds', formula = model_specs$M6, data = dat_no_jcb),
+  no_hlk    = list(file = 'ptca_d5_M6_no_HLK.rds', formula = model_specs$M6, data = dat_no_hlk),
+  no_1qisaa = list(file = 'ptca_d5_M6_no_1QIsaa.rds', formula = model_specs$M6,
                    data = dat_no_1qisaa),
-  isa_split = list(file = 'ptca_M6_1QIsaa_split.rds', formula = isa_formula, data = dat)
+  isa_split = list(file = 'ptca_d5_M6_1QIsaa_split.rds', formula = isa_formula, data = dat)
 )
 walk(robustness_specs, function(r) {
   if (!file.exists(file.path(MODEL_FOLDER, r$file))) {
@@ -624,7 +659,7 @@ walk(robustness_specs, function(r) {
 # זנה (rule 3(i)) and M7 stays the final model. Max Rhat 1.006, min bulk ESS
 # 1277, no divergences.
 dat_no_znh <- dat |> filter(lex != 'ZNH[') |> droplevels()
-model_iii_h_no_znh <- fit_ptca('ptca_M7_iii_h_no_ZNH.rds', model_specs$M7_iii_h,
+model_iii_h_no_znh <- fit_ptca('ptca_d5_M7_iii_h_no_ZNH.rds', model_specs$M7_iii_h,
                                dat_no_znh, priors)
 tibble(value = as_draws_df(model_iii_h_no_znh)$b_iii_h1) |> summarise_effects()
 rm(model_iii_h_no_znh); gc()
@@ -635,7 +670,10 @@ rm(model_iii_h_no_znh); gc()
 # ayin-ayin. Not credible: corpus_group x ay_ay, i_nun (M3n). The
 # interactions bring no k-fold gain (M4-M6 below M3); see REPORT.md.
 
-FINAL_ID <- 'M7'
+# M8 (author, 2026-12-13): M7 with the suffix
+# interaction for QSP only. On data v1.5.1 the k-fold rejects M7's four
+# non-credible suffix interactions for the other groups, but keeps the QSP one.
+FINAL_ID <- 'M8'
 
 # Prior sensitivity: the final model with sd 1.5 and 4
 walk(c(1.5, 4), \(scale_b) ensure_model(FINAL_ID, scale_b))
@@ -681,6 +719,8 @@ total_effects <- function(model) {
       if (!is.na(g)) tibble(effect = 'corpus', value = d[[paste0('b_corpus_group', g)]]),
       map_dfr(c('has_suffix1', 'has_prefix1', 'i_yod1'), function(eff) {
         interaction <- if (is.na(g)) 0 else coef_or_0(paste0('b_corpus_group', g, ':', eff))
+        # M8: the suffix interaction for QSP only
+        if (identical(g, 'QSP') && eff == 'has_suffix1') interaction <- interaction + coef_or_0('b_qsp_suffix')
         tibble(effect = eff, value = d[[paste0('b_', eff)]] + interaction)
       })
     ) |>
@@ -736,13 +776,17 @@ not_in_final <- effects_not_in_final_model(tribble(
   'Ending: fem. sg. (M3e, vs none)',               model_file('M3e'), 'b_endingfem_sg',
   'Ending: masc. pl. (M3e, vs none)',              model_file('M3e'), 'b_endingmasc_pl',
   'Ending: fem. pl. (M3e, vs none)',               model_file('M3e'), 'b_endingfem_pl',
-  'Ending: pronominal suffix (M3e, vs none)',      model_file('M3e'), 'b_endingpron_suffix'
+  'Ending: pronominal suffix (M3e, vs none)',      model_file('M3e'), 'b_endingpron_suffix',
+  'Suffix x MT Former Prophets (extra; M7)',       model_file('M7'),  'b_corpus_groupMTFormerProphets:has_suffix1',
+  'Suffix x MT LBH (extra; M7)',                   model_file('M7'),  'b_corpus_groupMTLBH:has_suffix1',
+  'Suffix x MT other books (extra; M7)',           model_file('M7'),  'b_corpus_groupMTotherbooks:has_suffix1',
+  'Suffix x non-QSP (extra; M7)',                  model_file('M7'),  'b_corpus_groupNonMQSP:has_suffix1'
 ))
 not_in_final
 write_csv(not_in_final, file.path(IMAGE_FOLDER, 'table_ptca_effects_not_in_final_model.csv'))
 p <- plot_effects_not_in_final_model(
   not_in_final, OR_BREAKS, OR_LABELS,
-  caption = paste0('Not in the final model M7. "Extra": vs ayin-ayin in the MT Pentateuch.\n',
+  caption = paste0('Not in the final model M8. "Extra": vs the ayin-ayin or suffix effect in the MT Pentateuch.\n',
                    'Endings (M3e): the finer coding of has_suffix, without interactions.\n',
                    OR_CAPTION))
 p
@@ -790,7 +834,8 @@ newdata <- expand_grid(corpus_group = factor(CORPUS_GROUPS, levels = CORPUS_GROU
                        has_suffix = factor(c('0', '1'), levels = levels(dat$has_suffix)),
                        has_prefix = factor(c('0', '1'), levels = levels(dat$has_prefix)),
                        i_yod = factor(c('0', '1'), levels = levels(dat$i_yod))) |>
-  mutate(ay_ay = factor('0', levels = levels(dat$ay_ay)))
+  mutate(ay_ay = factor('0', levels = levels(dat$ay_ay)),
+         qsp_suffix = as.integer(corpus_group == 'QSP' & has_suffix == '1'))
 
 predicted <- newdata |>
   add_epred_draws(final_model, re_formula = NA) |>
@@ -821,16 +866,17 @@ p
 save_book_figure(p, 'fig_ptca_predicted', height = 7)
 
 # ---- 4d. Robustness and prior sensitivity ----
-# The key effects in M7, in M6 (with corpus_group x ay_ay), in M6 without
-# JCB[, HLK[ and 1QIsaa, and in M7 with priors sd 1.5 and 4.
+# The key effects in M8, in M7 (all suffix interactions), in M6 (with corpus_group x ay_ay), in M6 without
+# JCB[, HLK[ and 1QIsaa, and in M8 with priors sd 1.5 and 4.
 
-robust_specs <- c('M7 (final)'           = model_file('M7'),
+robust_specs <- c('M8 (final)'           = model_file('M8'),
+                  'M7'                   = model_file('M7'),
                   'M6'                   = model_file('M6'),
-                  'M6 without JCB['      = 'ptca_M6_no_JCB.rds',
-                  'M6 without HLK['      = 'ptca_M6_no_HLK.rds',
-                  'M6 without 1QIsaa'    = 'ptca_M6_no_1QIsaa.rds',
-                  'M7, prior sd 1.5'     = model_file('M7', 1.5),
-                  'M7, prior sd 4'       = model_file('M7', 4))
+                  'M6 without JCB['      = 'ptca_d5_M6_no_JCB.rds',
+                  'M6 without HLK['      = 'ptca_d5_M6_no_HLK.rds',
+                  'M6 without 1QIsaa'    = 'ptca_d5_M6_no_1QIsaa.rds',
+                  'M8, prior sd 1.5'     = model_file('M8', 1.5),
+                  'M8, prior sd 4'       = model_file('M8', 4))
 key_effects <- tribble(
   ~effect,       ~group,
   'corpus',      'MT other books',
@@ -868,7 +914,7 @@ p
 save_book_figure(p, 'fig_ptca_robustness', height = 22)
 
 # The two halves of 1QIsaa as separate groups (M6 with corpus_group_isa).
-isa_split <- load_model('ptca_M6_1QIsaa_split.rds')
+isa_split <- load_model('ptca_d5_M6_1QIsaa_split.rds')
 isa_table <- as_draws_df(isa_split) |>
   select(matches('^b_corpus_group_isa(QSP|1QIsaa)')) |>
   pivot_longer(everything(), names_to = 'parameter') |>
@@ -877,7 +923,7 @@ isa_table
 write_csv(isa_table, file.path(IMAGE_FOLDER, 'table_ptca_1qisaa_split.csv'))
 rm(isa_split); gc()
 
-# ---- 4e. The book's model n3 (comparison with Table 9.16) ----
+# ---- 4e. The book's former model n3 (comparison with its former Table 9.16; now Table 9.17 shows M7) ----
 
 n3_model <- load_model(model_file('n3'))
 n3_table <- make_fixed_effects_table(n3_model)
