@@ -20,8 +20,8 @@ WAW <- '\u05d5'; YOD <- '\u05d9'
 SHORT <- c(final_w = paste('final', WAW), final_y = paste('final', YOD),
            single_w = paste('monosyll.', WAW), single_y = paste('monosyll.', YOD),
            first_w = paste('first', WAW), first_y = paste('first', YOD),
-           ptca_qal = 'act. ptc.', ptcp_qal = 'pass. ptc.', infc_qal_triliteral = 'inf. cs.',
-           infc_qal_lamed_he = 'inf. cs. \u05dc\u05f4\u05d4', infa_qal = 'inf. abs.',
+           ptca_qal = 'act. ptc.', ptcp_qal = 'pass. ptc.', infc_qal_triliteral = 'inf. constr.',
+           infc_qal_lamed_he = 'inf. constr. \u05dc\u05f4\u05d4', infa_qal = 'inf. abs.',
            hiphil_triliteral = 'hiphil', niph_hiph_pe_yod = '\u05e4\u05f4\u05d9 verbs')
 short_label <- function(base) {
   m <- str_match(base, '^(.*?)(?:_s([01]))?$')

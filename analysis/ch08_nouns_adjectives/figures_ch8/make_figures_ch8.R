@@ -205,7 +205,7 @@ affix_figure <- function(letter, by_group) {
 }
 save_book_figure(affix_figure('waw', TRUE), 'fig_affix_waw_effects_book', width = 16, height = 14,
                  folder = out_folder('affix_types_mt'))
-save_book_figure(affix_figure('yod', FALSE), 'fig_affix_yod_effects_book', width = 12, height = 10,
+save_book_figure(affix_figure('yod', FALSE), 'fig_affix_yod_effects_book', width = 16, height = 10,
                  folder = out_folder('affix_types_mt'))
 
 # Figure 8.36: prefix types, yod words. The yod model (A3) has no interactions,
@@ -219,7 +219,7 @@ stopifnot(nrow(yod_prefix) == 4)
 save_book_figure(plot_or(yod_prefix, category, breaks = c(1/4, 1/2, 1, 2, 4),
                          labels = c('1/4', '1/2', '1', '2', '4')) +
                    theme(plot.caption.position = 'plot'),
-                 'fig_affix_yod_effects_prefix_type_book', width = 12, height = 6,
+                 'fig_affix_yod_effects_prefix_type_book', width = 16, height = 6,
                  folder = out_folder('affix_types_mt'))
 
 # ---- 5. Model summaries: intercept and SDs of the final models (medians) ----------

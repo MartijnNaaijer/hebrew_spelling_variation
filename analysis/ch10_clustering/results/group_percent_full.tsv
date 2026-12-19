@@ -86,9 +86,9 @@ nouns	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, suffix
 verbs	hiphil, no suffix	MT Former Prophets	hiphil_triliteral_s0	84.11504168256491	4
 verbs	hiphil, suffix	MT Former Prophets	hiphil_triliteral_s1	64.66729344119105	4
 verbs	qal inf. abs.	MT Former Prophets	infa_qal	62.23646723646724	4
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Former Prophets	infc_qal_lamed_he_s0	100	4
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Former Prophets	infc_qal_lamed_he_s1	73.99364090816898	4
-verbs	qal inf. cs.	MT Former Prophets	infc_qal_triliteral	11.647950967826752	4
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Former Prophets	infc_qal_lamed_he_s0	100	4
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Former Prophets	infc_qal_lamed_he_s1	73.99364090816898	4
+verbs	qal inf. constr.	MT Former Prophets	infc_qal_triliteral	11.647950967826752	4
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT Former Prophets	niph_hiph_pe_yod_s0	80.55784469298106	4
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT Former Prophets	niph_hiph_pe_yod_s1	80.85638927477933	4
 verbs	qal act. ptc., no suffix	MT Former Prophets	ptca_qal_s0	18.448579793201095	4
@@ -98,9 +98,9 @@ verbs	qal pass. ptc., suffix	MT Former Prophets	ptcp_qal_s1	54.60158449832158	4
 verbs	hiphil, no suffix	MT LBH	hiphil_triliteral_s0	95.5937903056786	4
 verbs	hiphil, suffix	MT LBH	hiphil_triliteral_s1	84.3149006366871	4
 verbs	qal inf. abs.	MT LBH	infa_qal	82.96296296296296	3
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT LBH	infc_qal_lamed_he_s0	94.18393042872364	4
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT LBH	infc_qal_lamed_he_s1	35.20514603616133	2
-verbs	qal inf. cs.	MT LBH	infc_qal_triliteral	30.618011374590306	4
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT LBH	infc_qal_lamed_he_s0	94.18393042872364	4
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT LBH	infc_qal_lamed_he_s1	35.20514603616133	2
+verbs	qal inf. constr.	MT LBH	infc_qal_triliteral	30.618011374590306	4
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT LBH	niph_hiph_pe_yod_s0	82.3888909950542	4
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT LBH	niph_hiph_pe_yod_s1	87.76171675436784	3
 verbs	qal act. ptc., no suffix	MT LBH	ptca_qal_s0	37.93757212419684	4
@@ -110,9 +110,9 @@ verbs	qal pass. ptc., suffix	MT LBH	ptcp_qal_s1	68.35240940100161	4
 verbs	hiphil, no suffix	MT Pentateuch	hiphil_triliteral_s0	89.64735616543894	5
 verbs	hiphil, suffix	MT Pentateuch	hiphil_triliteral_s1	60.93593833756126	5
 verbs	qal inf. abs.	MT Pentateuch	infa_qal	41.01082251082251	5
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Pentateuch	infc_qal_lamed_he_s0	77.92525918513374	5
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Pentateuch	infc_qal_lamed_he_s1	14.712019122919354	5
-verbs	qal inf. cs.	MT Pentateuch	infc_qal_triliteral	0.8506606021225885	5
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Pentateuch	infc_qal_lamed_he_s0	77.92525918513374	5
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Pentateuch	infc_qal_lamed_he_s1	14.712019122919354	5
+verbs	qal inf. constr.	MT Pentateuch	infc_qal_triliteral	0.8506606021225885	5
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT Pentateuch	niph_hiph_pe_yod_s0	84.60982073412917	5
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT Pentateuch	niph_hiph_pe_yod_s1	89.31339626715844	5
 verbs	qal act. ptc., no suffix	MT Pentateuch	ptca_qal_s0	8.793183378230138	5
@@ -122,9 +122,9 @@ verbs	qal pass. ptc., suffix	MT Pentateuch	ptcp_qal_s1	50.418003453376436	5
 verbs	hiphil, no suffix	MT other books	hiphil_triliteral_s0	92.78222045459243	11
 verbs	hiphil, suffix	MT other books	hiphil_triliteral_s1	79.37012248861298	11
 verbs	qal inf. abs.	MT other books	infa_qal	59.68614718614719	11
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT other books	infc_qal_lamed_he_s0	99.52380952380952	10
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT other books	infc_qal_lamed_he_s1	53.81192467820175	6
-verbs	qal inf. cs.	MT other books	infc_qal_triliteral	22.707565825047112	11
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT other books	infc_qal_lamed_he_s0	99.52380952380952	10
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT other books	infc_qal_lamed_he_s1	53.81192467820175	6
+verbs	qal inf. constr.	MT other books	infc_qal_triliteral	22.707565825047112	11
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT other books	niph_hiph_pe_yod_s0	87.2392189193316	11
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT other books	niph_hiph_pe_yod_s1	79.15915180062588	11
 verbs	qal act. ptc., no suffix	MT other books	ptca_qal_s0	30.273168719688098	11
@@ -134,9 +134,9 @@ verbs	qal pass. ptc., suffix	MT other books	ptcp_qal_s1	67.38754578754579	10
 verbs	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	97.29729729729729	1
 verbs	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	93.33333333333333	1
 verbs	qal inf. abs.	Non-QSP	infa_qal	75	1
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	1
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	100	1
-verbs	qal inf. cs.	Non-QSP	infc_qal_triliteral	35.714285714285715	1
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	1
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	100	1
+verbs	qal inf. constr.	Non-QSP	infc_qal_triliteral	35.714285714285715	1
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	Non-QSP	niph_hiph_pe_yod_s0	92.70833333333333	1
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	Non-QSP	niph_hiph_pe_yod_s1	90.9090909090909	1
 verbs	qal act. ptc., no suffix	Non-QSP	ptca_qal_s0	76.85459940652818	1
@@ -146,9 +146,9 @@ verbs	qal pass. ptc., suffix	Non-QSP	ptcp_qal_s1	81.25	1
 verbs	hiphil, no suffix	QSP	hiphil_triliteral_s0	93.81014621974151	3
 verbs	hiphil, suffix	QSP	hiphil_triliteral_s1	90.57850090390767	3
 verbs	qal inf. abs.	QSP	infa_qal	82.63157894736842	3
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	3
-verbs	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	QSP	infc_qal_lamed_he_s1	100	2
-verbs	qal inf. cs.	QSP	infc_qal_triliteral	87.63749402199905	3
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	3
+verbs	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	QSP	infc_qal_lamed_he_s1	100	2
+verbs	qal inf. constr.	QSP	infc_qal_triliteral	87.63749402199905	3
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	QSP	niph_hiph_pe_yod_s0	95.30334217508802	3
 verbs	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	QSP	niph_hiph_pe_yod_s1	90.88937093275489	3
 verbs	qal act. ptc., no suffix	QSP	ptca_qal_s0	84.75757923816664	3
@@ -166,9 +166,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	MT Former Prophets	hiphil_triliteral_s0	84.11504168256491	4
 combined	hiphil, suffix	MT Former Prophets	hiphil_triliteral_s1	64.66729344119105	4
 combined	qal inf. abs.	MT Former Prophets	infa_qal	62.23646723646724	4
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Former Prophets	infc_qal_lamed_he_s0	100	4
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Former Prophets	infc_qal_lamed_he_s1	73.99364090816898	4
-combined	qal inf. cs.	MT Former Prophets	infc_qal_triliteral	11.647950967826752	4
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Former Prophets	infc_qal_lamed_he_s0	100	4
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Former Prophets	infc_qal_lamed_he_s1	73.99364090816898	4
+combined	qal inf. constr.	MT Former Prophets	infc_qal_triliteral	11.647950967826752	4
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT Former Prophets	niph_hiph_pe_yod_s0	80.55784469298106	4
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT Former Prophets	niph_hiph_pe_yod_s1	80.85638927477933	4
 combined	qal act. ptc., no suffix	MT Former Prophets	ptca_qal_s0	18.448579793201095	4
@@ -190,9 +190,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	MT LBH	hiphil_triliteral_s0	96.47503224454287	5
 combined	hiphil, suffix	MT LBH	hiphil_triliteral_s1	87.45192050934968	5
 combined	qal inf. abs.	MT LBH	infa_qal	82.96296296296296	3
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT LBH	infc_qal_lamed_he_s0	93.34714434297891	5
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT LBH	infc_qal_lamed_he_s1	35.20514603616133	2
-combined	qal inf. cs.	MT LBH	infc_qal_triliteral	32.827742433005575	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT LBH	infc_qal_lamed_he_s0	93.34714434297891	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT LBH	infc_qal_lamed_he_s1	35.20514603616133	2
+combined	qal inf. constr.	MT LBH	infc_qal_triliteral	32.827742433005575	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT LBH	niph_hiph_pe_yod_s0	78.7682556531862	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT LBH	niph_hiph_pe_yod_s1	90.82128756577588	4
 combined	qal act. ptc., no suffix	MT LBH	ptca_qal_s0	34.35005769935747	5
@@ -214,9 +214,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	MT Pentateuch	hiphil_triliteral_s0	89.64735616543894	5
 combined	hiphil, suffix	MT Pentateuch	hiphil_triliteral_s1	60.93593833756126	5
 combined	qal inf. abs.	MT Pentateuch	infa_qal	41.01082251082251	5
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Pentateuch	infc_qal_lamed_he_s0	77.92525918513374	5
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Pentateuch	infc_qal_lamed_he_s1	14.712019122919354	5
-combined	qal inf. cs.	MT Pentateuch	infc_qal_triliteral	0.8506606021225885	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT Pentateuch	infc_qal_lamed_he_s0	77.92525918513374	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT Pentateuch	infc_qal_lamed_he_s1	14.712019122919354	5
+combined	qal inf. constr.	MT Pentateuch	infc_qal_triliteral	0.8506606021225885	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT Pentateuch	niph_hiph_pe_yod_s0	84.60982073412917	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT Pentateuch	niph_hiph_pe_yod_s1	89.31339626715844	5
 combined	qal act. ptc., no suffix	MT Pentateuch	ptca_qal_s0	8.793183378230138	5
@@ -238,9 +238,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	MT other books	hiphil_triliteral_s0	93.02721228416904	21
 combined	hiphil, suffix	MT other books	hiphil_triliteral_s1	82.47709678050184	20
 combined	qal inf. abs.	MT other books	infa_qal	64.99255952380952	16
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT other books	infc_qal_lamed_he_s0	99.70238095238095	16
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT other books	infc_qal_lamed_he_s1	69.20794978546783	9
-combined	qal inf. cs.	MT other books	infc_qal_triliteral	15.961383425998134	20
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	MT other books	infc_qal_lamed_he_s0	99.70238095238095	16
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	MT other books	infc_qal_lamed_he_s1	69.20794978546783	9
+combined	qal inf. constr.	MT other books	infc_qal_triliteral	15.961383425998134	20
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	MT other books	niph_hiph_pe_yod_s0	90.36288353694552	20
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	MT other books	niph_hiph_pe_yod_s1	84.71671132045898	15
 combined	qal act. ptc., no suffix	MT other books	ptca_qal_s0	34.56786713522115	20
@@ -262,9 +262,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	Non-QSP	hiphil_triliteral_s0	90.23895594273746	14
 combined	hiphil, suffix	Non-QSP	hiphil_triliteral_s1	86.94444444444444	12
 combined	qal inf. abs.	Non-QSP	infa_qal	51.333333333333336	10
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	11
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	73.33333333333333	5
-combined	qal inf. cs.	Non-QSP	infc_qal_triliteral	29.636316064887495	14
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	Non-QSP	infc_qal_lamed_he_s0	100	11
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	Non-QSP	infc_qal_lamed_he_s1	73.33333333333333	5
+combined	qal inf. constr.	Non-QSP	infc_qal_triliteral	29.636316064887495	14
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	Non-QSP	niph_hiph_pe_yod_s0	93.02884615384616	13
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	Non-QSP	niph_hiph_pe_yod_s1	69.6969696969697	8
 combined	qal act. ptc., no suffix	Non-QSP	ptca_qal_s0	34.8123433349601	14
@@ -286,9 +286,9 @@ combined	first syll. <span style=""font-family:'SBL Hebrew'"">‎י‎</span>, s
 combined	hiphil, no suffix	QSP	hiphil_triliteral_s0	96.2860877318449	5
 combined	hiphil, suffix	QSP	hiphil_triliteral_s1	94.3471005423446	5
 combined	qal inf. abs.	QSP	infa_qal	89.57894736842105	5
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	5
-combined	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	QSP	infc_qal_lamed_he_s1	100	2
-combined	qal inf. cs.	QSP	infc_qal_triliteral	92.58249641319942	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	QSP	infc_qal_lamed_he_s0	100	5
+combined	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	QSP	infc_qal_lamed_he_s1	100	2
+combined	qal inf. constr.	QSP	infc_qal_triliteral	92.58249641319942	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	QSP	niph_hiph_pe_yod_s0	97.18200530505281	5
 combined	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	QSP	niph_hiph_pe_yod_s1	90.88937093275489	3
 combined	qal act. ptc., no suffix	QSP	ptca_qal_s0	87.18788087623332	5

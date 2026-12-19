@@ -22,7 +22,8 @@
 #      resampled within each document, not single forms.
 #   5. Rule fixed in advance: a cluster counts as an orthographic affinity only
 #      if its bootstrap support in the main profile is at least 70 percent AND
-#      it recurs in at least two-thirds of the settings (24 of 36: lexeme cut-off
+#      it recurs in at least two-thirds of the settings (evaluable settings since
+#      2026-12-19, see below; 24 of 36: lexeme cut-off
 #      2, 4, 10, none x inclusion 50, 80, 120 forms x the three profiles); a
 #      cluster of more than half the documents (the rest of a split) does not count.
 # Unchanged: data (cleaned chapter 8-9 datasets, export_cleaned_data.R); lexeme
@@ -33,6 +34,18 @@
 # 2026-12-05 (author): the sign of the second principal component is fixed by
 # orient_pc2() (its loadings sum to a positive value), as on the printed maps; the
 # sign returned by prcomp() is arbitrary and flipped for the verbs on data v1.5.1.
+#
+# 2026-12-19 (author):
+#   - Recurrence: a setting in which fewer than two members of a cluster are
+#     included cannot be evaluated for that cluster and is no longer counted as a
+#     recurrence. New columns evaluable*; rule: recurrence in at least two-thirds
+#     of the evaluable settings (before: 24 of 36). A cluster with three or more
+#     members is still compared by its remaining members. The affinities are the same.
+#   - Adjusted Rand indices stored unrounded (settings_grid.tsv); their medians at
+#     three to six clusters (section 10.4.5) in ari_medians.tsv.
+#   - CH10_GRID_ONLY=1 recomputes only the grid (below a minute) and takes the
+#     bootstrap support from results/clades_support.tsv; figures and the other
+#     results are not touched.
 #
 # Run:  Rscript cluster_analysis.R      (CH10_B bootstrap replicates, default 5000 (1000 until 2026-12-04);
 #                                       CH10_BT permutations for the tests, default 10000)
@@ -56,11 +69,12 @@ FEATURE_MIN <- 10      # features: total (capped) count over the documents > FEA
 PSEUDO <- 2            # rates: pseudo-forms toward the corpus share
 LEX_PSEUDO <- 2        # lexeme-adjusted: pseudo-forms toward the corpus share for a lexeme's expectation
 SUPPORT_MIN <- 0.70    # rule: bootstrap support ...
-RECUR_MIN <- 24        # ... and recurrence in at least 24 of the 36 settings
+RECUR_SHARE <- 2 / 3   # ... and recurrence in at least two-thirds of the evaluable settings (24 if all 36 are)
 PROFILES <- c('rates', 'counts', 'lexadj')
 MAIN <- 'rates'
 B <- as.integer(Sys.getenv('CH10_B', '5000'))
 BT <- as.integer(Sys.getenv('CH10_BT', '10000'))
+GRID_ONLY <- Sys.getenv('CH10_GRID_ONLY', '0') == '1'
 SEED <- 20261113
 
 NOUNS <- c('final_w', 'final_y', 'single_w', 'single_y', 'first_w', 'first_y')
@@ -208,6 +222,64 @@ ari <- function(a, b) {
   (s - e) / ((sa + sb) / 2 - e)
 }
 
+# ---- Settings grid ------------------------------------------------------------------
+
+# Does a cluster x recur in a tree with the documents docs and the clusters got
+# (keys)? Its members that are included are compared; NA (not evaluable) if
+# fewer than two of them are.
+recurs <- function(x, docs, got) {
+  y <- sort(intersect(x, docs))
+  if (length(y) < 2) NA else clade_key(y) %in% got
+}
+
+run_grid <- function(f, main, cl, analysis) {
+  grid <- expand_grid(cut = c(2, 4, 10, Inf), min_forms = c(50, 80, 120), profile = PROFILES)
+  rec <- matrix(NA, length(cl), nrow(grid))
+  rows <- list()
+  for (g in seq_len(nrow(grid))) {
+    r <- run_analysis(f, grid$cut[g], grid$min_forms[g], grid$profile[g])
+    got <- vapply(clades(r$hc), clade_key, '')
+    rec[, g] <- vapply(cl, recurs, NA, docs = r$docs, got = got)
+    common <- intersect(main$docs, r$docs)
+    k_ari <- map_dbl(2:6, function(k) ari(cutree(main$hc, k)[common], cutree(r$hc, k)[common]))
+    rows[[g]] <- tibble(analysis = analysis, cut = grid$cut[g], min_forms = grid$min_forms[g], profile = grid$profile[g],
+                        documents = length(r$docs), !!!setNames(as.list(k_ari), paste0('ari_k', 2:6)))
+  }
+  list(grid = grid, rec = rec, rows = bind_rows(rows))
+}
+
+clade_table <- function(analysis, main, cl, support, g) {
+  n_rec <- function(p) rowSums(g$rec[, g$grid$profile %in% p, drop = FALSE], na.rm = TRUE)
+  n_eval <- function(p) rowSums(!is.na(g$rec[, g$grid$profile %in% p, drop = FALSE]))
+  tibble(analysis = analysis, node = seq_along(cl), size = lengths(cl), height = main$hc$height,
+         support, recur = n_rec(PROFILES), evaluable = n_eval(PROFILES), settings = nrow(g$grid),
+         recur_counts = n_rec('counts'), evaluable_counts = n_eval('counts'),
+         recur_lexadj = n_rec('lexadj'), evaluable_lexadj = n_eval('lexadj'),
+         members = vapply(cl, function(x) paste(doc_label(x), collapse = '; '), '')) |>
+    mutate(affinity = support >= SUPPORT_MIN & evaluable > 0 & recur >= RECUR_SHARE * evaluable - 1e-9 &
+             size <= length(main$docs) / 2)
+}
+
+# Medians of the adjusted Rand index at three to six clusters, from the unrounded
+# indices. The grid contains the main analysis itself (index 1 by definition):
+# median_without_main leaves it out.
+ari_medians <- function(grid_rows) {
+  long <- grid_rows |> pivot_longer(ari_k3:ari_k6, names_to = 'k', values_to = 'ari') |>
+    mutate(is_main = cut == CUT_MAIN & min_forms == MIN_FORMS & profile == MAIN)
+  bind_rows(`all settings` = long, `main profile` = filter(long, profile == MAIN), .id = 'scope') |>
+    group_by(analysis, scope) |>
+    summarise(settings = n() / 4, median = median(ari), median_without_main = median(ari[!is_main]), .groups = 'drop')
+}
+
+write_grid_results <- function(clade_tables, grid_rows) {
+  write_tsv(clade_tables, file.path(RES, 'clades_support.tsv'))
+  write_tsv(clade_tables |> group_by(analysis) |> filter(size < max(size), support >= 0.5 | affinity) |>
+              ungroup() |> arrange(analysis, -support),
+            file.path(RES, 'table_10_1_supported_clusters.tsv'))
+  write_tsv(grid_rows, file.path(RES, 'settings_grid.tsv'))
+  write_tsv(ari_medians(grid_rows), file.path(RES, 'ari_medians.tsv'))
+}
+
 # ---- Tests of a priori groups --------------------------------------------------------
 
 TREBOLLE_1 <- paste0('MT_', c('Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Isaiah',
@@ -291,6 +363,9 @@ self_tests <- function() {
   hc <- hclust(dist(matrix(c(0, 0.1, 5, 5.1), 4, dimnames = list(c('a', 'b', 'c', 'd')))), 'ward.D2')
   stopifnot(setequal(vapply(clades(hc), clade_key, ''), c('a|b', 'c|d', 'a|b|c|d')))
   stopifnot(abs(ari(c(1, 1, 2, 2), c(2, 2, 1, 1)) - 1) < 1e-9)
+  # recurrence: not evaluable with fewer than two included members
+  stopifnot(is.na(recurs(c('a', 'b'), c('a', 'c'), 'a|c')), recurs(c('a', 'b'), c('a', 'b', 'c'), 'a|b'),
+            !recurs(c('a', 'b'), c('a', 'b', 'c'), 'b|c'), recurs(c('a', 'b', 'c'), c('a', 'b', 'd'), 'a|b'))
   # group test: a tight pair among spread points
   D <- as.matrix(dist(matrix(c(0, 0.01, 3, 6, 9, 12), 6, dimnames = list(letters[1:6]))))
   stopifnot(group_test(D, c('a', 'b'), letters[1:6], 2000, 1)$p < 0.1)
@@ -303,8 +378,8 @@ self_tests()
 SET_LABEL <- c(final_w = paste('final syll.', heb_md('ו')), final_y = paste('final syll.', heb_md('י')),
                single_w = paste('monosyll.', heb_md('ו')), single_y = paste('monosyll.', heb_md('י')),
                first_w = paste('first syll.', heb_md('ו')), first_y = paste('first syll.', heb_md('י')),
-               ptca_qal = 'qal act. ptc.', ptcp_qal = 'qal pass. ptc.', infc_qal_triliteral = 'qal inf. cs.',
-               infc_qal_lamed_he = paste('qal inf. cs.', heb_md('ל״ה')), infa_qal = 'qal inf. abs.',
+               ptca_qal = 'qal act. ptc.', ptcp_qal = 'qal pass. ptc.', infc_qal_triliteral = 'qal inf. constr.',
+               infc_qal_lamed_he = paste('qal inf. constr.', heb_md('ל״ה')), infa_qal = 'qal inf. abs.',
                hiphil_triliteral = 'hiphil', niph_hiph_pe_yod = paste(heb_md('פ״י'), 'verbs'))
 base_label <- function(base) {
   m <- str_match(base, '^(.*?)(?:_s([01]))?$')
@@ -402,7 +477,23 @@ save_fig <- function(p, name, width, height) {
 
 # ---- Main --------------------------------------------------------------------------------
 
-if (sys.nframe() == 0) {
+if (sys.nframe() == 0 && GRID_ONLY) {
+  # only the grid; the bootstrap support of the stored trees, which must be the current ones
+  stored <- read_tsv(file.path(RES, 'clades_support.tsv'), show_col_types = FALSE)
+  res <- imap(ANALYSES, function(spec, a) {
+    f <- read_forms(spec$sets, spec$sp); f$expect <- lexeme_expectation(f)
+    main <- run_analysis(f); cl <- clades(main$hc); st <- filter(stored, analysis == a)
+    stopifnot('stored trees differ from the current data: run the whole script' =
+                identical(st$members, vapply(cl, function(x) paste(doc_label(x), collapse = '; '), '')) &&
+                isTRUE(all.equal(st$height, main$hc$height)))
+    g <- run_grid(f, main, cl, a)
+    list(clades = clade_table(a, main, cl, select(st, support, support_counts, support_lexadj), g), grid = g$rows)
+  })
+  write_grid_results(map_dfr(res, 'clades'), map_dfr(res, 'grid'))
+  s <- readLines(file.path(RES, 'settings.txt'))
+  writeLines(c(s[!str_detect(s, '^(RECUR_|grid only)')], paste('RECUR_SHARE =', round(RECUR_SHARE, 4)),
+               paste('grid only', format(Sys.time()))), file.path(RES, 'settings.txt'))
+} else if (sys.nframe() == 0) {
   t0 <- Sys.time()
   out <- list(clades = list(), grid = list(), recur = list(), docs = list(), tests1 = list(), tests2 = list(),
               pca = list(), grates = list())
@@ -415,27 +506,11 @@ if (sys.nframe() == 0) {
     cl <- clades(main$hc)
     sup <- bootstrap_support(f, main, cl, B, SEED)
     # settings grid: does each clade of the main tree recur?
-    grid <- expand_grid(cut = c(2, 4, 10, Inf), min_forms = c(50, 80, 120), profile = PROFILES)
-    rec <- matrix(FALSE, length(cl), nrow(grid))
-    grid_rows <- list()
-    for (g in seq_len(nrow(grid))) {
-      r <- run_analysis(f, grid$cut[g], grid$min_forms[g], grid$profile[g])
-      got <- vapply(clades(r$hc), clade_key, '')
-      rec[, g] <- vapply(cl, function(x) { y <- sort(intersect(x, r$docs)); length(y) < 2 || clade_key(y) %in% got }, TRUE)
-      common <- intersect(main$docs, r$docs)
-      k_ari <- map_dbl(2:6, function(k) ari(cutree(main$hc, k)[common], cutree(r$hc, k)[common]))
-      grid_rows[[g]] <- tibble(analysis = a, cut = grid$cut[g], min_forms = grid$min_forms[g], profile = grid$profile[g],
-                               documents = length(r$docs), !!!setNames(as.list(round(k_ari, 2)), paste0('ari_k', 2:6)))
-    }
-    tab <- tibble(analysis = a, node = seq_along(cl), size = lengths(cl), height = main$hc$height,
-                  support = unname(sup[, 'rates']), support_counts = unname(sup[, 'counts']),
-                  support_lexadj = unname(sup[, 'lexadj']), recur = rowSums(rec), settings = nrow(grid),
-                  recur_counts = rowSums(rec[, grid$profile == 'counts', drop = FALSE]),
-                  recur_lexadj = rowSums(rec[, grid$profile == 'lexadj', drop = FALSE]),
-                  members = vapply(cl, function(x) paste(doc_label(x), collapse = '; '), '')) |>
-      mutate(affinity = support >= SUPPORT_MIN & recur >= RECUR_MIN & size <= length(main$docs) / 2)
+    g <- run_grid(f, main, cl, a)
+    tab <- clade_table(a, main, cl, tibble(support = unname(sup[, 'rates']), support_counts = unname(sup[, 'counts']),
+                                           support_lexadj = unname(sup[, 'lexadj'])), g)
     out$clades[[a]] <- tab
-    out$grid[[a]] <- bind_rows(grid_rows)
+    out$grid[[a]] <- g$rows
     out$docs[[a]] <- tibble(analysis = a, doc = main$docs, label = doc_label(main$docs), group = doc_group[main$docs],
                             forms = as.integer(table(f$doc)[main$docs]))
     # tests of a priori groups, in all three profiles (main settings)
@@ -469,11 +544,7 @@ if (sys.nframe() == 0) {
   old <- file.path(RES, c('profile_counts_nouns.tsv', 'profile_counts_verbs.tsv', 'profile_counts_combined.tsv',
                           'named_groups.tsv', 'clades_recurrence_by_setting.tsv'))
   file.remove(old[file.exists(old)])
-  write_tsv(bind_rows(out$clades), file.path(RES, 'clades_support.tsv'))
-  write_tsv(bind_rows(out$clades) |> group_by(analysis) |> filter(size < max(size), support >= 0.5 | affinity) |>
-              ungroup() |> arrange(analysis, -support),
-            file.path(RES, 'table_10_1_supported_clusters.tsv'))
-  write_tsv(bind_rows(out$grid), file.path(RES, 'settings_grid.tsv'))
+  write_grid_results(bind_rows(out$clades), bind_rows(out$grid))
   write_tsv(bind_rows(out$docs), file.path(RES, 'documents.tsv'))
   write_tsv(bind_rows(out$tests1), file.path(RES, 'group_tests.tsv'))
   write_tsv(bind_rows(out$tests2), file.path(RES, 'group_contrasts.tsv'))
@@ -482,5 +553,5 @@ if (sys.nframe() == 0) {
   writeLines(c(paste('run', format(Sys.time())), paste('B =', B), paste('BT =', BT), paste('SEED =', SEED),
                paste('MAIN =', MAIN), paste('CUT_MAIN =', CUT_MAIN), paste('MIN_FORMS =', MIN_FORMS),
                paste('FEATURE_MIN =', FEATURE_MIN), paste('PSEUDO =', PSEUDO), paste('LEX_PSEUDO =', LEX_PSEUDO),
-               paste('SUPPORT_MIN =', SUPPORT_MIN), paste('RECUR_MIN =', RECUR_MIN)), file.path(RES, 'settings.txt'))
+               paste('SUPPORT_MIN =', SUPPORT_MIN), paste('RECUR_SHARE =', round(RECUR_SHARE, 4))), file.path(RES, 'settings.txt'))
 }

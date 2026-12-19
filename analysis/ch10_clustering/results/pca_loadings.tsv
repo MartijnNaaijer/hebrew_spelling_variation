@@ -14,9 +14,9 @@ nouns	single_y_s1	monosyll. <span style=""font-family:'SBL Hebrew'"">‎י‎</s
 verbs	hiphil_triliteral_s0	hiphil, no suffix	-0.0555200924856814	0.3088207115133147	0.77786	0.06034
 verbs	hiphil_triliteral_s1	hiphil, suffix	-0.12757357790941593	0.5304009101652205	0.77786	0.06034
 verbs	infa_qal	qal inf. abs.	-0.08945937820750138	0.10762586120401971	0.77786	0.06034
-verbs	infc_qal_lamed_he_s0	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	-0.041771899499533756	0.05963300892922999	0.77786	0.06034
-verbs	infc_qal_lamed_he_s1	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	-0.05629969272425673	0.06455000603519281	0.77786	0.06034
-verbs	infc_qal_triliteral	qal inf. cs.	-0.4297878358777716	-0.26740507573202027	0.77786	0.06034
+verbs	infc_qal_lamed_he_s0	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	-0.041771899499533756	0.05963300892922999	0.77786	0.06034
+verbs	infc_qal_lamed_he_s1	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	-0.05629969272425673	0.06455000603519281	0.77786	0.06034
+verbs	infc_qal_triliteral	qal inf. constr.	-0.4297878358777716	-0.26740507573202027	0.77786	0.06034
 verbs	niph_hiph_pe_yod_s0	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	-0.07208259274705572	0.11225537826478799	0.77786	0.06034
 verbs	niph_hiph_pe_yod_s1	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	-0.01360189442327928	-0.040264886322232886	0.77786	0.06034
 verbs	ptca_qal_s0	qal act. ptc., no suffix	-0.6192658424466537	0.47900398743039485	0.77786	0.06034
@@ -34,9 +34,9 @@ combined	first_y_s1	first syll. <span style=""font-family:'SBL Hebrew'"">‎י�
 combined	hiphil_triliteral_s0	hiphil, no suffix	0.03411118301767435	-0.018131251167968456	0.56871	0.06465
 combined	hiphil_triliteral_s1	hiphil, suffix	0.06555002993275574	-0.03754110384202382	0.56871	0.06465
 combined	infa_qal	qal inf. abs.	0.06956308253566179	-0.030929073816984117	0.56871	0.06465
-combined	infc_qal_lamed_he_s0	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	0.020232023357289436	-0.06351537178805669	0.56871	0.06465
-combined	infc_qal_lamed_he_s1	qal inf. cs. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	0.02325614630421259	-0.06031632992417632	0.56871	0.06465
-combined	infc_qal_triliteral	qal inf. cs.	0.32461491910087414	0.09560840540215493	0.56871	0.06465
+combined	infc_qal_lamed_he_s0	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, no suffix	0.020232023357289436	-0.06351537178805669	0.56871	0.06465
+combined	infc_qal_lamed_he_s1	qal inf. constr. <span style=""font-family:'SBL Hebrew'"">‎ל״ה‎</span>, suffix	0.02325614630421259	-0.06031632992417632	0.56871	0.06465
+combined	infc_qal_triliteral	qal inf. constr.	0.32461491910087414	0.09560840540215493	0.56871	0.06465
 combined	niph_hiph_pe_yod_s0	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, no suffix	0.03518206126949735	-0.03803527818446552	0.56871	0.06465
 combined	niph_hiph_pe_yod_s1	<span style=""font-family:'SBL Hebrew'"">‎פ״י‎</span> verbs, suffix	0.0033722692513910336	0.02285636411658217	0.56871	0.06465
 combined	ptca_qal_s0	qal act. ptc., no suffix	0.45669965530916207	0.24074271259085042	0.56871	0.06465

@@ -15,6 +15,9 @@ hiphil MT match.
 `Rscript analysis/ch11_isaiah/isaiah_followup.R` (after `isaiah_analysis.R`) runs the checks of 2026-11-13
 described in the last section; it fits its models once into the same folder.
 
+`Rscript analysis/ch11_isaiah/fig_ch11_ptca_suffix.R` makes the two panels of Figure 11.11 (qal active participles
+with and without a suffix in 1Q8 and MT Isaiah; no model) and `results/ptca_suffix_counts.tsv`.
+
 ## Method (decisions of 2026-11-03)
 
 - Data: the Isaiah forms of the 13 features of Chapters 8–9; 1QIsaᵃ in two parts (Isaiah 1–33, 34–66).

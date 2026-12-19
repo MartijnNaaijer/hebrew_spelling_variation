@@ -1,0 +1,2 @@
+feature	strata	drop_lexeme	books	min_orderings	min_each	changes	free_expected	free_z	free_p_block	strat_expected	strat_z	strat_p_block	strat_p_alt	alt4	alt4_strat_expected	alt4_strat_p	books_q05_strat	books_q05_free	books_informative	books_z_neg	books_z_pos	sign_p
+final_w	stratum		36	100	2	5210	5927.8118	-13.852077813332258	9.999000099990002e-5	5279.6409	-2.582797780827017	0.004399560043995601	0.9961003899610039	1141	1175.2476	0.9273072692730727	0	9	27	19	8	0.026119492948055264

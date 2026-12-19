@@ -17,6 +17,8 @@ From the repository root, in this order:
    repeated, repeat this step too, or Figure 12.3 shows the Chronicles values of the main run.
 4. Optional: `Rscript analysis/ch12_sequences/redraw_books_figures.R` redraws Figures 12.3 and 12.6 from
    the stored results (no permutations), e.g. after a change of the figure code.
+5. `Rscript analysis/ch12_sequences/noun_check_final_w.R`: the check on nouns and adjectives quoted in §12.3.1
+   (about 2 minutes).
 
 ## Method (decisions of 2026-11-03)
 
@@ -51,6 +53,7 @@ From the repository root, in this order:
 - `results/model_weights.tsv`: the linear predictors of the model-based null.
 - `results/chronicles_precision.tsv`: Chronicles with 1,000,000 permutations.
 - `results/overall.tsv`: all MT books together, per feature.
+- `results/check_final_w_overall.tsv`, `results/check_final_w_units.tsv`: the check on nouns and adjectives.
 - `results/robustness.tsv`, `results/fullness_regression.tsv`, `results/hypothetical.tsv`.
 - `figures/fig_ch12_*`: runs example (Fig. 12.1), hypothetical sequences (12.2), and per feature
   the books, the four-form alternation and the fullness regression.
@@ -108,3 +111,9 @@ one suffix effect for MT, an extra one for the QSP scrolls). `model_weights.R` n
 change. All books together: participle 1,273.2 changes expected (was 1,272.6), z = −4.94 (was −4.89), p < 0.001.
 Chronicles, 1,000,000 permutations: model-based p = 0.00017 (was 0.00019), corrected p = 0.011 (was 0.013). No
 p-value crosses 0.025 or 0.05, and no number in the text of chapter 12 changes after rounding.
+
+## Check on nouns and adjectives (2026-12-19)
+
+`noun_check_final_w.R` reproduces the result quoted in §12.3.1 for final-syllable ו: 36 MT books, 5,210 changes,
+5,279.6 expected within lexeme and suffix status, z = −2.58, one-sided p = 0.0044. The feature itself remains
+outside the chapter (2026-11-13).

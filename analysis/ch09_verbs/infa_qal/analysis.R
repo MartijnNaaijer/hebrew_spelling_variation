@@ -259,7 +259,7 @@ verb_classes <- bind_rows(
   fullness_by_group(filter(dat, ay_ay == 1), 'ay_ay') |>
     select(full, n) |> mutate(class = paste(heb_md('ע״ע'), 'verbs')),
   fullness_by_group(filter(dat, i_yod == 1 & lex != 'HLK['), 'i_yod') |>
-    select(full, n) |> mutate(class = paste(heb_md('פ״י'), 'verbs without', heb_md('הלך'))),
+    select(full, n) |> mutate(class = paste('Historically', heb_md('פ״ו'), 'verbs')),
   fullness_by_group(filter(dat, lex == 'HLK['), 'i_yod') |>
     select(full, n) |> mutate(class = heb_md('הלך'))
 ) |>

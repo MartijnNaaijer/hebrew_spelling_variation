@@ -239,7 +239,7 @@ stems_yod <- bind_rows(
     mutate(row = VS_LABELS[as.character(vs)]),
   shares_by(filter(dat, vs == 'hif'), yod_verb) |>
     mutate(row = if_else(yod_verb == 1, paste('Hiphil: verbs with historical', heb_md('י')),
-                         paste('Hiphil: verbs with historical', heb_md('ו')))),
+                         paste('Hiphil: verbs with historical', heb_md('ו'), 'and', heb_md('הלך')))),
   shares_by(filter(dat, vs == 'hif' & yod_verb == 1 & lex != 'JBC['), yod_verb) |>
     mutate(row = paste('Hiphil: verbs with historical', heb_md('י'), 'without', heb_md('יבש')))
 ) |>

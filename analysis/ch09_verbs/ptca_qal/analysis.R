@@ -311,7 +311,7 @@ group_split <- function(var, labels, name) {
 group_split('has_suffix', c('0' = 'Without suffix or ending', '1' = 'With suffix or ending'),
             'fig_ptca_suffix_groups')
 group_split('has_prefix', c('0' = 'Without prefix', '1' = 'With prefix'), 'fig_ptca_prefix_groups')
-group_split('i_yod', c('0' = 'Other verbs', '1' = paste(heb_md('פ״ו'), 'verbs')), 'fig_ptca_iyod_groups')
+group_split('i_yod', c('0' = 'Other verbs', '1' = paste(heb_md('פ״ו'), 'verbs and', heb_md('הלך'))), 'fig_ptca_iyod_groups')
 group_split('ay_ay', c('0' = 'Other verbs', '1' = paste(heb_md('ע״ע'), 'verbs')), 'fig_ptca_ayay_groups')
 group_split('iii_h', c('0' = 'Other verbs', '1' = paste(heb_md('ל״ה'), 'verbs')), 'fig_ptca_iiih_groups')
 

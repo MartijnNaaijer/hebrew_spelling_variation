@@ -212,7 +212,7 @@ p <- ggplot(curve_df, aes(x, density)) +
   geom_area(data = filter(curve_df, x >= OBS), fill = BOOK_ORANGE, alpha = 0.35) +
   geom_line(colour = BOOK_INK_2, linewidth = 0.7) +
   geom_vline(xintercept = OBS, colour = BOOK_ORANGE, linewidth = 0.8) +
-  annotate('text', x = OBS + 0.08, y = 0.30, label = 'Observed effect', hjust = 0,
+  annotate('text', x = OBS + 0.08, y = 0.30, label = 'Observed test statistic', hjust = 0,
            family = BOOK_FONT, size = 3.6, colour = BOOK_INK) +
   annotate('text', x = 2.75, y = 0.045, label = 'p-value', hjust = 0,
            family = BOOK_FONT, size = 3.6, colour = BOOK_INK) +
@@ -270,7 +270,7 @@ p <- ci |> mutate(across(c(logit, lower, upper), plogis)) |>
   labs(x = NULL, y = 'Probability of the heavyweight class',
        caption = 'Point: estimate; line: 95% confidence interval.') +
   theme_book()
-save_book_figure(p, 'fig_appA_6', width = 12, height = 8)
+save_book_figure(p, 'fig_appA_6', height = 8)
 p <- ci |>
   ggplot(aes(x = class, y = logit, ymin = lower, ymax = upper)) +
   geom_hline(yintercept = 0, colour = BOOK_GREY, linewidth = 0.4) +
@@ -279,6 +279,6 @@ p <- ci |>
   labs(x = NULL, y = 'Log odds of the heavyweight class',
        caption = 'Point: estimate; line: 95% confidence interval.') +
   theme_book()
-save_book_figure(p, 'fig_appA_7', width = 12, height = 8)
+save_book_figure(p, 'fig_appA_7', height = 8)
 
 sessionInfo()

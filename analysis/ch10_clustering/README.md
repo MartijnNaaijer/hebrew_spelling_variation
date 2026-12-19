@@ -13,7 +13,8 @@ Run from the repository root.
    seven verb datasets). Nouns come from `read_nouns()` + `noun_dataset()`; each verb
    `analysis.R` is run only up to its section 2. Nothing is fitted. The counts equal
    Table 6.1 (51,310 noun forms since data release v1.4.0, 51,487 before; verbs 5,716 / 1,200 / 2,186 / 965 / 414 / 3,438 / 2,248; the hiphil 3,437 before data release v1.5.1, the III-he infinitive 963 before commit `4818251`).
-2. `Rscript analysis/ch10_clustering/cluster_analysis.R` runs the three analyses (nouns and adjectives with
+2. `Rscript analysis/ch10_clustering/cluster_analysis.R` (with `CH10_GRID_ONLY=1` only the grid of settings, with the
+   stored bootstrap support; no figures) runs the three analyses (nouns and adjectives with
    SP, verbs, combined), the bootstrap (`CH10_B` replicates, default 5,000 since 2026-12-04, 1,000 before; `CH10_B=20` for a quick test), the
    grid of settings and the direct group tests (`CH10_BT` permutations, default 10,000), and writes
    `results/` and `figures/` (the figures are not in the repository).
@@ -36,8 +37,9 @@ Run from the repository root.
 - Bootstrap support: lexemes (all forms of a lexeme in a document and dataset) resampled within each
   document. Grid of 36 settings: cut-off 2, 4, 10, none × documents 50, 80, 120 × the three profiles.
 - Rule fixed in advance: a cluster counts as an orthographic affinity only if its support with the main
-  profile is at least 70 percent, it recurs in at least 24 of the 36 settings, and it contains at most half of
-  the documents (a larger cluster is the rest of a split).
+  profile is at least 70 percent, it recurs in at least two-thirds of the settings that can be evaluated for it
+  (24 if all 36 can), and it contains at most half of the documents (a larger cluster is the rest of a split).
+  A setting in which fewer than two members of the cluster are included cannot be evaluated for it.
 - Direct tests of groups named in advance: the mean distance within a group against 10,000 random sets of the
   same size from a reference pool (`group_tests.tsv`); two-group contrasts with a permutation F test
   (PERMANOVA): Trebolle's two series, with and without the Pentateuch, and SP against MT Pentateuch
@@ -46,9 +48,11 @@ Run from the repository root.
 ## Output
 
 - `results/clades_support.tsv`: every cluster of the main trees, with its support, its recurrence over the
-  settings and whether it meets the rule (`affinity`).
+  settings (`recur`, out of `evaluable`) and whether it meets the rule (`affinity`).
 - `results/table_10_1_supported_clusters.tsv`: the clusters of Table 10.1.
-- `results/settings_grid.tsv`: agreement of each setting with the main tree.
+- `results/settings_grid.tsv`: agreement of each setting with the main tree (adjusted Rand indices, unrounded).
+- `results/ari_medians.tsv`: the medians of these indices at three to six clusters (§10.4.5), over all settings and
+  over those with the main profile; `median_without_main` leaves out the main analysis itself (index 1).
 - `results/group_tests.tsv`, `results/group_contrasts.tsv`: the direct tests.
 - `results/pca_loadings.tsv`: loadings of the principal components (second component oriented by `orient_pc2()`).
 - `fig_pca_biplots.R` and `fig_pca_loadings.R` (run after `cluster_analysis.R`, no new analysis): the maps with the
@@ -86,3 +90,8 @@ Run from the repository root.
   the noun and verb results are identical; the combined analysis gains one 4Q51 form (256). Supports change
   by less than one percentage point, no cluster crosses the rule, no group test or contrast changes its
   conclusion (combined lexeme-adjusted MT LBH ratio 0.9450 -> 0.9448, printed 0.95 -> 0.94).
+- 2026-12-19: a setting in which fewer than two members of a cluster are included was counted as a recurrence; it
+  is now not evaluable, and the rule uses the evaluable settings. No cluster with at least 70 percent support is
+  affected; the three clusters that meet the rule keep 36, 30 and 27 of 36. MT Micah + Mur88 Micah: 24 of 24 (before
+  36 of 36). The medians of the adjusted Rand index are calculated from unrounded indices: verbs / nouns / combined
+  0.51 / 0.34 / 0.31 for all settings, 0.78 / 0.37 / 0.38 for the main profile. Bootstrap, tests and figures unchanged.
