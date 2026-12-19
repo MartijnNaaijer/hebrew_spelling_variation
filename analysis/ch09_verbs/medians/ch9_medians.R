@@ -4,7 +4,7 @@
 suppressMessages(library(posterior))
 source('analysis/paths.R')
 F <- paste0(file.path(MODEL_ROOT, 'analysis_verbs'), '/')
-fits <- c(t939 = 'infc2_M2', t946 = 'infc_lh2_M4p', t954 = 'infa2_M3', t973 = 'pey2_M1')
+fits <- c(t939 = 'infc2_M2', t946 = 'infc_lh_d5_M4p', t954 = 'infa2_M3', t973 = 'pey2_M1')
 f2 <- function(x) formatC(x, format = 'f', digits = 2)
 out <- list()
 for (k in names(fits)) {

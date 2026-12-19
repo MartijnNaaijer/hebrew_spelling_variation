@@ -5,6 +5,8 @@
 # CSV tables and (for the model summaries only) from the stored final fits.
 # Nothing is fitted. Decisions of the author, 2026-11-03. Data v1.4.0
 # (2026-11-14): first_y has the final model M1 (corpus MT / SP / non-QSP / QSP).
+# Model summaries of final_w and single_w from the refits on data v1.5.1
+# (na_finalw_d5_M6, na_singlew_d5_M6).
 #
 #   fig_finalw_effects, fig_singlew_effects, fig_firstw_effects,
 #   fig_finaly_effects_not_in_final_model ... : redrawn with the noun breaks
@@ -224,8 +226,8 @@ save_book_figure(plot_or(yod_prefix, category, breaks = c(1/4, 1/2, 1, 2, 4),
 
 # ---- 5. Model summaries: intercept and SDs of the final models (medians) ----------
 
-FINAL_MODELS <- c(final_w = 'na_finalw_M6.rds', final_y = 'na_finaly_nB.rds',
-                  single_w = 'na_singlew_M6.rds', single_y = 'na_singley_M0.rds',
+FINAL_MODELS <- c(final_w = 'na_finalw_d5_M6.rds', final_y = 'na_finaly_nB.rds',
+                  single_w = 'na_singlew_d5_M6.rds', single_y = 'na_singley_M0.rds',
                   first_w = 'na_firstw_M6.rds', first_y = 'na_firsty_d4_M1.rds')
 PARAMETERS <- c(Intercept = 'b_Intercept', has_suffix = 'b_has_suffix1',
                 sd_book = 'sd_scr_book2__Intercept', sd_lex_book = 'sd_scr_book2:lex__Intercept')

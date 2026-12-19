@@ -19,7 +19,7 @@ credible = pd ≥ 0.975. Reference levels: MT Pentateuch, no suffix, no prefix.
   every corpus group, without the main lexemes, without 1QIsaa and with every
   prior.
 - **No corpus group is credibly different from the MT Pentateuch** (largest
-  SP +1.97, pd 0.968 in M3). The prefix has no effect (−0.14, pd 0.72).
+  SP +1.98, pd 0.968 in M3). The prefix has no effect (−0.14, pd 0.72).
 - **The lexeme decides most of the rest.** NBJ>/, YDJQ/, NFJ>/, TMJD/ and
   TMJM/ are almost always full, ZQN/, KS>/, JCR/, JLD/, QRC/ and KTP/ almost
   always defective (SD between lexemes within books 7.5, between books 1.2).

@@ -9,7 +9,8 @@ intervals instead of HDI.*
 **Current state (2026-12-14):** all models were refitted on data release v1.5.1 (model files `ptca_d5_*`), and
 the final model is now **M8** (suffix interaction for the QSP scrolls only); see the last two sections. The
 sections before them describe the first fits (data of 2026-10-16, final model M7). The tables in `figures/`
-are those of the refit with M8.
+are those of the refit with M8. `table_ptca_effects.csv` has posterior medians (as in the book);
+`table_ptca_fixed_effects.csv` is the brms summary, with posterior means (e.g. `qsp_suffix`: median 1.65, mean 1.64).
 
 ## Summary
 
@@ -462,7 +463,7 @@ M8_no_iyod_x first, M8 −2.2 (6.5), M8_no_prefix_x −3.4, M3e −4.3 (6.2), M3
 
 M8 effects (medians, 95% QI; `table_ptca_effects.csv`): group vs MT Pentateuch: FP 0.19 [−1.32, 1.68]; LBH 1.54
 [−0.01, 3.01], pd 0.974; MT other 1.91 [0.73, 3.03]; non-QSP 1.91 [0.68, 3.05]; QSP 5.84 [4.51, 7.20]. Suffix −1.87
-[−2.12, −1.63] in all groups except QSP −0.22 [−0.88, 0.42] (QSP extra +1.64 [0.95, 2.35]). Prefix: Pentateuch −1.45
+[−2.12, −1.63] in all groups except QSP −0.22 [−0.88, 0.42] (QSP extra +1.65 [0.95, 2.35]). Prefix: Pentateuch −1.45
 [−2.32, −0.66], MT other −0.32 [−0.63, −0.01] (pd 0.978), others not credible. I-yod: Pent 2.67, FP 2.53, LBH 3.39,
 MT other 2.34, non-QSP 2.06 (all credible), QSP −0.40 [−1.46, 0.69]. Ayin-ayin 2.10 [1.44, 2.77]. Intercept (mean)
 −3.40 [−4.45, −2.38].

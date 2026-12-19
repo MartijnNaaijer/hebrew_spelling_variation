@@ -45,12 +45,13 @@ all candidate models, k-fold cross-validations and robustness checks, which take
 The scripts in `tools/` run approved refits from the command line. The chapter 7 and chapter 11 scripts fit
 their models when they are missing.
 
-Quick test runs: `CH10_B=20` (chapter 10, bootstrap replicates; default 1,000), `CH12_B=200` (chapter 12,
+Quick test runs: `CH10_B=20` (chapter 10, bootstrap replicates; default 5,000), `CH12_B=200` (chapter 12,
 permutations; default 10,000), `ISA_ONLY_DATA=1` (chapter 11 without models).
 
 ### Data versions of the stored fits
 
-The book uses data release v1.5.1 (see below; until 14 November 2026 v1.2.0, commit `37b4f01`, then v1.4.0). Release v1.2.0 corrected the suffix and ending coding of
+The book uses the data of release v1.6.0 (see below; until 14 November 2026 v1.2.0, commit `37b4f01`, then v1.4.0
+and v1.5.1). Release v1.2.0 corrected the suffix and ending coding of
 some DSS forms after most models of chapters 8 and 9 had been fitted (on the data of 19 October 2026):
 
 - refitted on v1.2.0: the qal passive participle (`ptcp_d3_*`), all models of chapter 11 (`isa_d2_*`; the
@@ -60,7 +61,7 @@ some DSS forms after most models of chapters 8 and 9 had been fitted (on the dat
 - unchanged model data: the infinitives (datasets identical), the noun datasets `final_y`, `single_y`,
   `first_w` and `affix_types_mt`, and the final pe-yod model (no suffix term);
 - fitted on the earlier data and kept: the nouns `final_w` (2 DSS forms with another `has_suffix`) and
-  `single_w` (9), the qal active participle (24) and the triliteral hiphil (8); all but the participle were
+  `single_w` (9), the qal active participle (24) and the triliteral hiphil (8); all were
   refitted completely later (v1.5.1, below). Their final models were
   refitted on v1.2.0 as a check (`ch08_nouns_adjectives/tools/refit_m6_newdata.R`,
   `ch09_verbs/tools/refit_verbs_newdata.R`; fits `*_data20261103`); no effect changed credibility.
@@ -91,9 +92,11 @@ Chapters 7, 8 and 12 use no hiphil data.
 
 Also refitted on v1.5.1 (2026-12-05/11), because their fits predated the suffix correction of v1.2.0: chapter 8
 `final_w` (`na_finalw_d5_*`; the k-fold over forms was not repeated) and `single_w` (`na_singlew_d5_*`, both
-k-folds). No effect changed credibility.
+k-folds). No effect changed credibility. For the same reason chapter 9 `ptca_qal` was refitted on v1.5.1
+(2026-12-12/14, `ptca_d5_*`); its final model is now M8 instead of M7 (the suffix interaction only for the QSP
+scrolls; see `ch09_verbs/ptca_qal/REPORT.md`), and the model-based null of chapter 12 uses M8.
 
-After v1.5.1 (commit `4818251`, 2026-12-10; not yet in a release): `remove_reconstructed_nme()` in
+After v1.5.1 (commit `4818251`, 2026-12-10; in release v1.6.0): `remove_reconstructed_nme()` in
 `preprocess_data/src/verb_steps.py` checked the end of the whole word, pronominal suffix included, and dropped two
 III-he infinitives whose suffix letter is reconstructed (4Q37 Deut. 5.1, 4Q51 2 Sam. 24.17). Only
 `infc_qal_lamed_he.csv` changes (963 to 965 forms after cleaning). Chapter 9 `infc_qal_lamed_he`: all models,
@@ -101,7 +104,7 @@ k-folds, robustness and prior fits refitted (`infc_lh_d5_*`); no effect changed 
 (2026-12-12; only the combined analysis changes, slightly); chapters 11 and 12 do not use these manuscripts.
 
 The descriptive tables in `figures/` are computed from the v1.2.0 data, those of `first_y` from v1.4.0, those of
-`hiphil_triliteral`, `final_w` and `single_w` from v1.5.1, and those of `infc_qal_lamed_he` from commit `4818251`.
+`hiphil_triliteral`, `ptca_qal`, `final_w` and `single_w` from v1.5.1, and those of `infc_qal_lamed_he` from commit `4818251`.
 
 ### Choice of the final model (chapters 8 and 9)
 
