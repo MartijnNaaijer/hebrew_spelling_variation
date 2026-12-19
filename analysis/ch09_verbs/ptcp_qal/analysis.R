@@ -760,6 +760,7 @@ doc_label <- function(x) {
     str_replace('^1QisaaI_Isaiah$', '1QIsa<sup>a</sup> Part I') |>
     str_replace('^1QisaaII_Isaiah$', '1QIsa<sup>a</sup> Part II') |>
     str_replace_all('_', ' ') |>
+    str_replace('^5/6hev1b', '5/6Hev1b') |>   # display label only (DJD)
     str_replace('Song of songs', 'Song of Songs') |>
     str_replace('Ecclesiastes', 'Qoheleth')
 }

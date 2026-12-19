@@ -102,7 +102,8 @@ read_forms <- function(sets, sp) {
 
 doc_label <- function(doc) {
   parts <- str_match(doc, '^([^_]+)_(.*)$')
-  scroll <- recode(parts[, 2], '1QisaaI' = '1QIsa\u1d43 I', '1QisaaII' = '1QIsa\u1d43 II')
+  scroll <- recode(parts[, 2], '1QisaaI' = '1QIsa\u1d43 I', '1QisaaII' = '1QIsa\u1d43 II',
+                   '5/6hev1b' = '5/6Hev1b')   # display label only (DJD)
   book <- parts[, 3] |> str_replace_all('_', ' ') |>
     recode('Ecclesiastes' = 'Qoheleth', 'Song of songs' = 'Song of Songs')
   paste(scroll, book)
@@ -387,6 +388,8 @@ base_label <- function(base) {
 }
 GROUP_COLOURS <- c('MT Pentateuch' = BOOK_BLUE, 'MT Former Prophets' = '#6a9fd4', 'MT LBH' = BOOK_ORANGE,
                    'MT other books' = '#8c8c8c', 'SP' = '#2e8b57', 'Non-QSP' = '#7b5ea7', 'QSP' = '#b22222')
+# the lettering on the maps: the pale blue, grey and orange are darker than the points (readability)
+LABEL_COLOURS <- replace(GROUP_COLOURS, c('MT Former Prophets', 'MT LBH', 'MT other books'), c('#3a74ad', '#c24a17', '#626262'))
 group_label <- function(g) recode(g, 'MT other books' = 'MT Other')
 
 # ---- Figures ---------------------------------------------------------------------------
@@ -461,8 +464,8 @@ map_plot <- function(res, doc_group) {
     geom_hline(yintercept = 0, colour = BOOK_GRID, linewidth = 0.3) +
     geom_vline(xintercept = 0, colour = BOOK_GRID, linewidth = 0.3) +
     geom_point(size = 1.6) +
-    geom_text_repel(aes(label = label), size = 2.2, family = BOOK_FONT, max.overlaps = Inf, seed = 1,
-                    segment.size = 0.2, min.segment.length = 0.2, show.legend = FALSE) +
+    geom_text_repel(aes(label = label), colour = unname(LABEL_COLOURS[d$group]), size = 2.2, family = BOOK_FONT,
+                    max.overlaps = Inf, seed = 1, segment.size = 0.2, min.segment.length = 0.2, show.legend = FALSE) +
     scale_colour_manual(values = GROUP_COLOURS, labels = group_label, name = NULL) +
     labs(x = sprintf('First component (%.0f percent of the variance)', ve[1]),
          y = sprintf('Second component (%.0f percent)', ve[2])) +

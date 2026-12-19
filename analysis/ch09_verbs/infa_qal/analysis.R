@@ -637,7 +637,7 @@ p <- predicted |>
   scale_x_continuous(limits = c(0, 1), breaks = seq(0, 1, 0.25),
                      labels = scales::percent) +
   labs(x = 'Predicted probability of full spelling', y = NULL,
-       caption = paste(OR_CAPTION, 'Typical book and lexeme, no prefix.', sep = '\n')) +
+       caption = paste(OR_CAPTION, 'Typical book and lexeme.', sep = '\n')) +
   theme_book() +
   markdown_y()
 p

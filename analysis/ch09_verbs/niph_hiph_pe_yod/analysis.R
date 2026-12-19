@@ -311,8 +311,8 @@ write_csv(select(shares_by(dat, lex, yod_verb), -any_of('row')),
 # The MT Former Prophets are less full because of their many wayyiqtol forms.
 
 groups_wayq <- dat |>
-  mutate(tense = factor(if_else(vt == 'wayq', 'Wayyiqṭol', 'Other tenses'),
-                        levels = c('Other tenses', 'Wayyiqṭol'))) |>
+  mutate(tense = factor(if_else(vt == 'wayq', 'Wayyiqṭol', 'Other forms'),
+                        levels = c('Other forms', 'Wayyiqṭol'))) |>
   shares_by(fig_group, tense) |>
   mutate(row = fct_rev(fig_group))
 groups_wayq

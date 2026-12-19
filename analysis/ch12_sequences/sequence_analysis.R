@@ -346,13 +346,16 @@ alt_plot <- function(res) {
           plot.caption = element_text(size = 7.5, colour = BOOK_INK_2, hjust = 0), axis.text.y = element_text(size = 8))
 }
 
+# labels raised clear of the regression line (vjust; the others -0.7)
+LABEL_VJUST <- list(ptca_qal = c(Daniel = -1.9, Jeremiah = -1.2, Proverbs = -1.2), infc_qal_triliteral = c(Qoheleth = -2.7))
 fullness_plot <- function(res, fit) {
   d <- filter(res, corpus == 'MT', strat_informative)
+  d$vj <- coalesce(unname(LABEL_VJUST[[d$feature[1]]][d$unit]), -0.7)
   ggplot(d, aes(x = 100 * fullness, y = strat_z)) +
     geom_hline(yintercept = 0, colour = BOOK_GREY, linewidth = 0.4) +
     geom_smooth(method = 'lm', formula = y ~ x, colour = BOOK_BLUE, fill = BOOK_GRID, linewidth = 0.6) +
     geom_point(colour = BOOK_BLUE, size = 1.6) +
-    geom_text(aes(label = unit), size = 2.2, vjust = -0.7, colour = BOOK_INK_2, family = BOOK_FONT, check_overlap = TRUE) +
+    geom_text(aes(label = unit, vjust = vj), size = 2.2, colour = BOOK_INK_2, family = BOOK_FONT, check_overlap = TRUE) +
     labs(x = 'Full forms (percent)', y = 'z of the number of changes',
          caption = sprintf('Shuffling within lexeme and suffix status. Linear regression: slope %.3f per percent, p = %.2f.',
                            coef(fit)[2] / 100, summary(fit)$coefficients[2, 4])) +
