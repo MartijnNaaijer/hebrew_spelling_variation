@@ -416,7 +416,7 @@ dendro_plot <- function(hc, support, affinity) {
     scale_x_reverse(expand = expansion(mult = c(0.02, 0.08))) +
     labs(x = 'Distance (Ward)', y = NULL,
          caption = str_wrap(paste('Numbers: bootstrap support in percent (lexemes resampled; 50 and above).',
-                                  'Orange dot: support of at least 70 percent and recurrence in at least 24 of the 36 settings.'), 115)) +
+                                  'Orange dot: support of at least 70 percent and recurrence in at least two-thirds of the evaluable settings.'), 115)) +
     theme_book() +
     theme(panel.grid = element_blank(), axis.text.y = element_text(size = if (n > 50) 6.5 else 7.5),
           plot.caption.position = 'plot', plot.caption = element_text(size = 7.5, colour = BOOK_INK_2, hjust = 0))
